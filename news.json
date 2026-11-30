@@ -1,34 +1,14 @@
 {
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-11-30",
   "articles": [
     {
-      "id": "tempo-indonesia-mining-formula-2026-11-23",
-      "title": "Indonesia has not finalized how the state would take 70% of mining proceeds",
-      "summary": "Tempo reported on 23 November 2026 that Coordinating Minister Bahlil Lahadalia said the government has not finalized whether a proposed 70 percent state share of mining proceeds would be held through company shares or through revenue, and that existing contracts are being reviewed. He said the proposal is not final. The report said the Indonesian Nickel Industry Forum was still waiting for details, and that a 70:30 gross-split idea discussed earlier was not applied to coal and mineral mining.",
-      "url": "https://en.tempo.co/read/2124226/how-will-indonesia-secure-70-of-mining-revenue-for-the-state",
-      "source": "Tempo",
+      "id": "treasury-iran-shadow-banking-2026-11-23",
+      "title": "U.S. Treasury sanctions Iranian exchange houses and front companies in shadow-banking action",
+      "summary": "The U.S. Treasury said on 23 November 2026 that it sanctioned over two dozen Iranian exchange houses, front companies and key personnel that it says move funds for Iran's remaining foreign trade, most prominently through front companies in Dubai and Hong Kong. OFAC also designated the Iran Center for Exchange of Currency and Gold, which Treasury says matches exporters earning foreign currency with importers who need it. Treasury said foreign financial institutions that knowingly facilitate significant transactions for designated persons may face restrictions on U.S. correspondent or payable-through accounts.",
+      "url": "https://home.treasury.gov/news/press-releases/sb0699",
+      "source": "U.S. Department of the Treasury",
       "date": "2026-11-23",
       "coverages": [
-        "political_risk"
-      ],
-      "hotspot_ids": [
-        "idn"
-      ],
-      "tags": [
-        "indonesia",
-        "mining",
-        "expropriation",
-        "foreign investment"
-      ]
-    },
-    {
-      "id": "treasury-iran-oil-trustees-2026-11-20",
-      "title": "U.S. Treasury designates intermediaries it says sell Iranian oil",
-      "summary": "On 20 November 2026 the U.S. Treasury designated Mohammad Javad Bavand and Majid Taj under Executive Order 13902 for operating in Iran’s petroleum sector, and designated Mohammadhossein Servati and Mojtaba Arabnejad under Executive Order 13224. Treasury said Bavand and Taj are used to sell Iranian oil abroad and that, in many cases, the intermediaries have kept the oil revenue. It said property of the designated persons in the United States or held by U.S. persons is blocked unless authorized.",
-      "url": "https://home.treasury.gov/news/press-releases/sb0697",
-      "source": "U.S. Department of the Treasury",
-      "date": "2026-11-20",
-      "coverages": [
         "political_risk",
         "trade_credit"
       ],
@@ -38,138 +18,133 @@
       "tags": [
         "iran",
         "sanctions",
-        "oil",
-        "petroleum"
+        "ofac",
+        "banking"
       ]
     },
     {
-      "id": "cnbcafrica-reuters-senegal-budget-2026-11-19",
-      "title": "Senegal’s president says he will implement 2026 budget changes by decree",
-      "summary": "Reuters, in a report published by CNBC Africa on 19 November 2026, said President Bassirou Diomaye Faye would implement changes to the 2026 budget by decree after parliament rejected them, and that lawmakers had also voted against a 2027 budget bill. The report said the bills are key to advancing an IMF staff-level agreement for a three-year $2.2 billion programme that still requires Executive Board approval, and that the government has agreed to rework its debt under the G20 Common Framework.",
-      "url": "https://www.cnbcafrica.com/2026/senegal-president-implements-2026-budget-changes-by-decree-amid-impasse-with-parliament",
-      "source": "CNBC Africa (Reuters)",
-      "date": "2026-11-19",
+      "id": "mppef-venezuela-renace-debt-2026-11-24",
+      "title": "Venezuela puts identified public-sector liabilities at US$237.5 billion and plans a comprehensive restructuring",
+      "summary": "Venezuela's 'Venezuela Renace' programme, published by the Ministry of Economy and Finance in November 2026, says public debt is in protracted default and that identified public-sector liabilities were US$237.5 billion at end-2025, about 242% of GDP. It lists US$110.1 billion of Eurobonds and US$67.3 billion of non-financial PDVSA obligations, including about US$17.1 billion of supplier debt, and says the government will pursue a comprehensive restructuring of external liabilities.",
+      "url": "https://www.mppef.gob.ve/wp-content/uploads/2026/11/Plan-Venezuela-Renace-vEN.pdf",
+      "source": "Venezuela Ministry of Economy and Finance",
+      "date": "2026-11-24",
       "coverages": [
         "political_risk",
         "trade_credit"
       ],
       "hotspot_ids": [
-        "sen"
+        "ven"
       ],
       "tags": [
-        "senegal",
+        "venezuela",
         "sovereign debt",
-        "imf",
-        "budget"
+        "pdvsa",
+        "restructuring"
       ]
     },
     {
-      "id": "brecorder-reuters-ukraine-port-2026-11-19",
-      "title": "Russia says strikes hit Odesa power substations, Chornomorsk port fuel storage and a cargo ship",
-      "summary": "Reuters, in a report published by Business Recorder on 19 November 2026, said Russia’s defence ministry reported overnight drone strikes on two power substations in the Odesa region, fuel-storage facilities at the port of Chornomorsk, and a cargo ship the ministry said was carrying dual-use goods to Odesa. The ministry also said a power substation in Sumy was struck.",
-      "url": "https://www.brecorder.com/news/40449696",
-      "source": "Business Recorder (Reuters)",
-      "date": "2026-11-19",
+      "id": "semafor-drc-mine-ownership-decree-2026-11-24",
+      "title": "DR Congo sets end-January deadline for decree on Congolese shareholdings in mining companies",
+      "summary": "Semafor reported on 24 November 2026 that DR Congo mines minister Louis Watum said a decree requiring foreign mining companies to open their local units to Congolese shareholders would be implemented by the end of January, despite no agreement with companies on key terms. The decree would apply a 2018 rule reserving 10% of mining companies' shares for Congolese citizens, on top of the state's mandatory 10% stake. Miners have reportedly questioned how the shares would be priced and whether the rule applies to mines that predate it.",
+      "url": "https://www.semafor.com/article/11/24/2026/dr-congo-sets-deadline-for-local-mine-ownership-decree",
+      "source": "Semafor",
+      "date": "2026-11-24",
       "coverages": [
         "political_risk"
       ],
       "hotspot_ids": [
-        "ukr"
+        "cod"
       ],
       "tags": [
-        "ukraine",
-        "political violence",
-        "ports",
+        "drc",
+        "mining",
+        "local ownership",
+        "copper",
+        "cobalt"
+      ]
+    },
+    {
+      "id": "allenandgledhill-myanmar-fx-easing-2026-11-25",
+      "title": "Myanmar's central bank eases rules on import payments and export-earnings retention",
+      "summary": "Allen & Gledhill wrote on 25 November 2026 that the Central Bank of Myanmar on 4 November introduced a mechanism letting importers buy and remit foreign currency in three stages (30%, 40% and 30% of the licensed import value), subject to documentation and central bank approval. On 9 November the bank extended from 30 to 45 days the period exporters may keep the usable portion of export earnings in foreign-currency accounts. The firm said access to foreign currency for import payments remains subject to central bank scrutiny.",
+      "url": "https://www.allenandgledhill.com/perspectives/articles/34889/mmkh-myanmar-eases-foreign-exchange-restrictions-on-import-payments-and-export-earnings",
+      "source": "Allen & Gledhill",
+      "date": "2026-11-25",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "mmr"
+      ],
+      "tags": [
+        "myanmar",
+        "foreign exchange",
+        "transfer risk",
+        "imports"
+      ]
+    },
+    {
+      "id": "cnbcafrica-reuters-ethiopia-bond-exchange-2026-11-26",
+      "title": "Ethiopia launches exchange offer for its defaulted US$1 billion Eurobond",
+      "summary": "Reuters, in a report published by CNBC Africa on 26 November 2026, said Ethiopia launched a formal exchange offer for its defaulted US$1 billion international bond, running to 11 December with settlement expected on 18 December. The offer would issue a new US$880 million bond at 6.15% repaid in instalments through 2029, a 12% principal cut, and needs approval from holders of at least 75% of the bond; an ad hoc committee holding about 45% backs it. If approved, it would end a default that began in December 2023.",
+      "url": "https://www.cnbcafrica.com/2026/ethiopia-launches-1-billion-bond-exchange-as-debt-overhaul-nears-end",
+      "source": "CNBC Africa (Reuters)",
+      "date": "2026-11-26",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "eth"
+      ],
+      "tags": [
+        "ethiopia",
+        "sovereign debt",
+        "eurobond",
+        "common framework"
+      ]
+    },
+    {
+      "id": "reuters-houthis-jeddah-port-2026-11-29",
+      "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port; Saudi authorities have not confirmed",
+      "summary": "Reuters reported on 29 November 2026 that Yemen's Houthis said they attacked Saudi Arabia's Jeddah port and two gas facilities in the Eastern Province, and that Saudi authorities had not confirmed or issued a statement about an attack. The Saudi-led coalition said it destroyed five Houthi-linked 'operational capabilities' at Yemen's Ras Isa fuel port, and the Houthis urged shipping companies to withdraw vessels from Saudi Red Sea ports.",
+      "url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
+      "source": "Reuters",
+      "date": "2026-11-29",
+      "coverages": [
+        "political_risk"
+      ],
+      "hotspot_ids": [
+        "yem"
+      ],
+      "tags": [
+        "yemen",
+        "saudi arabia",
+        "red sea",
+        "ports"
+      ]
+    },
+    {
+      "id": "centcom-hormuz-mine-laying-drone-2026-11-29",
+      "title": "CENTCOM says it destroyed an IRGC sea drone attempting to lay mines in the Strait of Hormuz",
+      "summary": "U.S. Central Command said on 29 November 2026 that its forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, destroying it before any mines were laid, and that primary transit routes through the strait remain clear of sea mines. CENTCOM said more than 4,000 commercial vessels have transited the strait under U.S. military protection in recent months.",
+      "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+      "source": "U.S. Central Command",
+      "date": "2026-11-29",
+      "coverages": [
+        "political_risk"
+      ],
+      "hotspot_ids": [
+        "strait-of-hormuz",
+        "irn"
+      ],
+      "tags": [
+        "strait of hormuz",
+        "iran",
         "shipping",
-        "energy"
-      ]
-    },
-    {
-      "id": "gazette-canada-iran-relisting-2026-11-18",
-      "title": "Canada Gazette publishes the relisting of 11 Iranian oil, nuclear, bank and insurance entities",
-      "summary": "The 18 November 2026 Canada Gazette published SOR/2026-234, registered on 5 November 2026, adding 11 entities to the Special Economic Measures (Iran) Regulations, including the National Iranian Oil Company, National Iranian Tanker Company, Bank Mellat, Bank Melli Iran, the Export Development Bank of Iran and Iran Insurance Company. The regulatory impact statement says the entities were listed in 2013, delisted in 2016, and are being relisted, and that the measures freeze assets they may hold in Canada and prohibit persons in Canada and Canadians abroad from making property available to them.",
-      "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors234-eng.html",
-      "source": "Canada Gazette",
-      "date": "2026-11-18",
-      "coverages": [
-        "political_risk",
-        "trade_credit"
-      ],
-      "hotspot_ids": [
-        "irn"
-      ],
-      "tags": [
-        "iran",
-        "canada",
-        "sanctions",
-        "oil",
-        "banks"
-      ]
-    },
-    {
-      "id": "treasury-hizballah-gold-2026-11-18",
-      "title": "U.S. Treasury designates a Lebanon- and Türkiye-based gold and cash network",
-      "summary": "On 18 November 2026 the U.S. Treasury designated the Lebanon-based Wa Ta'awanu Association and members of a Lebanon- and Türkiye-based gold and cash network it said moves funds from Iran’s Islamic Revolutionary Guard Corps-Qods Force to Hizballah. The designated companies include Lebanon-based Gold Global Company and Türkiye-based Sankari Gold. Treasury said property of the designated persons in the United States or held by U.S. persons is blocked unless authorized.",
-      "url": "https://home.treasury.gov/news/press-releases/sb0692",
-      "source": "U.S. Department of the Treasury",
-      "date": "2026-11-18",
-      "coverages": [
-        "political_risk",
-        "trade_credit"
-      ],
-      "hotspot_ids": [
-        "lbn",
-        "tur",
-        "irn"
-      ],
-      "tags": [
-        "lebanon",
-        "turkiye",
-        "iran",
-        "sanctions",
-        "gold"
-      ]
-    },
-    {
-      "id": "mena-egypt-imf-review-2026-11-18",
-      "title": "IMF staff and Egypt reach agreement on the final Extended Fund Facility review",
-      "summary": "The Middle East News Agency reported on 18 November 2026 that IMF staff and Egypt reached a staff-level agreement on the eighth and final Extended Fund Facility review and the third Resilience and Sustainability Facility review, subject to Executive Board approval. The report said approval would release about US$1.5 billion under the EFF and up to about US$0.8 billion under the RSF. It said the authorities had allowed the exchange rate to adjust after higher imports widened the current-account deficit, and that gross reserves remained above the IMF’s reserve-adequacy metric.",
-      "url": "https://mena.org.eg/en/news/open-imf-egypt-reach-stafflevel-58124f76-68ad-4fd5-a148-2720b7dc2a67",
-      "source": "Middle East News Agency",
-      "date": "2026-11-18",
-      "coverages": [
-        "political_risk",
-        "trade_credit"
-      ],
-      "hotspot_ids": [
-        "egy"
-      ],
-      "tags": [
-        "egypt",
-        "imf",
-        "exchange rate",
-        "sovereign financing"
-      ]
-    },
-    {
-      "id": "gtr-berne-union-h1-2026-11-18",
-      "title": "Berne Union members underwrote US$2.9tn in the first half of 2026",
-      "summary": "Global Trade Review reported on 18 November 2026 that Berne Union members underwrote US$2.9 trillion of export-credit and investment-insurance risk in the first half of 2026. New medium- and long-term cover was US$125 billion, 26 percent higher than a year earlier, while short-term cover was about 5 percent higher; the Berne Union said political risk insurance continued a long-term decline because new cover was not replacing policies running off. Claims were US$4 billion in the first half, compared with US$3.4 billion a year earlier, and Export Development Canada’s Leah Gilbert Morris was chosen as Berne Union president for a two-year term.",
-      "url": "https://www.gtreview.com/news/global/export-credit-cover-continues-growth-run-berne-union-figures-show/",
-      "source": "Global Trade Review",
-      "date": "2026-11-18",
-      "coverages": [
-        "trade_credit",
-        "political_risk"
-      ],
-      "hotspot_ids": [],
-      "tags": [
-        "export credit",
-        "trade credit",
-        "political risk",
-        "canada",
-        "edc",
-        "berne union"
+        "political violence"
       ]
     }
   ]

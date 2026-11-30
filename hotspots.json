@@ -1,17 +1,17 @@
 {
-  "_comment": "Source of truth for the trade risk map. A weekly updater may edit this file in a pull request and should not rewrite map.html. Keep these keys stable. Hotspot keys: id, name, iso3 (string or null), kind (country|region), lat, lng, location_basis (country_centroid|named_place), oecd_category (integer or null), oecd_previous (integer or null), oecd_valid_as_of (YYYY-MM-DD or null), oecd_source_url (string or null), oecd_notes (array of OECD footnote numbers as strings), coverages (subset of political_risk, trade_credit, kidnap_ransom), exposures (subset of expropriation, currency_inconvertibility, political_violence, contract_frustration, sovereign_default, buyer_default, sanctions), notes, source_url, last_verified (YYYY-MM-DD). Country coordinates are latlng centroids from https://github.com/mledoze/countries (retrieved 2026-11-10). OECD iso3 XKV (Kosovo) uses that dataset's Kosovo centroid, stored there as cca3 UNK. Do not invent OECD categories. Copy them from the current official PDF. High-income participants marked unclassified, and OECD notes (5), (6), (7), and (8), have no category and are not pinned. Do not add a narrative or an exposure unless a URL in source_url or the notes supports it. kidnap_ransom is not implied by a high OECD category. Bab el-Mandeb uses the OpenStreetMap centroid of relation 11169730.",
-  "lastUpdated": "2026-11-23",
+  "_comment": "Source of truth for the trade risk map. A weekly updater may edit this file in a pull request and should not rewrite map.html. Keep these keys stable. Hotspot keys: id, name, iso3 (string or null), kind (country|region), lat, lng, location_basis (country_centroid|named_place), oecd_category (integer or null), oecd_previous (integer or null), oecd_valid_as_of (YYYY-MM-DD or null), oecd_source_url (string or null), oecd_notes (array of OECD footnote numbers as strings), coverages (subset of political_risk, trade_credit, kidnap_ransom), exposures (subset of expropriation, currency_inconvertibility, political_violence, contract_frustration, sovereign_default, buyer_default, sanctions), notes, source_url, last_verified (YYYY-MM-DD). Country coordinates are latlng centroids from https://github.com/mledoze/countries (retrieved 2026-11-10). OECD iso3 XKV (Kosovo) uses that dataset's Kosovo centroid, stored there as cca3 UNK. Do not invent OECD categories. Copy them from the current official PDF. High-income participants marked unclassified, and OECD notes (5), (6), (7), and (8), have no category and are not pinned. Do not add a narrative or an exposure unless a URL in source_url or the notes supports it. kidnap_ransom is not implied by a high OECD category. Bab el-Mandeb uses the OpenStreetMap centroid of relation 11169730. Strait of Hormuz uses the OpenStreetMap centroid of relation 9326284.",
+  "lastUpdated": "2026-11-30",
   "schemaVersion": 1,
   "sources": [
     {
       "name": "OECD Country Risk Classification page",
       "url": "https://www.oecd.org/en/topics/sub-issues/country-risk-classification.html",
-      "retrieved": "2026-11-23"
+      "retrieved": "2026-11-30"
     },
     {
       "name": "OECD prevailing country risk classification, English PDF, valid as of 16 October 2026",
       "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
-      "retrieved": "2026-11-23"
+      "retrieved": "2026-11-30"
     },
     {
       "name": "Country centroids (mledoze/countries latlng)",
@@ -167,6 +167,56 @@
       "name": "Middle East News Agency on the IMF staff-level agreement with Egypt, 18 November 2026",
       "url": "https://mena.org.eg/en/news/open-imf-egypt-reach-stafflevel-58124f76-68ad-4fd5-a148-2720b7dc2a67",
       "retrieved": "2026-11-23"
+    },
+    {
+      "name": "U.S. Treasury OFAC designations of Iranian shadow-banking networks, 23 November 2026",
+      "url": "https://home.treasury.gov/news/press-releases/sb0699",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Venezuela Ministry of Economy and Finance, Venezuela Renace programme, November 2026",
+      "url": "https://www.mppef.gob.ve/wp-content/uploads/2026/11/Plan-Venezuela-Renace-vEN.pdf",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Semafor on DR Congo local mine ownership decree, 24 November 2026",
+      "url": "https://www.semafor.com/article/11/24/2026/dr-congo-sets-deadline-for-local-mine-ownership-decree",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Allen & Gledhill on Myanmar foreign exchange measures, 25 November 2026",
+      "url": "https://www.allenandgledhill.com/perspectives/articles/34889/mmkh-myanmar-eases-foreign-exchange-restrictions-on-import-payments-and-export-earnings",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Reuters report, via CNBC Africa, on Ethiopia's bond exchange, 26 November 2026",
+      "url": "https://www.cnbcafrica.com/2026/ethiopia-launches-1-billion-bond-exchange-as-debt-overhaul-nears-end",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Reuters on Houthi and coalition strikes on ports, 29 November 2026",
+      "url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "OpenStreetMap relation for the Strait of Hormuz",
+      "url": "https://www.openstreetmap.org/relation/9326284",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "U.S. Maritime Administration advisory 2026-011",
+      "url": "https://www.maritime.dot.gov/msci/2026-011-persian-gulf-strait-hormuz-and-gulf-oman-iranian-attacks-commercial-vessels",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Xinhua on IRGC statement about tankers in the Strait of Hormuz, 28 November 2026",
+      "url": "https://english.news.cn/20261128/c90613af77d94e459d12fabd6e6a6eb7/c.html",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "U.S. Central Command on a mine-laying sea drone in the Strait of Hormuz, 29 November 2026",
+      "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+      "retrieved": "2026-11-30"
     }
   ],
   "hotspots": [
@@ -778,11 +828,12 @@
         "trade_credit"
       ],
       "exposures": [
-        "political_violence"
+        "political_violence",
+        "expropriation"
       ],
-      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 28 October 2026, the U.S. Treasury said the M23 armed group, with support from Rwanda’s security forces, has captured population centers and mining areas in eastern Democratic Republic of the Congo, including gold mines in South Kivu and the Rubaya coltan-mining area in North Kivu. The release said civilians in M23-controlled mining areas have been subjected to forced labor, and it designated the Rwandan Ministry of Defence and Zigama Credit and Savings Society for supporting that activity.",
-      "source_url": "https://home.treasury.gov/news/press-releases/sb0668",
-      "last_verified": "2026-11-10"
+      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 28 October 2026, the U.S. Treasury said the M23 armed group, with support from Rwanda’s security forces, has captured population centers and mining areas in eastern Democratic Republic of the Congo, including gold mines in South Kivu and the Rubaya coltan-mining area in North Kivu. The release said civilians in M23-controlled mining areas have been subjected to forced labor, and it designated the Rwandan Ministry of Defence and Zigama Credit and Savings Society for supporting that activity. On 24 November 2026, Semafor reported that mines minister Louis Watum said a decree requiring foreign mining companies to open their local units to Congolese shareholders would be implemented by the end of January, applying a 2018 rule reserving 10 percent of mining companies' shares for Congolese citizens on top of the state's mandatory 10 percent stake. The report said miners have questioned how the shares would be priced and whether the rule applies to mines that predate it. Expropriation is listed for the risk of a required transfer of shareholdings, not as a finding that any asset has been taken.",
+      "source_url": "https://www.semafor.com/article/11/24/2026/dr-congo-sets-deadline-for-local-mine-ownership-decree",
+      "last_verified": "2026-11-30"
     },
     {
       "id": "dji",
@@ -959,10 +1010,12 @@
         "political_risk",
         "trade_credit"
       ],
-      "exposures": [],
-      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market.",
-      "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
-      "last_verified": "2026-11-10"
+      "exposures": [
+        "sovereign_default"
+      ],
+      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 26 November 2026, Reuters reported, in an article published by CNBC Africa, that Ethiopia launched a formal exchange offer for its defaulted USD 1 billion international bond, running to 11 December with settlement expected on 18 December. The offer would issue a new USD 880 million bond at 6.15 percent repaid through 2029, a 12 percent principal cut, and needs approval from holders of at least 75 percent of the bond. If approved, it would end a default that began in December 2023.",
+      "source_url": "https://www.cnbcafrica.com/2026/ethiopia-launches-1-billion-bond-exchange-as-debt-overhaul-nears-end",
+      "last_verified": "2026-11-30"
     },
     {
       "id": "fji",
@@ -1212,9 +1265,9 @@
       "exposures": [
         "sanctions"
       ],
-      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 14 September 2026, the U.S. Treasury’s Office of Foreign Assets Control designated VTB Bank for correspondent relationships with sanctioned Iranian banks and said foreign financial institutions that keep dealing with the Iranian regime face secondary sanctions risk. Sanctions of this kind can affect contracts and the collection of payment. On 6 November 2026, OFAC designated eight Canada-based money services businesses that it said exchange Iranian rials and other currencies for digital assets and move assets into and out of Iran. Treasury said the action was coordinated with FINTRAC, Canada’s financial intelligence unit, and that property of the designated persons in the United States or held by U.S. persons is blocked unless authorized. On 18 November 2026, the Canada Gazette published SOR/2026-234, registered on 5 November 2026, adding 11 entities to Schedule 1 of the Special Economic Measures (Iran) Regulations, including the National Iranian Oil Company, the National Iranian Tanker Company, Bank Mellat, Bank Melli Iran, the Export Development Bank of Iran and Iran Insurance Company. The regulatory impact statement says these entities were listed in 2013, delisted in 2016 and are being relisted, and that the measures freeze assets they may hold in Canada and prohibit persons in Canada and Canadians abroad from making property available to them. The same day, OFAC designated a Lebanon- and Türkiye-based gold and cash network that Treasury said transfers funds from the Islamic Revolutionary Guard Corps-Qods Force. On 20 November 2026, OFAC designated Mohammad Javad Bavand and Majid Taj under Executive Order 13902 for operating in the petroleum sector of the Iranian economy, and designated Mohammadhossein Servati and Mojtaba Arabnejad under Executive Order 13224. Treasury said the action targets intermediaries used to sell Iranian oil abroad, and that property of the designated persons in the United States or held by U.S. persons is blocked unless authorized.",
-      "source_url": "https://home.treasury.gov/news/press-releases/sb0697",
-      "last_verified": "2026-11-23"
+      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 14 September 2026, the U.S. Treasury’s Office of Foreign Assets Control designated VTB Bank for correspondent relationships with sanctioned Iranian banks and said foreign financial institutions that keep dealing with the Iranian regime face secondary sanctions risk. Sanctions of this kind can affect contracts and the collection of payment. On 6 November 2026, OFAC designated eight Canada-based money services businesses that it said exchange Iranian rials and other currencies for digital assets and move assets into and out of Iran. Treasury said the action was coordinated with FINTRAC, Canada’s financial intelligence unit, and that property of the designated persons in the United States or held by U.S. persons is blocked unless authorized. On 18 November 2026, the Canada Gazette published SOR/2026-234, registered on 5 November 2026, adding 11 entities to Schedule 1 of the Special Economic Measures (Iran) Regulations, including the National Iranian Oil Company, the National Iranian Tanker Company, Bank Mellat, Bank Melli Iran, the Export Development Bank of Iran and Iran Insurance Company. The regulatory impact statement says these entities were listed in 2013, delisted in 2016 and are being relisted, and that the measures freeze assets they may hold in Canada and prohibit persons in Canada and Canadians abroad from making property available to them. The same day, OFAC designated a Lebanon- and Türkiye-based gold and cash network that Treasury said transfers funds from the Islamic Revolutionary Guard Corps-Qods Force. On 20 November 2026, OFAC designated Mohammad Javad Bavand and Majid Taj under Executive Order 13902 for operating in the petroleum sector of the Iranian economy, and designated Mohammadhossein Servati and Mojtaba Arabnejad under Executive Order 13224. Treasury said the action targets intermediaries used to sell Iranian oil abroad, and that property of the designated persons in the United States or held by U.S. persons is blocked unless authorized. On 23 November 2026, the U.S. Treasury said it sanctioned over two dozen Iranian exchange houses, front companies, and key personnel that it says move funds for Iran's remaining foreign trade, most prominently through front companies in Dubai and Hong Kong, and designated the Iran Center for Exchange of Currency and Gold, which it says matches exporters earning foreign currency with importers who need it.",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0699",
+      "last_verified": "2026-11-30"
     },
     {
       "id": "irq",
@@ -1706,9 +1759,9 @@
         "expropriation",
         "currency_inconvertibility"
       ],
-      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. An Office of the UN High Commissioner for Human Rights release dated 25 August 2026, on a report covering 1 June 2025 to 31 May 2026, describes airstrikes, arson, displacement, and denial of assistance by Myanmar’s military, and records unlawful confiscation of land and residential property. On 3 November 2026, UN News reported that UNICEF said an airstrike hit an educational centre used by displaced families in Loikaw Township, Kayah state, with three children reported killed and five injured, and that further airstrikes in Rakhine state included one on a temporary healthcare facility. On 10 November 2026, Xinhua reported that the Central Bank of Myanmar extended, from 30 days to 45 days, the period during which exporters may retain the portion of export earnings they are allowed to use at their discretion in private foreign-currency accounts. The previous 30-day period was set by a notification dated 16 August 2022.",
-      "source_url": "https://www.ohchr.org/en/press-releases/2026/08/human-rights-situation-myanmar-plummets-new-low-amid-unrelenting-violations",
-      "last_verified": "2026-11-16"
+      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. An Office of the UN High Commissioner for Human Rights release dated 25 August 2026, on a report covering 1 June 2025 to 31 May 2026, describes airstrikes, arson, displacement, and denial of assistance by Myanmar’s military, and records unlawful confiscation of land and residential property. On 3 November 2026, UN News reported that UNICEF said an airstrike hit an educational centre used by displaced families in Loikaw Township, Kayah state, with three children reported killed and five injured, and that further airstrikes in Rakhine state included one on a temporary healthcare facility. On 10 November 2026, Xinhua reported that the Central Bank of Myanmar extended, from 30 days to 45 days, the period during which exporters may retain the portion of export earnings they are allowed to use at their discretion in private foreign-currency accounts. The previous 30-day period was set by a notification dated 16 August 2022. On 25 November 2026, Allen & Gledhill wrote that the Central Bank of Myanmar on 4 November introduced a mechanism letting importers buy and remit foreign currency in three stages (30, 40 and 30 percent of the licensed import value), subject to documentation and central bank approval, and said access to foreign currency for import payments remains subject to central bank scrutiny.",
+      "source_url": "https://www.allenandgledhill.com/perspectives/articles/34889/mmkh-myanmar-eases-foreign-exchange-restrictions-on-import-payments-and-export-earnings",
+      "last_verified": "2026-11-30"
     },
     {
       "id": "nam",
@@ -2360,10 +2413,13 @@
         "political_risk",
         "trade_credit"
       ],
-      "exposures": [],
-      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market.",
-      "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
-      "last_verified": "2026-11-10"
+      "exposures": [
+        "sovereign_default",
+        "buyer_default"
+      ],
+      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. Venezuela's Ministry of Economy and Finance published the 'Venezuela Renace' programme in November 2026. It says public debt is in protracted default since 2017 and that identified public-sector liabilities were USD 237.5 billion at end-2025, about 242 percent of GDP, including USD 110.1 billion of Eurobonds and USD 67.3 billion of non-financial PDVSA obligations, of which about USD 17.1 billion is supplier debt. It says the government will pursue a comprehensive restructuring of external liabilities. Buyer default is listed because the programme reports unpaid PDVSA supplier and other commercial obligations.",
+      "source_url": "https://www.mppef.gob.ve/wp-content/uploads/2026/11/Plan-Venezuela-Renace-vEN.pdf",
+      "last_verified": "2026-11-30"
     },
     {
       "id": "pse",
@@ -2404,10 +2460,12 @@
         "political_risk",
         "trade_credit"
       ],
-      "exposures": [],
-      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market.",
-      "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
-      "last_verified": "2026-11-10"
+      "exposures": [
+        "political_violence"
+      ],
+      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 29 November 2026, Reuters reported that the Saudi-led coalition said it destroyed five Houthi-linked 'operational capabilities' at Ras Isa, the main port for fuel imports into Houthi-controlled areas, and that the Houthis said they attacked Saudi Arabia's Jeddah port and two gas facilities in the Eastern Province; Saudi authorities had not confirmed an attack. The Houthis urged shipping companies to withdraw vessels from Saudi Red Sea ports.",
+      "source_url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
+      "last_verified": "2026-11-30"
     },
     {
       "id": "zmb",
@@ -2452,6 +2510,29 @@
       "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market.",
       "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
       "last_verified": "2026-11-10"
+    },
+    {
+      "id": "strait-of-hormuz",
+      "name": "Strait of Hormuz",
+      "iso3": null,
+      "kind": "region",
+      "lat": 26.4494061,
+      "lng": 56.2027702,
+      "location_basis": "named_place",
+      "oecd_category": null,
+      "oecd_previous": null,
+      "oecd_valid_as_of": null,
+      "oecd_source_url": null,
+      "oecd_notes": [],
+      "coverages": [
+        "political_risk"
+      ],
+      "exposures": [
+        "political_violence"
+      ],
+      "notes": "This pin marks the Strait of Hormuz, at the OpenStreetMap centroid of the strait (relation 9326284), not a country score. There is no OECD category for a shipping lane. U.S. Maritime Advisory 2026-011, active from 9 September 2026 to 8 March 2027, says Iran continues to threaten and conduct strikes on commercial vessels transiting the Persian Gulf, Strait of Hormuz and Gulf of Oman, including with missiles, armed drones and armed unmanned surface vessels. On 28 November 2026, Xinhua reported that the navy of Iran's Islamic Revolution Guard Corps said two oil tankers hit naval mines in the strait. On 29 November 2026, U.S. Central Command said its forces destroyed an Iranian unmanned surface vessel attempting to lay sea mines in the strait before any mines were laid, that primary transit routes remain clear of sea mines, and that more than 4,000 commercial vessels have transited the strait under U.S. military protection in recent months. Political risk is listed for political violence affecting goods and vessels in transit.",
+      "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+      "last_verified": "2026-11-30"
     }
   ]
 }
