@@ -1,13 +1,76 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-07",
   "articles": [
     {
-      "id": "treasury-iran-shadow-banking-2026-11-23",
-      "title": "U.S. Treasury sanctions Iranian exchange houses and front companies in shadow-banking action",
-      "summary": "The U.S. Treasury said on 23 November 2026 that it sanctioned over two dozen Iranian exchange houses, front companies and key personnel that it says move funds for Iran's remaining foreign trade, most prominently through front companies in Dubai and Hong Kong. OFAC also designated the Iran Center for Exchange of Currency and Gold, which Treasury says matches exporters earning foreign currency with importers who need it. Treasury said foreign financial institutions that knowingly facilitate significant transactions for designated persons may face restrictions on U.S. correspondent or payable-through accounts.",
-      "url": "https://home.treasury.gov/news/press-releases/sb0699",
+      "id": "brazil-venezuela-debt-dialogue-2026-11-30",
+      "title": "Brazil and Venezuela agree to discuss outstanding debt and restart trade talks",
+      "summary": "Brazil's Ministry of Foreign Affairs published a joint declaration of the Brazilian and Venezuelan foreign ministers, meeting in Brasília on 30 November 2026 under a mandate from Presidents Luiz Inácio Lula da Silva and Delcy Rodríguez. They agreed to restart negotiations on a new trade agreement and to promote dialogue on ways to address outstanding debt so as to enable cooperation in energy, oil and gas, and infrastructure. The declaration sets no amount and no payment timetable, and instructs both foreign ministries to prepare an action plan.",
+      "url": "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/declaracao-conjunta-dos-ministros-das-relacoes-exteriores-da-republica-federativa-do-brasil-e-da-republica-bolivariana-da-venezuela/",
+      "source": "Brazil Ministry of Foreign Affairs",
+      "date": "2026-11-30",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "ven"
+      ],
+      "tags": [
+        "venezuela",
+        "brazil",
+        "sovereign debt",
+        "trade"
+      ]
+    },
+    {
+      "id": "lusa-mozambique-fx-monitoring-2026-11-30",
+      "title": "Bank of Mozambique starts real-time monitoring of foreign-currency trades",
+      "summary": "Lusa reported on 30 November 2026 that Bank of Mozambique governor Felisberto Navalha said the central bank had begun testing a platform to monitor foreign-currency purchases and sales in real time, starting with trades between commercial banks. He said exporters would be added from 15 December and the main importers at the end of December, with the full circuit expected to be visible from January. Lusa reported that companies continue to complain of a shortage of foreign currency for imports, even as commercial banks' foreign-currency purchases from January through November 2026 were US$7.94 billion and sales to customers were US$7.87 billion.",
+      "url": "https://www.noticiasaominuto.com/economia/3092540/banco-de-mocambique-testa-plataforma-para-acompanhar-mercado-cambial-em-tempo-real",
+      "source": "Lusa (Notícias ao Minuto)",
+      "date": "2026-11-30",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "moz"
+      ],
+      "tags": [
+        "mozambique",
+        "foreign exchange",
+        "imports",
+        "transfer risk"
+      ]
+    },
+    {
+      "id": "gac-russia-missile-sanctions-2026-12-01",
+      "title": "Canada sanctions 41 entities and one individual tied to Russia's missile production",
+      "summary": "Global Affairs Canada said on 1 December 2026 that Foreign Minister Anita Anand announced additional sanctions under the Special Economic Measures (Russia) Regulations, on the margins of the NATO Foreign Ministers' Meeting in Brussels. Canada is sanctioning 41 entities and one individual involved in developing and producing missiles for Russia, including organizations that support production with research, materials and technical components. The release said that, in the past month, Canada has imposed new sanctions on 104 individuals and entities supporting Russia's war effort.",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html",
+      "source": "Global Affairs Canada",
+      "date": "2026-12-01",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "rus"
+      ],
+      "tags": [
+        "russia",
+        "canada",
+        "sanctions",
+        "missiles"
+      ]
+    },
+    {
+      "id": "treasury-ubl-uae-iran-2026-12-02",
+      "title": "U.S. Treasury proposes cutting off a Pakistan-based bank's UAE branches over Iran-linked payments",
+      "summary": "The U.S. Treasury said on 2 December 2026 that FinCEN proposed a rule that would prohibit U.S. financial institutions from opening or maintaining a correspondent account for the United Arab Emirates branches of United Bank Limited. Treasury said those branches had processed more than US$775 million since January 2024 for companies potentially part of Iranian shadow-banking networks. OFAC designated United Bank Limited UAE employee Omer Farooq Butt under Executive Order 13902. Treasury said the proposal applies only to those UAE branches, not to the Pakistan-based bank or its operations elsewhere, and that the public comment period closes 30 days after publication in the Federal Register.",
+      "url": "https://home.treasury.gov/news/press-releases/sb0702",
       "source": "U.S. Department of the Treasury",
-      "date": "2026-11-23",
+      "date": "2026-12-02",
       "coverages": [
         "political_risk",
         "trade_credit"
@@ -19,132 +82,74 @@
         "iran",
         "sanctions",
         "ofac",
+        "fincen",
         "banking"
       ]
     },
     {
-      "id": "mppef-venezuela-renace-debt-2026-11-24",
-      "title": "Venezuela puts identified public-sector liabilities at US$237.5 billion and plans a comprehensive restructuring",
-      "summary": "Venezuela's 'Venezuela Renace' programme, published by the Ministry of Economy and Finance in November 2026, says public debt is in protracted default and that identified public-sector liabilities were US$237.5 billion at end-2025, about 242% of GDP. It lists US$110.1 billion of Eurobonds and US$67.3 billion of non-financial PDVSA obligations, including about US$17.1 billion of supplier debt, and says the government will pursue a comprehensive restructuring of external liabilities.",
-      "url": "https://www.mppef.gob.ve/wp-content/uploads/2026/11/Plan-Venezuela-Renace-vEN.pdf",
-      "source": "Venezuela Ministry of Economy and Finance",
-      "date": "2026-11-24",
+      "id": "bangladesh-bank-fx-import-payments-2026-12-06",
+      "title": "Bangladesh Bank tells designated banks to arrange foreign currency for import payments",
+      "summary": "Bangladesh Bank FEPD-2 Circular Letter No. 04, dated 6 December 2026, says some authorized dealers designated to handle import transactions have been telling customers to buy foreign currency directly from other banks. The circular instructs those dealers to arrange the foreign currency themselves, through their own resources or the interbank market, for import payments and other permissible outward remittances. It also tells other dealers not to sell foreign currency directly to customers for transactions handled by a different designated bank.",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/fepd-2/dec062026fepd-2l04e.pdf",
+      "source": "Bangladesh Bank",
+      "date": "2026-12-06",
       "coverages": [
         "political_risk",
         "trade_credit"
       ],
       "hotspot_ids": [
-        "ven"
+        "bgd"
       ],
       "tags": [
-        "venezuela",
-        "sovereign debt",
-        "pdvsa",
-        "restructuring"
-      ]
-    },
-    {
-      "id": "semafor-drc-mine-ownership-decree-2026-11-24",
-      "title": "DR Congo sets end-January deadline for decree on Congolese shareholdings in mining companies",
-      "summary": "Semafor reported on 24 November 2026 that DR Congo mines minister Louis Watum said a decree requiring foreign mining companies to open their local units to Congolese shareholders would be implemented by the end of January, despite no agreement with companies on key terms. The decree would apply a 2018 rule reserving 10% of mining companies' shares for Congolese citizens, on top of the state's mandatory 10% stake. Miners have reportedly questioned how the shares would be priced and whether the rule applies to mines that predate it.",
-      "url": "https://www.semafor.com/article/11/24/2026/dr-congo-sets-deadline-for-local-mine-ownership-decree",
-      "source": "Semafor",
-      "date": "2026-11-24",
-      "coverages": [
-        "political_risk"
-      ],
-      "hotspot_ids": [
-        "cod"
-      ],
-      "tags": [
-        "drc",
-        "mining",
-        "local ownership",
-        "copper",
-        "cobalt"
-      ]
-    },
-    {
-      "id": "allenandgledhill-myanmar-fx-easing-2026-11-25",
-      "title": "Myanmar's central bank eases rules on import payments and export-earnings retention",
-      "summary": "Allen & Gledhill wrote on 25 November 2026 that the Central Bank of Myanmar on 4 November introduced a mechanism letting importers buy and remit foreign currency in three stages (30%, 40% and 30% of the licensed import value), subject to documentation and central bank approval. On 9 November the bank extended from 30 to 45 days the period exporters may keep the usable portion of export earnings in foreign-currency accounts. The firm said access to foreign currency for import payments remains subject to central bank scrutiny.",
-      "url": "https://www.allenandgledhill.com/perspectives/articles/34889/mmkh-myanmar-eases-foreign-exchange-restrictions-on-import-payments-and-export-earnings",
-      "source": "Allen & Gledhill",
-      "date": "2026-11-25",
-      "coverages": [
-        "political_risk",
-        "trade_credit"
-      ],
-      "hotspot_ids": [
-        "mmr"
-      ],
-      "tags": [
-        "myanmar",
+        "bangladesh",
         "foreign exchange",
-        "transfer risk",
-        "imports"
+        "imports",
+        "transfer risk"
       ]
     },
     {
-      "id": "cnbcafrica-reuters-ethiopia-bond-exchange-2026-11-26",
-      "title": "Ethiopia launches exchange offer for its defaulted US$1 billion Eurobond",
-      "summary": "Reuters, in a report published by CNBC Africa on 26 November 2026, said Ethiopia launched a formal exchange offer for its defaulted US$1 billion international bond, running to 11 December with settlement expected on 18 December. The offer would issue a new US$880 million bond at 6.15% repaid in instalments through 2029, a 12% principal cut, and needs approval from holders of at least 75% of the bond; an ad hoc committee holding about 45% backs it. If approved, it would end a default that began in December 2023.",
-      "url": "https://www.cnbcafrica.com/2026/ethiopia-launches-1-billion-bond-exchange-as-debt-overhaul-nears-end",
-      "source": "CNBC Africa (Reuters)",
-      "date": "2026-11-26",
-      "coverages": [
-        "political_risk",
-        "trade_credit"
-      ],
-      "hotspot_ids": [
-        "eth"
-      ],
-      "tags": [
-        "ethiopia",
-        "sovereign debt",
-        "eurobond",
-        "common framework"
-      ]
-    },
-    {
-      "id": "reuters-houthis-jeddah-port-2026-11-29",
-      "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port; Saudi authorities have not confirmed",
-      "summary": "Reuters reported on 29 November 2026 that Yemen's Houthis said they attacked Saudi Arabia's Jeddah port and two gas facilities in the Eastern Province, and that Saudi authorities had not confirmed or issued a statement about an attack. The Saudi-led coalition said it destroyed five Houthi-linked 'operational capabilities' at Yemen's Ras Isa fuel port, and the Houthis urged shipping companies to withdraw vessels from Saudi Red Sea ports.",
-      "url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
-      "source": "Reuters",
-      "date": "2026-11-29",
+      "id": "jmic-gulf-oman-hormuz-farasan-2026-12-06",
+      "title": "JMIC records tanker attacks off the UAE coast and a strike on Saudi Arabia's Farasan port",
+      "summary": "The Joint Maritime Information Center's Update 120, issued on 6 December 2026, recorded five tanker attacks in the Gulf of Oman on 4-6 December at anchorages off Fujairah, Khor Fakkan and Dibba, including the tanker DESH VIRAAT. It said crew members were injured or taken to hospital from two of the vessels. JMIC said U.S. Central Command reported that on 3 December U.S. aircraft destroyed a second IRGC unmanned surface vessel attempting to lay mines in the Strait of Hormuz, that one tanker has been struck in the strait since 1 December, and that Iranian claims of mine strikes on tankers have not been confirmed. It also said the Saudi-led coalition reported that a Houthi ballistic missile hit a pier at Farasan port on 5 December, causing limited material damage and no injuries, and that no corroborated attack on commercial shipping in the Red Sea has been reported since 24 August 2026.",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+      "source": "Joint Maritime Information Center (UKMTO)",
+      "date": "2026-12-06",
       "coverages": [
         "political_risk"
       ],
       "hotspot_ids": [
-        "yem"
-      ],
-      "tags": [
-        "yemen",
-        "saudi arabia",
-        "red sea",
-        "ports"
-      ]
-    },
-    {
-      "id": "centcom-hormuz-mine-laying-drone-2026-11-29",
-      "title": "CENTCOM says it destroyed an IRGC sea drone attempting to lay mines in the Strait of Hormuz",
-      "summary": "U.S. Central Command said on 29 November 2026 that its forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, destroying it before any mines were laid, and that primary transit routes through the strait remain clear of sea mines. CENTCOM said more than 4,000 commercial vessels have transited the strait under U.S. military protection in recent months.",
-      "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
-      "source": "U.S. Central Command",
-      "date": "2026-11-29",
-      "coverages": [
-        "political_risk"
-      ],
-      "hotspot_ids": [
+        "gulf-of-oman",
         "strait-of-hormuz",
+        "yem",
         "irn"
       ],
       "tags": [
+        "gulf of oman",
         "strait of hormuz",
-        "iran",
+        "yemen",
         "shipping",
         "political violence"
+      ]
+    },
+    {
+      "id": "cbr-cross-border-transfer-limits-2026-12-07",
+      "title": "Bank of Russia extends limits on cross-border transfers by non-residents from listed countries",
+      "summary": "The Bank of Russia said on 7 December 2026 that, from 8 December 2026 through 7 June 2027, existing restrictions remain in force. Non-resident individuals from countries it describes as unfriendly who work in Russia may make cross-border transfers only up to the amount of their wages. The ban on cross-border transfers continues for other non-resident individuals from those countries and for legal entities from those countries. The bank said the ban does not apply to foreign companies controlled by Russian legal entities or individuals, or to transfers from In-type accounts by foreign investors in the Russian financial market.",
+      "url": "https://www.cbr.ru/eng/press/event/?id=33056",
+      "source": "Bank of Russia",
+      "date": "2026-12-07",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "rus"
+      ],
+      "tags": [
+        "russia",
+        "transfer risk",
+        "foreign exchange",
+        "capital controls"
       ]
     }
   ]
