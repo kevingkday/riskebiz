@@ -1,17 +1,17 @@
 {
-  "_comment": "Source of truth for the trade risk map. A weekly updater may edit this file in a pull request and should not rewrite map.html. Keep these keys stable. Hotspot keys: id, name, iso3 (string or null), kind (country|region), lat, lng, location_basis (country_centroid|named_place), oecd_category (integer or null), oecd_previous (integer or null), oecd_valid_as_of (YYYY-MM-DD or null), oecd_source_url (string or null), oecd_notes (array of OECD footnote numbers as strings), coverages (subset of political_risk, trade_credit, kidnap_ransom), exposures (subset of expropriation, currency_inconvertibility, political_violence, contract_frustration, sovereign_default, buyer_default, sanctions), notes, source_url, last_verified (YYYY-MM-DD). Country coordinates are latlng centroids from https://github.com/mledoze/countries (retrieved 2026-11-10). OECD iso3 XKV (Kosovo) uses that dataset's Kosovo centroid, stored there as cca3 UNK. Do not invent OECD categories. Copy them from the current official PDF. High-income participants marked unclassified, and OECD notes (5), (6), (7), and (8), have no category and are not pinned. Do not add a narrative or an exposure unless a URL in source_url or the notes supports it. kidnap_ransom is not implied by a high OECD category. Bab el-Mandeb uses the OpenStreetMap centroid of relation 11169730. Strait of Hormuz uses the OpenStreetMap centroid of relation 9326284.",
-  "lastUpdated": "2026-11-30",
+  "_comment": "Source of truth for the trade risk map. A weekly updater may edit this file in a pull request and should not rewrite map.html. Keep these keys stable. Hotspot keys: id, name, iso3 (string or null), kind (country|region), lat, lng, location_basis (country_centroid|named_place), oecd_category (integer or null), oecd_previous (integer or null), oecd_valid_as_of (YYYY-MM-DD or null), oecd_source_url (string or null), oecd_notes (array of OECD footnote numbers as strings), coverages (subset of political_risk, trade_credit, kidnap_ransom), exposures (subset of expropriation, currency_inconvertibility, political_violence, contract_frustration, sovereign_default, buyer_default, sanctions), notes, source_url, last_verified (YYYY-MM-DD). Country coordinates are latlng centroids from https://github.com/mledoze/countries (retrieved 2026-11-10). OECD iso3 XKV (Kosovo) uses that dataset's Kosovo centroid, stored there as cca3 UNK. Do not invent OECD categories. Copy them from the current official PDF. High-income participants marked unclassified, and OECD notes (5), (6), (7), and (8), have no category and are not pinned. Do not add a narrative or an exposure unless a URL in source_url or the notes supports it. kidnap_ransom is not implied by a high OECD category. Bab el-Mandeb uses the OpenStreetMap centroid of relation 11169730. Strait of Hormuz uses the OpenStreetMap centroid of relation 9326284. Gulf of Oman uses the OpenStreetMap centroid of relation 9326279.",
+  "lastUpdated": "2026-12-07",
   "schemaVersion": 1,
   "sources": [
     {
       "name": "OECD Country Risk Classification page",
       "url": "https://www.oecd.org/en/topics/sub-issues/country-risk-classification.html",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
     },
     {
       "name": "OECD prevailing country risk classification, English PDF, valid as of 16 October 2026",
       "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-07"
     },
     {
       "name": "Country centroids (mledoze/countries latlng)",
@@ -217,6 +217,46 @@
       "name": "U.S. Central Command on a mine-laying sea drone in the Strait of Hormuz, 29 November 2026",
       "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
       "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Global Affairs Canada sanctions on Russia’s missile program, 1 December 2026",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "name": "U.S. Treasury proposed rule on United Bank Limited UAE branches, 2 December 2026",
+      "url": "https://home.treasury.gov/news/press-releases/sb0702",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "name": "Joint Maritime Information Center Advisory Update 120, 6 December 2026",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "name": "Bangladesh Bank FEPD-2 Circular Letter No. 04, 6 December 2026",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/fepd-2/dec062026fepd-2l04e.pdf",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "name": "Brazil-Venezuela joint declaration, 30 November 2026",
+      "url": "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/declaracao-conjunta-dos-ministros-das-relacoes-exteriores-da-republica-federativa-do-brasil-e-da-republica-bolivariana-da-venezuela/",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "name": "Bank of Russia notice on cross-border transfer restrictions, 7 December 2026",
+      "url": "https://www.cbr.ru/eng/press/event/?id=33056",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "name": "Lusa report on Bank of Mozambique foreign-exchange monitoring, 30 November 2026",
+      "url": "https://www.noticiasaominuto.com/economia/3092540/banco-de-mocambique-testa-plataforma-para-acompanhar-mercado-cambial-em-tempo-real",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "name": "OpenStreetMap relation for the Gulf of Oman",
+      "url": "https://www.openstreetmap.org/relation/9326279",
+      "retrieved": "2026-12-07"
     }
   ],
   "hotspots": [
@@ -418,9 +458,9 @@
         "trade_credit"
       ],
       "exposures": [],
-      "notes": "Prevailing OECD Country Risk Classification category 6, valid as of 16 October 2026. The previous and prevailing categories on that list are both 6. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market.",
-      "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
-      "last_verified": "2026-11-10"
+      "notes": "Prevailing OECD Country Risk Classification category 6, valid as of 16 October 2026. The previous and prevailing categories on that list are both 6. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 6 December 2026, Bangladesh Bank FEPD-2 Circular Letter No. 04 instructed authorized dealers designated to handle import transactions and other permissible outward remittances to arrange the required foreign currency themselves, through their own resources or the interbank market, and not to require customers to buy it directly from other banks.",
+      "source_url": "https://www.bb.org.bd/mediaroom/circulars/fepd-2/dec062026fepd-2l04e.pdf",
+      "last_verified": "2026-12-07"
     },
     {
       "id": "blr",
@@ -1263,11 +1303,12 @@
         "trade_credit"
       ],
       "exposures": [
-        "sanctions"
+        "sanctions",
+        "political_violence"
       ],
-      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 14 September 2026, the U.S. Treasury’s Office of Foreign Assets Control designated VTB Bank for correspondent relationships with sanctioned Iranian banks and said foreign financial institutions that keep dealing with the Iranian regime face secondary sanctions risk. Sanctions of this kind can affect contracts and the collection of payment. On 6 November 2026, OFAC designated eight Canada-based money services businesses that it said exchange Iranian rials and other currencies for digital assets and move assets into and out of Iran. Treasury said the action was coordinated with FINTRAC, Canada’s financial intelligence unit, and that property of the designated persons in the United States or held by U.S. persons is blocked unless authorized. On 18 November 2026, the Canada Gazette published SOR/2026-234, registered on 5 November 2026, adding 11 entities to Schedule 1 of the Special Economic Measures (Iran) Regulations, including the National Iranian Oil Company, the National Iranian Tanker Company, Bank Mellat, Bank Melli Iran, the Export Development Bank of Iran and Iran Insurance Company. The regulatory impact statement says these entities were listed in 2013, delisted in 2016 and are being relisted, and that the measures freeze assets they may hold in Canada and prohibit persons in Canada and Canadians abroad from making property available to them. The same day, OFAC designated a Lebanon- and Türkiye-based gold and cash network that Treasury said transfers funds from the Islamic Revolutionary Guard Corps-Qods Force. On 20 November 2026, OFAC designated Mohammad Javad Bavand and Majid Taj under Executive Order 13902 for operating in the petroleum sector of the Iranian economy, and designated Mohammadhossein Servati and Mojtaba Arabnejad under Executive Order 13224. Treasury said the action targets intermediaries used to sell Iranian oil abroad, and that property of the designated persons in the United States or held by U.S. persons is blocked unless authorized. On 23 November 2026, the U.S. Treasury said it sanctioned over two dozen Iranian exchange houses, front companies, and key personnel that it says move funds for Iran's remaining foreign trade, most prominently through front companies in Dubai and Hong Kong, and designated the Iran Center for Exchange of Currency and Gold, which it says matches exporters earning foreign currency with importers who need it.",
-      "source_url": "https://home.treasury.gov/news/press-releases/sb0699",
-      "last_verified": "2026-11-30"
+      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 14 September 2026, the U.S. Treasury’s Office of Foreign Assets Control designated VTB Bank for correspondent relationships with sanctioned Iranian banks and said foreign financial institutions that keep dealing with the Iranian regime face secondary sanctions risk. Sanctions of this kind can affect contracts and the collection of payment. On 6 November 2026, OFAC designated eight Canada-based money services businesses that it said exchange Iranian rials and other currencies for digital assets and move assets into and out of Iran. Treasury said the action was coordinated with FINTRAC, Canada’s financial intelligence unit, and that property of the designated persons in the United States or held by U.S. persons is blocked unless authorized. On 18 November 2026, the Canada Gazette published SOR/2026-234, registered on 5 November 2026, adding 11 entities to Schedule 1 of the Special Economic Measures (Iran) Regulations, including the National Iranian Oil Company, the National Iranian Tanker Company, Bank Mellat, Bank Melli Iran, the Export Development Bank of Iran and Iran Insurance Company. The regulatory impact statement says these entities were listed in 2013, delisted in 2016 and are being relisted, and that the measures freeze assets they may hold in Canada and prohibit persons in Canada and Canadians abroad from making property available to them. The same day, OFAC designated a Lebanon- and Türkiye-based gold and cash network that Treasury said transfers funds from the Islamic Revolutionary Guard Corps-Qods Force. On 20 November 2026, OFAC designated Mohammad Javad Bavand and Majid Taj under Executive Order 13902 for operating in the petroleum sector of the Iranian economy, and designated Mohammadhossein Servati and Mojtaba Arabnejad under Executive Order 13224. Treasury said the action targets intermediaries used to sell Iranian oil abroad, and that property of the designated persons in the United States or held by U.S. persons is blocked unless authorized. On 23 November 2026, the U.S. Treasury said it sanctioned over two dozen Iranian exchange houses, front companies, and key personnel that it says move funds for Iran's remaining foreign trade, most prominently through front companies in Dubai and Hong Kong, and designated the Iran Center for Exchange of Currency and Gold, which it says matches exporters earning foreign currency with importers who need it. On 2 December 2026, the U.S. Treasury said FinCEN proposed a rule that would prohibit U.S. financial institutions from opening or maintaining a correspondent account for the United Arab Emirates branches of United Bank Limited. Treasury said those branches had processed more than USD 775 million since January 2024 for companies potentially part of Iranian shadow-banking networks, and OFAC designated United Bank Limited UAE employee Omer Farooq Butt under Executive Order 13902. Treasury said the proposal applies only to those UAE branches and not to the Pakistan-based bank or its operations outside the UAE. On 6 December 2026, the Joint Maritime Information Center said U.S. Central Command reported that on 3 December it destroyed a second IRGC unmanned surface vessel attempting to lay mines in the Strait of Hormuz, and that Iranian claims of mine strikes on tankers had not been confirmed by official or national authorities. Political violence is listed for those reported attacks on shipping.",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0702",
+      "last_verified": "2026-12-07"
     },
     {
       "id": "irq",
@@ -1733,9 +1774,9 @@
         "trade_credit"
       ],
       "exposures": [],
-      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market.",
-      "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
-      "last_verified": "2026-11-10"
+      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 30 November 2026, Lusa reported that Bank of Mozambique governor Felisberto Navalha said the central bank had started testing a platform to monitor foreign-currency purchases and sales in real time, beginning with trades between commercial banks, with exporters to be added from 15 December and the main importers at the end of December. Lusa reported that companies continue to complain of a shortage of foreign currency for imports. It said commercial banks’ foreign-currency purchases from January through November 2026 were USD 7.94 billion and sales to customers were USD 7.87 billion.",
+      "source_url": "https://www.noticiasaominuto.com/economia/3092540/banco-de-mocambique-testa-plataforma-para-acompanhar-mercado-cambial-em-tempo-real",
+      "last_verified": "2026-12-07"
     },
     {
       "id": "mmr",
@@ -1960,11 +2001,12 @@
       ],
       "exposures": [
         "expropriation",
-        "sanctions"
+        "sanctions",
+        "currency_inconvertibility"
       ],
-      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 14 September 2026, the U.S. Treasury’s Office of Foreign Assets Control designated VTB Bank for involvement in Iranian sanctions evasion. The release states that VTB was already designated in connection with the Russian financial sector, and that property of the blocked person in the United States or held by U.S. persons is blocked unless authorized. Sanctions of this kind can affect contracts and the collection of payment. On 6 November 2026, the President of Russia signed an executive order placing several stakes held by Japan Tobacco Inc. in Russian manufacturing operations under the external management of Promyshlennye Aktivy JSC. The order amends the list of assets subject to temporary management under Executive Order No. 302 of 25 April 2023. On 9 November 2026, Global Affairs Canada announced that Canada is listing an additional 38 entities and 24 individuals under the Special Economic Measures (Russia) Regulations, including defence-industry and ballistic-missile actors and financial enablers such as crypto exchanges. On 16 November 2026, the Council of the European Union imposed an asset freeze and related restrictions on 12 individuals and 101 entities, including nearly 50 Russian banks and financial institutions, Russian oil and energy companies, and companies in the United Arab Emirates, China, Seychelles and Oman that buy Russian-origin crude oil products.",
-      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/ukraine-eu-lists-113-individuals-and-entities-to-further-restrict-russia-s-ability-to-finance-its-war-of-aggression/",
-      "last_verified": "2026-11-16"
+      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 14 September 2026, the U.S. Treasury’s Office of Foreign Assets Control designated VTB Bank for involvement in Iranian sanctions evasion. The release states that VTB was already designated in connection with the Russian financial sector, and that property of the blocked person in the United States or held by U.S. persons is blocked unless authorized. Sanctions of this kind can affect contracts and the collection of payment. On 6 November 2026, the President of Russia signed an executive order placing several stakes held by Japan Tobacco Inc. in Russian manufacturing operations under the external management of Promyshlennye Aktivy JSC. The order amends the list of assets subject to temporary management under Executive Order No. 302 of 25 April 2023. On 9 November 2026, Global Affairs Canada announced that Canada is listing an additional 38 entities and 24 individuals under the Special Economic Measures (Russia) Regulations, including defence-industry and ballistic-missile actors and financial enablers such as crypto exchanges. On 16 November 2026, the Council of the European Union imposed an asset freeze and related restrictions on 12 individuals and 101 entities, including nearly 50 Russian banks and financial institutions, Russian oil and energy companies, and companies in the United Arab Emirates, China, Seychelles and Oman that buy Russian-origin crude oil products. On 1 December 2026, Global Affairs Canada said it is sanctioning an additional 41 entities and one individual involved in developing and producing missiles for Russia, under the Special Economic Measures (Russia) Regulations. On 7 December 2026, the Bank of Russia said that from 8 December 2026 through 7 June 2027 it is maintaining the ban on cross-border funds transfers for legal entities from countries it describes as unfriendly, and for non-resident individuals from those countries who are not working in Russia. Non-resident individuals from those countries who work in Russia may transfer only up to the amount of their wages. The bank said the ban does not apply to foreign companies controlled by Russian legal entities or individuals, or to transfers from In-type accounts by foreign investors in the Russian financial market. Currency inconvertibility is listed because the announced measure restricts transfers of funds abroad.",
+      "source_url": "https://www.cbr.ru/eng/press/event/?id=33056",
+      "last_verified": "2026-12-07"
     },
     {
       "id": "rwa",
@@ -2417,9 +2459,9 @@
         "sovereign_default",
         "buyer_default"
       ],
-      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. Venezuela's Ministry of Economy and Finance published the 'Venezuela Renace' programme in November 2026. It says public debt is in protracted default since 2017 and that identified public-sector liabilities were USD 237.5 billion at end-2025, about 242 percent of GDP, including USD 110.1 billion of Eurobonds and USD 67.3 billion of non-financial PDVSA obligations, of which about USD 17.1 billion is supplier debt. It says the government will pursue a comprehensive restructuring of external liabilities. Buyer default is listed because the programme reports unpaid PDVSA supplier and other commercial obligations.",
-      "source_url": "https://www.mppef.gob.ve/wp-content/uploads/2026/11/Plan-Venezuela-Renace-vEN.pdf",
-      "last_verified": "2026-11-30"
+      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. Venezuela's Ministry of Economy and Finance published the 'Venezuela Renace' programme in November 2026. It says public debt is in protracted default since 2017 and that identified public-sector liabilities were USD 237.5 billion at end-2025, about 242 percent of GDP, including USD 110.1 billion of Eurobonds and USD 67.3 billion of non-financial PDVSA obligations, of which about USD 17.1 billion is supplier debt. It says the government will pursue a comprehensive restructuring of external liabilities. Buyer default is listed because the programme reports unpaid PDVSA supplier and other commercial obligations. On 30 November 2026, the foreign ministers of Brazil and Venezuela, meeting in Brasília under a mandate from Presidents Luiz Inácio Lula da Silva and Delcy Rodríguez, agreed to restart negotiations on a new trade agreement and to promote dialogue on ways to address outstanding debt so as to enable cooperation in energy, oil and gas, and infrastructure. The joint declaration states no amount and no payment timetable.",
+      "source_url": "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/declaracao-conjunta-dos-ministros-das-relacoes-exteriores-da-republica-federativa-do-brasil-e-da-republica-bolivariana-da-venezuela/",
+      "last_verified": "2026-12-07"
     },
     {
       "id": "pse",
@@ -2463,9 +2505,9 @@
       "exposures": [
         "political_violence"
       ],
-      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 29 November 2026, Reuters reported that the Saudi-led coalition said it destroyed five Houthi-linked 'operational capabilities' at Ras Isa, the main port for fuel imports into Houthi-controlled areas, and that the Houthis said they attacked Saudi Arabia's Jeddah port and two gas facilities in the Eastern Province; Saudi authorities had not confirmed an attack. The Houthis urged shipping companies to withdraw vessels from Saudi Red Sea ports.",
-      "source_url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
-      "last_verified": "2026-11-30"
+      "notes": "Prevailing OECD Country Risk Classification category 7, valid as of 16 October 2026. The previous and prevailing categories on that list are both 7. The OECD publishes this category for official export-credit premium rates. It measures the risk that a country will not service its external debt, including transfer and convertibility risk and force-majeure events such as war, expropriation, revolution, civil disturbance, floods, and earthquakes. It is not a Riskebiz score and does not identify which of those events applies in this market. On 29 November 2026, Reuters reported that the Saudi-led coalition said it destroyed five Houthi-linked 'operational capabilities' at Ras Isa, the main port for fuel imports into Houthi-controlled areas, and that the Houthis said they attacked Saudi Arabia's Jeddah port and two gas facilities in the Eastern Province; Saudi authorities had not confirmed an attack. The Houthis urged shipping companies to withdraw vessels from Saudi Red Sea ports. On 6 December 2026, the Joint Maritime Information Center said the Saudi-led coalition reported that on 5 December a Houthi ballistic missile hit a pier at Farasan port, causing limited material damage and no injuries, and that no corroborated attack on commercial shipping in the Red Sea had been reported since 24 August 2026.",
+      "source_url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+      "last_verified": "2026-12-07"
     },
     {
       "id": "zmb",
@@ -2530,9 +2572,32 @@
       "exposures": [
         "political_violence"
       ],
-      "notes": "This pin marks the Strait of Hormuz, at the OpenStreetMap centroid of the strait (relation 9326284), not a country score. There is no OECD category for a shipping lane. U.S. Maritime Advisory 2026-011, active from 9 September 2026 to 8 March 2027, says Iran continues to threaten and conduct strikes on commercial vessels transiting the Persian Gulf, Strait of Hormuz and Gulf of Oman, including with missiles, armed drones and armed unmanned surface vessels. On 28 November 2026, Xinhua reported that the navy of Iran's Islamic Revolution Guard Corps said two oil tankers hit naval mines in the strait. On 29 November 2026, U.S. Central Command said its forces destroyed an Iranian unmanned surface vessel attempting to lay sea mines in the strait before any mines were laid, that primary transit routes remain clear of sea mines, and that more than 4,000 commercial vessels have transited the strait under U.S. military protection in recent months. Political risk is listed for political violence affecting goods and vessels in transit.",
-      "source_url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
-      "last_verified": "2026-11-30"
+      "notes": "This pin marks the Strait of Hormuz, at the OpenStreetMap centroid of the strait (relation 9326284), not a country score. There is no OECD category for a shipping lane. U.S. Maritime Advisory 2026-011, active from 9 September 2026 to 8 March 2027, says Iran continues to threaten and conduct strikes on commercial vessels transiting the Persian Gulf, Strait of Hormuz and Gulf of Oman, including with missiles, armed drones and armed unmanned surface vessels. On 28 November 2026, Xinhua reported that the navy of Iran's Islamic Revolution Guard Corps said two oil tankers hit naval mines in the strait. On 29 November 2026, U.S. Central Command said its forces destroyed an Iranian unmanned surface vessel attempting to lay sea mines in the strait before any mines were laid, that primary transit routes remain clear of sea mines, and that more than 4,000 commercial vessels have transited the strait under U.S. military protection in recent months. Political risk is listed for political violence affecting goods and vessels in transit. On 6 December 2026, the Joint Maritime Information Center said U.S. Central Command reported that on 3 December U.S. aircraft destroyed a second IRGC unmanned surface vessel attempting to lay mines in the strait. JMIC said no confirmed attacks in the strait were reported in its latest 72-hour window, that one tanker has been struck in the strait since 1 December, and that Iranian claims of mine strikes on tankers had not been confirmed by official or national authorities.",
+      "source_url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "gulf-of-oman",
+      "name": "Gulf of Oman",
+      "iso3": null,
+      "kind": "region",
+      "lat": 24.2138029,
+      "lng": 58.9845823,
+      "location_basis": "named_place",
+      "oecd_category": null,
+      "oecd_previous": null,
+      "oecd_valid_as_of": null,
+      "oecd_source_url": null,
+      "oecd_notes": [],
+      "coverages": [
+        "political_risk"
+      ],
+      "exposures": [
+        "political_violence"
+      ],
+      "notes": "This pin marks the Gulf of Oman, at the OpenStreetMap centroid of the gulf (relation 9326279, English name Gulf of Oman), not a country score. There is no OECD category for a body of water. On 6 December 2026, the Joint Maritime Information Center recorded five tanker attacks on 4-6 December at anchorages off Fujairah, Khor Fakkan and Dibba, including the tanker DESH VIRAAT, which it said was identified by India’s Ministry of Ports, Shipping and Waterways. JMIC said crew members were injured or taken to hospital from two of the vessels. It said that, because of six Iranian attacks between 22 November and 6 December, it raised the Gulf of Oman threat level to substantial. Political risk is listed for political violence affecting vessels at anchorage.",
+      "source_url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+      "last_verified": "2026-12-07"
     }
   ]
 }
