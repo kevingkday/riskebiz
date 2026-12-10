@@ -496,6 +496,16 @@ header.site-header.shadow-sm {
     font-weight: 700;
     color: var(--color-primary);
     letter-spacing: -0.05em;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-mark {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    flex-shrink: 0;
 }
 
 .desktop-nav {
@@ -539,6 +549,12 @@ header.site-header.shadow-sm {
     gap: 24px;
 }
 
+.header-cta-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
 @media (max-width: 720px) {
     header.site-header {
         height: auto;
@@ -564,24 +580,17 @@ header.site-header.shadow-sm {
     }
 
     .header-cta-group {
-        display: flex;
-        align-items: center;
         gap: 8px;
         flex-wrap: wrap;
         width: 100%;
     }
 
     .header-actions .btn {
-        padding: 10px 14px;
+        padding: 10px 12px;
         font-size: 13px;
-        flex: 1 1 auto;
+        flex: 1 1 140px;
+        text-align: center;
     }
-}
-
-.header-cta-group {
-    display: flex;
-    align-items: center;
-    gap: 10px;
 }
 
 .btn-sm {
@@ -871,6 +880,10 @@ textarea.form-control {
     background-color: var(--color-surface-container);
     border-top: 1px solid var(--color-border-subtle);
     padding-top: var(--spacing-section-gap);
+}
+
+section[id] {
+    scroll-margin-top: 96px;
 }
 
 .footer-grid {

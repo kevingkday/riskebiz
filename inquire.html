@@ -5,6 +5,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- Favicons -->
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+
     <!-- SEO & Metadata -->
     <title>Inquire About Coverage | Riskebiz</title>
     <meta name="description"
@@ -50,7 +55,7 @@
     <!-- Site Header -->
     <header class="site-header">
         <div class="container header-container">
-            <a class="logo-anchor" href="index.html">Riskebiz</a>
+            <a class="logo-anchor" href="index.html"><img class="logo-mark" src="riskebiz-mark.png" alt="" width="30" height="30" />Riskebiz</a>
             <div class="header-actions">
                 <nav class="header-nav" aria-label="Primary">
                     <a class="nav-link" href="map.html">Trade Risk Map</a>
@@ -69,7 +74,7 @@
     <main>
         <section class="section-padding bg-background" aria-labelledby="inquire-title">
             <div class="container">
-                <div class="max-w-3xl mx-auto text-center mb-10 reveal">
+                <div class="max-w-3xl mx-auto text-center mb-10">
                     <span class="chip chip-outline mb-4">Ocean Falls Insurance Services Limited</span>
                     <h1 id="inquire-title" class="font-display-lg mb-4">Inquire about coverage</h1>
                     <p class="font-body-lg text-muted">
@@ -77,7 +82,7 @@
                     </p>
                 </div>
 
-                <div class="inquiry-container reveal">
+                <div class="inquiry-container">
                     <form id="coverage-inquiry-form" action="/api/coverage-inquiry" method="post" novalidate>
                         <!-- Honeypot field for spam protection -->
                         <div class="form-hp" aria-hidden="true">
