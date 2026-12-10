@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initHeaderScroll();
     initScrollReveal();
     initMarketNotes();
+    initCoverageInquiryForm();
 });
 
 /**
@@ -169,3 +170,111 @@ function escapeNote(value) {
         "'": '&#39;'
     }[ch]));
 }
+
+/**
+ * Coverage Inquiry Form (inquire.html)
+ * Pre-selects coverage checkboxes from ?coverage= query param and submits via POST /api/coverage-inquiry.
+ */
+function initCoverageInquiryForm() {
+    const form = document.getElementById('coverage-inquiry-form');
+    if (!form) return;
+
+    const statusBox = document.getElementById('inquiry-status');
+    const submitBtn = form.querySelector('button[type="submit"]');
+
+    // Pre-select coverage checkbox if ?coverage= is provided
+    const params = new URLSearchParams(window.location.search);
+    const requestedCoverage = params.get('coverage');
+    if (requestedCoverage) {
+        requestedCoverage.split(',').forEach((val) => {
+            const checkbox = form.querySelector(`input[name="coverages"][value="${CSS.escape(val.trim())}"]`);
+            if (checkbox) checkbox.checked = true;
+        });
+    }
+
+    function showStatus(type, text) {
+        if (!statusBox) return;
+        statusBox.hidden = false;
+        statusBox.className = 'form-status ' + (type === 'success' ? 'form-status-success' : 'form-status-error');
+        statusBox.textContent = text;
+        statusBox.focus();
+    }
+
+    form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+
+        const checkedCoverages = Array.from(form.querySelectorAll('input[name="coverages"]:checked')).map(
+            (input) => input.value
+        );
+
+        if (checkedCoverages.length === 0) {
+            showStatus('error', 'Please select at least one coverage of interest.');
+            return;
+        }
+
+        if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+        }
+
+        const originalBtnText = submitBtn ? submitBtn.textContent : '';
+        if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending inquiry...';
+        }
+        if (statusBox) {
+            statusBox.hidden = true;
+        }
+
+        const payload = {
+            name: form.elements.name.value.trim(),
+            company: form.elements.company.value.trim(),
+            email: form.elements.email.value.trim(),
+            phone: form.elements.phone.value.trim(),
+            provinceCountry: form.elements.provinceCountry.value.trim(),
+            coverages: checkedCoverages,
+            countriesBuyers: form.elements.countriesBuyers.value.trim(),
+            exposureValue: form.elements.exposureValue.value.trim(),
+            message: form.elements.message.value.trim(),
+            website: form.elements.website ? form.elements.website.value : '',
+        };
+
+        try {
+            const response = await fetch('/api/coverage-inquiry', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    Accept: 'application/json',
+                },
+                body: JSON.stringify(payload),
+            });
+
+            const data = await response.json().catch(() => ({}));
+
+            if (!response.ok || !data.ok) {
+                showStatus(
+                    'error',
+                    data.error || 'We could not send your inquiry right now. Please try again or contact Ocean Falls Insurance directly.'
+                );
+                return;
+            }
+
+            form.reset();
+            showStatus(
+                'success',
+                'Thank you. Your coverage inquiry has been sent to Kevin Day at Ocean Falls Insurance Services Limited.'
+            );
+        } catch {
+            showStatus(
+                'error',
+                'A network error occurred while sending your inquiry. Please try again shortly.'
+            );
+        } finally {
+            if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalBtnText;
+            }
+        }
+    });
+}
+

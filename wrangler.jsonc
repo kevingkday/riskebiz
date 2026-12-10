@@ -1,11 +1,26 @@
 {
     "$schema": "node_modules/wrangler/config-schema.json",
     "name": "riskebiz",
-    "compatibility_date": "2026-07-02",
+    "main": "worker/index.js",
+    "compatibility_date": "2026-12-10",
     "assets": {
-        "directory": "."
+        "directory": ".",
+        "binding": "ASSETS"
+    },
+    "send_email": [
+        {
+            "name": "EMAIL",
+            "destination_address": "kevin@riskebiz.com"
+        }
+    ],
+    "vars": {
+        "INQUIRY_TO_EMAIL": "kevin@riskebiz.com",
+        "INQUIRY_FROM_EMAIL": "inquiries@riskebiz.com"
     },
     "observability": {
-        "enabled": true
+        "enabled": true,
+        "traces": {
+            "enabled": true
+        }
     }
 }

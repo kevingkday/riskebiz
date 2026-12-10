@@ -546,22 +546,65 @@ header.site-header.shadow-sm {
 
     .header-container {
         flex-wrap: wrap;
-        gap: 8px;
+        gap: 10px;
         padding-top: 12px;
         padding-bottom: 12px;
     }
 
     .header-actions {
         width: 100%;
+        flex-wrap: wrap;
         justify-content: space-between;
+        gap: 10px 12px;
     }
 
     .header-nav {
-        gap: 16px;
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    .header-cta-group {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+        width: 100%;
     }
 
     .header-actions .btn {
         padding: 10px 14px;
+        font-size: 13px;
+        flex: 1 1 auto;
+    }
+}
+
+.header-cta-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-sm {
+    padding: 10px 18px;
+    font-size: 13px;
+}
+
+.cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+@media (max-width: 639px) {
+    .cta-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cta-actions .btn {
+        width: 100%;
+        text-align: center;
     }
 }
 
@@ -1159,5 +1202,265 @@ textarea.form-control {
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
+
+/* ==========================================================================
+   11. Footer Disclosure, About Section, Map CTA & Coverage Inquiry Form
+   ========================================================================== */
+.footer-disclosure {
+    border-top: 1px solid var(--color-border-subtle);
+    padding-top: 24px;
+    padding-bottom: 24px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-on-surface-variant);
+}
+
+.footer-disclosure a {
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.footer-disclosure a:hover {
+    color: var(--color-secondary);
+}
+
+/* About Section */
+.about-card {
+    background-color: var(--color-surface-lowest);
+    border: 1px solid var(--color-border-subtle);
+    border-left: 4px solid var(--color-primary);
+    border-radius: var(--radius-sm);
+    padding: 32px;
+    max-width: 896px;
+}
+
+@media (min-width: 768px) {
+    .about-card {
+        padding: 40px 48px;
+    }
+}
+
+.about-card a.inline-link {
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.about-card a.inline-link:hover {
+    color: var(--color-secondary);
+}
+
+.about-meta-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border-subtle);
+    font-size: 13px;
+    color: var(--color-on-surface-variant);
+}
+
+/* Map Below-Hotspot CTA Band */
+.map-inquiry-cta {
+    background-color: var(--color-surface-lowest);
+    border-top: 1px solid var(--color-border-subtle);
+    border-bottom: 1px solid var(--color-border-subtle);
+    padding: 40px 0;
+}
+
+.map-inquiry-cta-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+@media (min-width: 768px) {
+    .map-inquiry-cta-inner {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+/* Coverage Inquiry Form */
+.inquiry-container {
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: var(--color-surface-lowest);
+    border: 1px solid var(--color-border-subtle);
+    padding: 32px 20px;
+    border-radius: var(--radius-sm);
+}
+
+@media (min-width: 640px) {
+    .inquiry-container {
+        padding: 44px 40px;
+    }
+}
+
+.form-row-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0 20px;
+}
+
+@media (min-width: 640px) {
+    .form-row-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.form-label-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.form-label-row .form-label {
+    margin-bottom: 0;
+}
+
+.form-optional {
+    font-size: 12px;
+    color: var(--color-on-surface-variant);
+    font-weight: 400;
+}
+
+.form-fieldset {
+    border: none;
+    padding: 0;
+    margin: 0 0 24px 0;
+}
+
+.form-fieldset legend {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--color-primary);
+    margin-bottom: 12px;
+    display: block;
+}
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+@media (min-width: 640px) {
+    .checkbox-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-background);
+    cursor: pointer;
+    font-size: 14px;
+    color: var(--color-on-background);
+    transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.checkbox-option:hover {
+    border-color: var(--color-primary);
+}
+
+.checkbox-option input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--color-primary);
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.form-submit-wrap {
+    margin-top: 28px;
+}
+
+.form-submit-wrap .btn {
+    width: 100%;
+}
+
+@media (min-width: 640px) {
+    .form-submit-wrap .btn {
+        width: auto;
+        min-width: 240px;
+    }
+}
+
+.form-submit-note {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--color-on-surface-variant);
+    margin-top: 12px;
+}
+
+.form-status {
+    margin-top: 20px;
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.form-status[hidden] {
+    display: none;
+}
+
+.form-status-success {
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #065f46;
+}
+
+.form-status-error {
+    background-color: var(--color-error-container);
+    border: 1px solid #f5b5ae;
+    color: #7f1d1d;
+}
+
+.form-hp {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.secondary-choice-banner {
+    max-width: 760px;
+    margin: 0 auto 32px;
+    padding: 20px 24px;
+    background-color: var(--color-surface-lowest);
+    border: 1px solid var(--color-border-subtle);
+    border-left: 4px solid var(--color-primary);
+    border-radius: var(--radius-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+@media (min-width: 640px) {
+    .secondary-choice-banner {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
 
 
