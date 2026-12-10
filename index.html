@@ -5,6 +5,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- Favicons -->
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+
     <!-- SEO & Metadata -->
     <title>Riskebiz | Export &amp; Trade Risk Intelligence</title>
     <meta name="description"
@@ -18,6 +23,14 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://riskebiz.com/" />
     <meta property="og:site_name" content="Riskebiz" />
+    <meta property="og:image" content="https://riskebiz.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Riskebiz — Political Risk &amp; Trade Credit Insurance Resource, published by Ocean Falls Insurance" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Riskebiz | Export &amp; Trade Risk Intelligence" />
+    <meta name="twitter:description" content="Independent educational guides covering export, trade-related risks, and specialty international insurance markets." />
+    <meta name="twitter:image" content="https://riskebiz.com/og-image.png" />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -50,13 +63,17 @@
     <!-- Site Header -->
     <header class="site-header">
         <div class="container header-container">
-            <a class="logo-anchor" href="index.html">Riskebiz</a>
+            <a class="logo-anchor" href="index.html"><img class="logo-mark" src="riskebiz-mark.png" alt="" width="30" height="30" />Riskebiz</a>
             <div class="header-actions">
                 <nav class="header-nav" aria-label="Primary">
                     <a class="nav-link" href="map.html">Trade Risk Map</a>
                     <a class="nav-link" href="articles.html">Articles</a>
+                    <a class="nav-link" href="#about">About</a>
                 </nav>
-                <a class="btn btn-primary" href="#contact">Ask a Question</a>
+                <div class="header-cta-group">
+                    <a class="btn btn-secondary btn-sm" href="#contact">Ask a Question</a>
+                    <a class="btn btn-primary btn-sm" href="inquire.html">Inquire about coverage</a>
+                </div>
             </div>
         </div>
     </header>
@@ -75,8 +92,13 @@
                         Talk About
                     </h1>
 
+                    <p class="font-body-lg hero-subheadline">
+                        An information resource on political risk and trade credit insurance for exporters and foreign investors, published by Ocean Falls Insurance Services Limited.
+                    </p>
+
                     <div class="hero-ctas">
-                        <a class="btn btn-lg btn-primary" href="#contact">Ask a Question</a>
+                        <a class="btn btn-lg btn-primary" href="inquire.html">Inquire about coverage</a>
+                        <a class="btn btn-lg btn-secondary" href="#contact">Ask a Question</a>
                     </div>
                 </div>
             </div>
@@ -87,7 +109,7 @@
             <div class="container reveal">
                 <div class="mb-12 border-left-accent">
                     <h2 id="coverages-title" class="font-headline-md">Export &amp; Trade Coverages</h2>
-                    <p class="text-secondary mt-2">Essential protections for overseas trade and international operations that standard brokers overlook.</p>
+                    <p class="text-secondary mt-2">Essential protections for overseas trade and international operations that standard brokers overlook. Coverage quotes and placement are handled by Ocean Falls Insurance Services Limited.</p>
                 </div>
 
                 <div class="grid-cols-3">
@@ -139,7 +161,7 @@
                                     </span>
                                 </div>
                             </div>
-                            <a class="btn btn-secondary btn-sm block text-center" href="#contact" style="width: 100%; margin-top: auto;">Inquire for Details</a>
+                            <a class="btn btn-secondary btn-sm block text-center" href="inquire.html?coverage=political-risk" style="width: 100%; margin-top: auto;">Inquire about coverage</a>
                         </div>
                     </article>
 
@@ -190,7 +212,7 @@
                                     </span>
                                 </div>
                             </div>
-                            <a class="btn btn-secondary btn-sm block text-center" href="#contact" style="width: 100%; margin-top: auto;">Inquire for Details</a>
+                            <a class="btn btn-secondary btn-sm block text-center" href="inquire.html?coverage=other" style="width: 100%; margin-top: auto;">Inquire about coverage</a>
                         </div>
                     </article>
 
@@ -241,7 +263,7 @@
                                     </span>
                                 </div>
                             </div>
-                            <a class="btn btn-secondary btn-sm block text-center" href="#contact" style="width: 100%; margin-top: auto;">Inquire for Details</a>
+                            <a class="btn btn-secondary btn-sm block text-center" href="inquire.html?coverage=trade-credit" style="width: 100%; margin-top: auto;">Inquire about coverage</a>
                         </div>
                     </article>
 
@@ -358,10 +380,13 @@
             </div>
         </section>
 
-        <!-- Industries Served -->
+        <!-- Industries Covered -->
         <section class="bg-surface-low section-padding" aria-labelledby="industries-title" id="industries">
             <div class="container reveal">
-                <h2 id="industries-title" class="font-headline-md text-center mb-12">Industries Served</h2>
+                <div class="max-w-3xl mx-auto text-center mb-12">
+                    <h2 id="industries-title" class="font-headline-md mb-3">Industries Covered</h2>
+                    <p class="text-secondary">Sectors where exporters and foreign investors commonly review political risk and trade credit coverage with Ocean Falls Insurance.</p>
+                </div>
                 <div class="industry-grid">
                     <div class="industry-item">
                         <span class="font-label-caps">Mining</span>
@@ -392,14 +417,40 @@
         </section>
 
 
+        <!-- About Riskebiz Section -->
+        <section class="bg-surface-lowest section-padding" aria-labelledby="about-title" id="about">
+            <div class="container">
+                <div class="about-card mx-auto">
+                    <span class="chip chip-outline mb-4">About Riskebiz</span>
+                    <h2 id="about-title" class="font-headline-md mb-4">Published by Ocean Falls Insurance Services Limited</h2>
+                    <p class="font-body-lg text-secondary mb-4">
+                        Riskebiz is <a class="inline-link" href="https://www.oceanfallsinsurance.com" target="_blank" rel="noopener noreferrer">Ocean Falls Insurance</a>'s resource on political risk and trade credit insurance for exporters and foreign investors.
+                    </p>
+                    <p class="font-body-md text-secondary mb-6">
+                        Ocean Falls Insurance Services Limited is the licensed British Columbia insurance brokerage behind this site (licence LIC-2022-0037261-R01), and Kevin Day (BC General Agent Level 2) handles coverage inquiries and placement.
+                    </p>
+                    <div class="cta-actions">
+                        <a class="btn btn-primary" href="inquire.html">Inquire about coverage</a>
+                        <a class="btn btn-secondary" href="#contact">Ask a Question</a>
+                    </div>
+                    <div class="about-meta-strip">
+                        <span><strong>Brokerage:</strong> Ocean Falls Insurance Services Limited</span>
+                        <span><strong>BC Licence:</strong> LIC-2022-0037261-R01</span>
+                        <span><strong>Contact:</strong> Kevin Day, BC General Agent Level 2</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Contact Inquiry Form Section -->
-        <section class="section-padding bg-background" aria-label="Inquiry Form" id="contact">
+        <section class="section-padding bg-background" aria-label="General Question Form" id="contact">
             <div class="container reveal">
                 <div class="max-w-3xl mx-auto text-center mb-10">
-                    <h2 id="contact-title" class="font-display-lg mb-6">Have questions about specialized trade risks?</h2>
-                    <p class="font-body-lg text-muted">
-                        Submit a question or request more educational information about international risk management, political risk, or trade credit solutions.
+                    <h2 id="contact-title" class="font-display-lg mb-6">Have a general question about trade risks?</h2>
+                    <p class="font-body-lg text-muted mb-6">
+                        Submit a general educational question below. Looking for an insurance quote or policy placement?
                     </p>
+                    <a class="btn btn-primary" href="inquire.html">Inquire about coverage</a>
                 </div>
                 
                 <div class="contact-container reveal">
@@ -443,7 +494,9 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="map.html">Trade Risk Map</a></li>
                     <li><a href="articles.html">Articles</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="inquire.html">Inquire about coverage</a></li>
+                    <li><a href="#contact">Ask a Question</a></li>
                 </ul>
             </div>
 
@@ -451,12 +504,23 @@
                 <h4 class="footer-heading">Connect</h4>
                 <ul class="footer-links">
                     <li>
+                        <a class="inline-flex" href="https://www.oceanfallsinsurance.com" target="_blank" rel="noopener noreferrer">
+                            Ocean Falls Insurance <span class="material-symbols-outlined" style="font-size: 14px;">open_in_new</span>
+                        </a>
+                    </li>
+                    <li>
                         <a class="inline-flex" href="https://www.linkedin.com/in/kevingkday/" aria-label="Visit Kevin Day's LinkedIn profile" target="_blank" rel="noopener noreferrer">
                             LinkedIn <span class="material-symbols-outlined" style="font-size: 14px;">open_in_new</span>
                         </a>
                     </li>
                 </ul>
             </div>
+        </div>
+
+        <div class="container footer-disclosure">
+            <p>
+                riskebiz.com is published by Ocean Falls Insurance Services Limited, a licensed insurance agency in British Columbia (licence LIC-2022-0037261-R01). Insurance quotes and placement are handled by <a href="https://www.oceanfallsinsurance.com" target="_blank" rel="noopener noreferrer">Ocean Falls Insurance</a>.
+            </p>
         </div>
 
         <div class="container footer-bottom">

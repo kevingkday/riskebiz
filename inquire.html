@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Favicons -->
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+
+    <!-- SEO & Metadata -->
+    <title>Inquire About Coverage | Riskebiz</title>
+    <meta name="description"
+        content="Submit a political risk, trade credit, contract frustration, or political violence insurance coverage inquiry to Ocean Falls Insurance Services Limited." />
+    <link rel="canonical" href="https://riskebiz.com/inquire.html" />
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Inquire About Coverage | Riskebiz" />
+    <meta property="og:description"
+        content="Request political risk or trade credit insurance quotes and placement through Ocean Falls Insurance Services Limited." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://riskebiz.com/inquire.html" />
+    <meta property="og:site_name" content="Riskebiz" />
+    <meta property="og:image" content="https://riskebiz.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Riskebiz — Political Risk &amp; Trade Credit Insurance Resource, published by Ocean Falls Insurance" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Inquire About Coverage | Riskebiz" />
+    <meta name="twitter:description" content="Request political risk or trade credit insurance quotes and placement through Ocean Falls Insurance Services Limited." />
+    <meta name="twitter:image" content="https://riskebiz.com/og-image.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Hanken+Grotesk:wght@600;700&family=JetBrains+Mono:wght@500&display=swap"
+        rel="stylesheet" />
+
+    <!-- Material Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap"
+        rel="stylesheet" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-K94CHLMBZ7"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-K94CHLMBZ7');
+    </script>
+</head>
+
+<body>
+
+    <!-- Site Header -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a class="logo-anchor" href="index.html"><img class="logo-mark" src="riskebiz-mark.png" alt="" width="30" height="30" />Riskebiz</a>
+            <div class="header-actions">
+                <nav class="header-nav" aria-label="Primary">
+                    <a class="nav-link" href="map.html">Trade Risk Map</a>
+                    <a class="nav-link" href="articles.html">Articles</a>
+                    <a class="nav-link" href="index.html#about">About</a>
+                </nav>
+                <div class="header-cta-group">
+                    <a class="btn btn-secondary btn-sm" href="contact.html">Ask a Question</a>
+                    <a class="btn btn-primary btn-sm" href="inquire.html" aria-current="page">Inquire about coverage</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="section-padding bg-background" aria-labelledby="inquire-title">
+            <div class="container">
+                <div class="max-w-3xl mx-auto text-center mb-10">
+                    <span class="chip chip-outline mb-4">Ocean Falls Insurance Services Limited</span>
+                    <h1 id="inquire-title" class="font-display-lg mb-4">Inquire about coverage</h1>
+                    <p class="font-body-lg text-muted">
+                        Tell us about your export contracts, overseas buyers, or foreign investments. Inquiries are handled by Kevin Day (BC General Agent Level 2) at Ocean Falls Insurance Services Limited.
+                    </p>
+                </div>
+
+                <div class="inquiry-container">
+                    <form id="coverage-inquiry-form" action="/api/coverage-inquiry" method="post" novalidate>
+                        <!-- Honeypot field for spam protection -->
+                        <div class="form-hp" aria-hidden="true">
+                            <label for="inquiry-website">Website</label>
+                            <input type="text" id="inquiry-website" name="website" tabindex="-1" autocomplete="off" />
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label class="form-label font-label-caps" for="inquiry-name">Name *</label>
+                                <input class="form-control" type="text" id="inquiry-name" name="name" required autocomplete="name" maxlength="120" />
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label font-label-caps" for="inquiry-company">Company *</label>
+                                <input class="form-control" type="text" id="inquiry-company" name="company" required autocomplete="organization" maxlength="160" />
+                            </div>
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label class="form-label font-label-caps" for="inquiry-email">Work email *</label>
+                                <input class="form-control" type="email" id="inquiry-email" name="email" required autocomplete="email" maxlength="254" />
+                            </div>
+                            <div class="form-group">
+                                <div class="form-label-row">
+                                    <label class="form-label font-label-caps" for="inquiry-phone">Phone</label>
+                                    <span class="form-optional">Optional</span>
+                                </div>
+                                <input class="form-control" type="tel" id="inquiry-phone" name="phone" autocomplete="tel" maxlength="60" />
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label font-label-caps" for="inquiry-location">Province / Country *</label>
+                            <input class="form-control" type="text" id="inquiry-location" name="provinceCountry" required placeholder="e.g., British Columbia, Canada" maxlength="120" />
+                        </div>
+
+                        <fieldset class="form-fieldset">
+                            <legend class="font-label-caps">Coverage of interest *</legend>
+                            <div class="checkbox-grid">
+                                <label class="checkbox-option">
+                                    <input type="checkbox" name="coverages" value="political-risk" />
+                                    <span>Political risk</span>
+                                </label>
+                                <label class="checkbox-option">
+                                    <input type="checkbox" name="coverages" value="trade-credit" />
+                                    <span>Trade credit</span>
+                                </label>
+                                <label class="checkbox-option">
+                                    <input type="checkbox" name="coverages" value="contract-frustration" />
+                                    <span>Contract frustration</span>
+                                </label>
+                                <label class="checkbox-option">
+                                    <input type="checkbox" name="coverages" value="political-violence" />
+                                    <span>Political violence</span>
+                                </label>
+                                <label class="checkbox-option">
+                                    <input type="checkbox" name="coverages" value="other" />
+                                    <span>Other</span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="form-group">
+                            <label class="form-label font-label-caps" for="inquiry-countries">Countries or buyers involved</label>
+                            <input class="form-control" type="text" id="inquiry-countries" name="countriesBuyers" placeholder="e.g., Buyers in Brazil and Mexico, or equipment located in Ukraine" maxlength="500" />
+                        </div>
+
+                        <div class="form-group">
+                            <div class="form-label-row">
+                                <label class="form-label font-label-caps" for="inquiry-value">Approximate contract or exposure value</label>
+                                <span class="form-optional">Optional</span>
+                            </div>
+                            <input class="form-control" type="text" id="inquiry-value" name="exposureValue" placeholder="e.g., $500,000 CAD or USD 2M annual receivables" maxlength="120" />
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label font-label-caps" for="inquiry-message">Message *</label>
+                            <textarea class="form-control" id="inquiry-message" name="message" required rows="5" placeholder="Briefly describe your export transaction, project, or risk exposure." maxlength="4000"></textarea>
+                        </div>
+
+                        <div class="form-submit-wrap">
+                            <button class="btn btn-primary btn-lg" type="submit">Inquire about coverage</button>
+                            <p class="form-submit-note">
+                                Your inquiry goes to Ocean Falls Insurance Services Limited, a licensed BC insurance agency. Submitting this form doesn't bind coverage.
+                            </p>
+                        </div>
+
+                        <div id="inquiry-status" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+                    </form>
+                </div>
+
+                <div class="max-w-3xl mx-auto text-center mt-4" style="padding-top: 16px;">
+                    <p class="font-body-md text-muted">
+                        Just have a general educational question?
+                        <a href="contact.html" style="color: var(--color-primary); font-weight: 600; text-decoration: underline; text-underline-offset: 2px;">Ask a question instead</a>.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="footer-title" href="index.html">RISKEBIZ</a>
+                <p class="footer-desc">
+                    Reducing the risk of risky business.
+                </p>
+            </div>
+
+            <div>
+                <h4 class="footer-heading">Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="map.html">Trade Risk Map</a></li>
+                    <li><a href="articles.html">Articles</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="inquire.html">Inquire about coverage</a></li>
+                    <li><a href="contact.html">Ask a Question</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="footer-heading">Connect</h4>
+                <ul class="footer-links">
+                    <li>
+                        <a class="inline-flex" href="https://www.oceanfallsinsurance.com" target="_blank" rel="noopener noreferrer">
+                            Ocean Falls Insurance <span class="material-symbols-outlined" style="font-size: 14px;">open_in_new</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="inline-flex" href="https://www.linkedin.com/in/kevingkday/" aria-label="Visit Kevin Day's LinkedIn profile" target="_blank" rel="noopener noreferrer">
+                            LinkedIn <span class="material-symbols-outlined" style="font-size: 14px;">open_in_new</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-disclosure">
+            <p>
+                riskebiz.com is published by Ocean Falls Insurance Services Limited, a licensed insurance agency in British Columbia (licence LIC-2022-0037261-R01). Insurance quotes and placement are handled by <a href="https://www.oceanfallsinsurance.com" target="_blank" rel="noopener noreferrer">Ocean Falls Insurance</a>.
+            </p>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>&copy; 2026 Ocean Falls Insurance Services Limited.</span>
+            <span class="footer-bottom-tagline">Reducing the risk of risky business.</span>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

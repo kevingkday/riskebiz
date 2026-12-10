@@ -5,6 +5,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- Favicons -->
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+
     <title>Trade Risk Map | Riskebiz</title>
     <meta name="description"
         content="A world map of places where political risk insurance and trade credit insurance are relevant, using the official OECD Country Risk Classification and sourced reporting." />
@@ -16,6 +21,14 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://riskebiz.com/map.html" />
     <meta property="og:site_name" content="Riskebiz" />
+    <meta property="og:image" content="https://riskebiz.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Riskebiz — Political Risk &amp; Trade Credit Insurance Resource, published by Ocean Falls Insurance" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Trade Risk Map | Riskebiz" />
+    <meta name="twitter:description" content="Educational map for exporters and foreign investors. OECD country-risk categories are shown as published. They are not a Riskebiz score." />
+    <meta name="twitter:image" content="https://riskebiz.com/og-image.png" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -41,13 +54,17 @@
 <body>
     <header class="site-header">
         <div class="container header-container">
-            <a class="logo-anchor" href="index.html">Riskebiz</a>
+            <a class="logo-anchor" href="index.html"><img class="logo-mark" src="riskebiz-mark.png" alt="" width="30" height="30" />Riskebiz</a>
             <div class="header-actions">
                 <nav class="header-nav" aria-label="Primary">
                     <a class="nav-link active" href="map.html">Trade Risk Map</a>
                     <a class="nav-link" href="articles.html">Articles</a>
+                    <a class="nav-link" href="index.html#about">About</a>
                 </nav>
-                <a class="btn btn-primary" href="contact.html">Ask a Question</a>
+                <div class="header-cta-group">
+                    <a class="btn btn-secondary btn-sm" href="contact.html">Ask a Question</a>
+                    <a class="btn btn-primary btn-sm" href="inquire.html">Inquire about coverage</a>
+                </div>
             </div>
         </div>
     </header>
@@ -67,7 +84,7 @@
                             <li>Pins are places where political risk and/or trade credit cover is especially relevant, based on public classifications and published reporting.</li>
                             <li>OECD country-risk categories, when shown, come from the official OECD Country Risk Classification and measure official export-credit country risk: transfer and convertibility risk, and force-majeure political events. They are not Riskebiz's own score.</li>
                             <li>This is educational information, not a recommendation that a specific country is unsafe or that cover is available.</li>
-                            <li>Operators, exporters, or brokers can inquire about cover through the <a href="contact.html">contact form</a>.</li>
+                            <li>Operators, exporters, or brokers can <a href="inquire.html">inquire about coverage</a> through Ocean Falls Insurance, or <a href="contact.html">ask a general question</a>.</li>
                         </ul>
                         <details class="map-intro-more">
                             <summary>How the pins are chosen</summary>
@@ -151,6 +168,21 @@
             </div>
         </section>
 
+        <section class="map-inquiry-cta" aria-labelledby="map-cta-title">
+            <div class="container map-inquiry-cta-inner">
+                <div>
+                    <h2 id="map-cta-title" class="font-headline-md mb-2" style="font-size: 22px;">Need coverage for one of these markets?</h2>
+                    <p class="text-secondary" style="max-width: 40rem;">
+                        Insurance quotes and placement for political risk, trade credit, contract frustration, and political violence are handled by Ocean Falls Insurance Services Limited.
+                    </p>
+                </div>
+                <div class="cta-actions">
+                    <a class="btn btn-primary" href="inquire.html">Inquire about coverage</a>
+                    <a class="btn btn-secondary" href="contact.html">Ask a Question</a>
+                </div>
+            </div>
+        </section>
+
         <section class="section-padding map-news" aria-labelledby="market-notes-title">
             <div class="container">
                 <h2 id="market-notes-title" class="font-headline-md">Recent market notes</h2>
@@ -176,12 +208,19 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="map.html">Trade Risk Map</a></li>
                     <li><a href="articles.html">Articles</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="inquire.html">Inquire about coverage</a></li>
+                    <li><a href="contact.html">Ask a Question</a></li>
                 </ul>
             </div>
             <div>
                 <h4 class="footer-heading">Connect</h4>
                 <ul class="footer-links">
+                    <li>
+                        <a class="inline-flex" href="https://www.oceanfallsinsurance.com" target="_blank" rel="noopener noreferrer">
+                            Ocean Falls Insurance <span class="material-symbols-outlined" style="font-size: 14px;">open_in_new</span>
+                        </a>
+                    </li>
                     <li>
                         <a class="inline-flex" href="https://www.linkedin.com/in/kevingkday/" aria-label="Visit Kevin Day's LinkedIn profile" target="_blank" rel="noopener noreferrer">
                             LinkedIn <span class="material-symbols-outlined" style="font-size: 14px;">open_in_new</span>
@@ -189,6 +228,11 @@
                     </li>
                 </ul>
             </div>
+        </div>
+        <div class="container footer-disclosure">
+            <p>
+                riskebiz.com is published by Ocean Falls Insurance Services Limited, a licensed insurance agency in British Columbia (licence LIC-2022-0037261-R01). Insurance quotes and placement are handled by <a href="https://www.oceanfallsinsurance.com" target="_blank" rel="noopener noreferrer">Ocean Falls Insurance</a>.
+            </p>
         </div>
         <div class="container footer-bottom">
             <span>&copy; 2026 Ocean Falls Insurance Services Limited.</span>
