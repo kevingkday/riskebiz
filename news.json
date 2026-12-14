@@ -1,98 +1,13 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-14",
   "articles": [
     {
-      "id": "brazil-venezuela-debt-dialogue-2026-11-30",
-      "title": "Brazil and Venezuela agree to discuss outstanding debt and restart trade talks",
-      "summary": "Brazil's Ministry of Foreign Affairs published a joint declaration of the Brazilian and Venezuelan foreign ministers, meeting in Brasília on 30 November 2026 under a mandate from Presidents Luiz Inácio Lula da Silva and Delcy Rodríguez. They agreed to restart negotiations on a new trade agreement and to promote dialogue on ways to address outstanding debt so as to enable cooperation in energy, oil and gas, and infrastructure. The declaration sets no amount and no payment timetable, and instructs both foreign ministries to prepare an action plan.",
-      "url": "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/declaracao-conjunta-dos-ministros-das-relacoes-exteriores-da-republica-federativa-do-brasil-e-da-republica-bolivariana-da-venezuela/",
-      "source": "Brazil Ministry of Foreign Affairs",
-      "date": "2026-11-30",
-      "coverages": [
-        "political_risk",
-        "trade_credit"
-      ],
-      "hotspot_ids": [
-        "ven"
-      ],
-      "tags": [
-        "venezuela",
-        "brazil",
-        "sovereign debt",
-        "trade"
-      ]
-    },
-    {
-      "id": "lusa-mozambique-fx-monitoring-2026-11-30",
-      "title": "Bank of Mozambique starts real-time monitoring of foreign-currency trades",
-      "summary": "Lusa reported on 30 November 2026 that Bank of Mozambique governor Felisberto Navalha said the central bank had begun testing a platform to monitor foreign-currency purchases and sales in real time, starting with trades between commercial banks. He said exporters would be added from 15 December and the main importers at the end of December, with the full circuit expected to be visible from January. Lusa reported that companies continue to complain of a shortage of foreign currency for imports, even as commercial banks' foreign-currency purchases from January through November 2026 were US$7.94 billion and sales to customers were US$7.87 billion.",
-      "url": "https://www.noticiasaominuto.com/economia/3092540/banco-de-mocambique-testa-plataforma-para-acompanhar-mercado-cambial-em-tempo-real",
-      "source": "Lusa (Notícias ao Minuto)",
-      "date": "2026-11-30",
-      "coverages": [
-        "political_risk",
-        "trade_credit"
-      ],
-      "hotspot_ids": [
-        "moz"
-      ],
-      "tags": [
-        "mozambique",
-        "foreign exchange",
-        "imports",
-        "transfer risk"
-      ]
-    },
-    {
-      "id": "gac-russia-missile-sanctions-2026-12-01",
-      "title": "Canada sanctions 41 entities and one individual tied to Russia's missile production",
-      "summary": "Global Affairs Canada said on 1 December 2026 that Foreign Minister Anita Anand announced additional sanctions under the Special Economic Measures (Russia) Regulations, on the margins of the NATO Foreign Ministers' Meeting in Brussels. Canada is sanctioning 41 entities and one individual involved in developing and producing missiles for Russia, including organizations that support production with research, materials and technical components. The release said that, in the past month, Canada has imposed new sanctions on 104 individuals and entities supporting Russia's war effort.",
-      "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html",
-      "source": "Global Affairs Canada",
-      "date": "2026-12-01",
-      "coverages": [
-        "political_risk",
-        "trade_credit"
-      ],
-      "hotspot_ids": [
-        "rus"
-      ],
-      "tags": [
-        "russia",
-        "canada",
-        "sanctions",
-        "missiles"
-      ]
-    },
-    {
-      "id": "treasury-ubl-uae-iran-2026-12-02",
-      "title": "U.S. Treasury proposes cutting off a Pakistan-based bank's UAE branches over Iran-linked payments",
-      "summary": "The U.S. Treasury said on 2 December 2026 that FinCEN proposed a rule that would prohibit U.S. financial institutions from opening or maintaining a correspondent account for the United Arab Emirates branches of United Bank Limited. Treasury said those branches had processed more than US$775 million since January 2024 for companies potentially part of Iranian shadow-banking networks. OFAC designated United Bank Limited UAE employee Omer Farooq Butt under Executive Order 13902. Treasury said the proposal applies only to those UAE branches, not to the Pakistan-based bank or its operations elsewhere, and that the public comment period closes 30 days after publication in the Federal Register.",
-      "url": "https://home.treasury.gov/news/press-releases/sb0702",
-      "source": "U.S. Department of the Treasury",
-      "date": "2026-12-02",
-      "coverages": [
-        "political_risk",
-        "trade_credit"
-      ],
-      "hotspot_ids": [
-        "irn"
-      ],
-      "tags": [
-        "iran",
-        "sanctions",
-        "ofac",
-        "fincen",
-        "banking"
-      ]
-    },
-    {
-      "id": "bangladesh-bank-fx-import-payments-2026-12-06",
-      "title": "Bangladesh Bank tells designated banks to arrange foreign currency for import payments",
-      "summary": "Bangladesh Bank FEPD-2 Circular Letter No. 04, dated 6 December 2026, says some authorized dealers designated to handle import transactions have been telling customers to buy foreign currency directly from other banks. The circular instructs those dealers to arrange the foreign currency themselves, through their own resources or the interbank market, for import payments and other permissible outward remittances. It also tells other dealers not to sell foreign currency directly to customers for transactions handled by a different designated bank.",
-      "url": "https://www.bb.org.bd/mediaroom/circulars/fepd-2/dec062026fepd-2l04e.pdf",
+      "id": "bb-international-card-payments-2026-12-07",
+      "title": "Bangladesh Bank says the USD 300 card cap is not a general ceiling on permissible payments",
+      "summary": "Bangladesh Bank FEPD-1 Circular Letter No. 26, dated 7 December 2026, says some authorized dealers have treated the USD 300 per-transaction ceiling in paragraph 2(20), Part I, of FEPD-1 Circular No. 40 of 30 September 2026 as a cap on all online payments by international card. The letter says that ceiling applies only to online payments for legitimate purchases of goods and services from abroad under that paragraph, and does not restrict other permissible transactions for which the regulations already provide a facility. It says dealers may facilitate card payments at actual requirements, subject to the applicable rules, for listed items including certain professional and education fees, tickets, and payments from eligible foreign-currency account balances. For companies paying Bangladesh counterparties or staff, the letter narrows a misreading of the ceiling while leaving it in place for the online purchases it covers.",
+      "url": "https://www.bb.org.bd/mediaroom/circulars/fepd/dec072026fepd-1l26e.pdf",
       "source": "Bangladesh Bank",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "coverages": [
         "political_risk",
         "trade_credit"
@@ -103,53 +18,119 @@
       "tags": [
         "bangladesh",
         "foreign exchange",
-        "imports",
+        "payments",
         "transfer risk"
       ]
     },
     {
-      "id": "jmic-gulf-oman-hormuz-farasan-2026-12-06",
-      "title": "JMIC records tanker attacks off the UAE coast and a strike on Saudi Arabia's Farasan port",
-      "summary": "The Joint Maritime Information Center's Update 120, issued on 6 December 2026, recorded five tanker attacks in the Gulf of Oman on 4-6 December at anchorages off Fujairah, Khor Fakkan and Dibba, including the tanker DESH VIRAAT. It said crew members were injured or taken to hospital from two of the vessels. JMIC said U.S. Central Command reported that on 3 December U.S. aircraft destroyed a second IRGC unmanned surface vessel attempting to lay mines in the Strait of Hormuz, that one tanker has been struck in the strait since 1 December, and that Iranian claims of mine strikes on tankers have not been confirmed. It also said the Saudi-led coalition reported that a Houthi ballistic missile hit a pier at Farasan port on 5 December, causing limited material damage and no injuries, and that no corroborated attack on commercial shipping in the Red Sea has been reported since 24 August 2026.",
-      "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+      "id": "treasury-iran-oil-shipping-2026-12-08",
+      "title": "U.S. Treasury sanctions a shipping network it says moved Iranian oil and blocks two tankers",
+      "summary": "The U.S. Treasury said on 8 December 2026 that OFAC sanctioned a network of shipping facilitators connected to Viktor Baranskyi, which it said has transported hundreds of millions of dollars' worth of Iranian oil, including on vessels linked to the Islamic Revolutionary Guard Corps and the IRGC-Qods Force. Treasury said the network was tied to the tanker BELLA 1 and that, earlier in 2026, Baranskyi and his associates sought to break the U.S. blockade of the Strait of Hormuz through deceptive shipping practices. It identified the Hong Kong-flagged tanker SALUTE LEGEND (IMO 9174622) and the crude tanker HAO FAN (IMO 9258167) as blocked property for transporting Iranian petrochemicals or petroleum. The designations were made under Executive Orders 13902 and 13224. Treasury said property of the designated persons in the United States or in the possession or control of U.S. persons is blocked, which matters to shipowners, traders and banks that touch Iranian oil cargoes or these vessels.",
+      "url": "https://home.treasury.gov/news/press-releases/sb0706",
+      "source": "U.S. Department of the Treasury",
+      "date": "2026-12-08",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "irn",
+        "strait-of-hormuz"
+      ],
+      "tags": [
+        "iran",
+        "sanctions",
+        "ofac",
+        "shipping",
+        "oil"
+      ]
+    },
+    {
+      "id": "gac-iran-sanctions-2026-12-10",
+      "title": "Canada sanctions five Iranian individuals and two entities over human-rights violations",
+      "summary": "Global Affairs Canada said on 10 December 2026 that Foreign Minister Anita Anand announced sanctions against five Iranian individuals and two state-directed entities under the Special Economic Measures (Iran) Regulations for gross and widespread human rights violations in Iran's judicial, security and detention systems. The accompanying backgrounder names two IRGC commanders, two judges, the head of a law-enforcement political-ideology body, Shiraz Central Prison and the First Branch of the Revolutionary Court of Shiraz. It says the regulations freeze any assets those listed may hold in Canada and prohibit persons in Canada and Canadians abroad from making property available to them. For Canadian companies and banks, the listings are a new screening obligation on dealings with those persons and entities.",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-announces-additional-sanctions-against-iranian-individuals-and-entities.html",
+      "source": "Global Affairs Canada",
+      "date": "2026-12-10",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "irn"
+      ],
+      "tags": [
+        "iran",
+        "canada",
+        "sanctions",
+        "human rights"
+      ]
+    },
+    {
+      "id": "ofac-pdvsa-gl-5bb-2026-12-10",
+      "title": "OFAC delays authorization of PDVSA 2020 bond collateral transactions until 22 January 2027",
+      "summary": "On 10 December 2026, OFAC issued Venezuela-related General License 5BB, replacing General License 5AA of 4 November 2026. The license authorizes, on or after 22 January 2027, transactions related to the Petróleos de Venezuela, S.A. 2020 8.5 percent bond that would otherwise be prohibited by subsection 1(a)(iii) of Executive Order 13835. FAQ 595, updated the same day, says that until 22 January 2027 there is no authorization in effect for holders of that bond, so transactions related to the sale or transfer of CITGO shares in connection with the bond are prohibited unless OFAC specifically authorizes them. OFAC said it would have a favorable licensing policy toward a specific license for an agreement to restructure or refinance payments due on the bond. For bondholders and firms with PDVSA or CITGO exposure, dealings in that collateral stay prohibited unless OFAC authorizes them before the 22 January 2027 date.",
+      "url": "https://ofac.treasury.gov/recent-actions/20261210",
+      "source": "U.S. Treasury Office of Foreign Assets Control",
+      "date": "2026-12-10",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "ven"
+      ],
+      "tags": [
+        "venezuela",
+        "sanctions",
+        "ofac",
+        "pdvsa",
+        "sovereign debt"
+      ]
+    },
+    {
+      "id": "jmic-update-121-2026-12-10",
+      "title": "JMIC records tanker strikes in the Strait of Hormuz and a firing on a cargo ship off Yemen",
+      "summary": "The Joint Maritime Information Center's Update 121, with information current at 1300 UTC on 10 December 2026, recorded incidents since its 6 December update. It said U.S. military aircraft disabled the LPG tanker FOGAS off Sohar, Oman, on 6 December during blockade enforcement, with no crew injuries, and identified the tanker struck off Khor Fakkan on 6 December as the ALEXANDRA. It said two tankers were struck by unknown projectiles in the Strait of Hormuz on 7 December: an unnamed tanker with no damage reported, and the LNG tanker UMM SLAL about 9 nautical miles northeast of Khasab, where a fire was not immediately contained. Crews were reported safe and no environmental impact was reported. JMIC said three tankers have been struck in the strait since 1 December, that Iranian claims of mine strikes have not been confirmed, and that on 8 December a small craft fired on a cargo vessel about 103 nautical miles southeast of Nishtun, Yemen, before withdrawing under return fire, with the crew safe and no damage reported. For shippers, the update keeps the strait's threat level at severe and records further attacks on commercial vessels.",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_121_final-10-dec-2026.pdf",
       "source": "Joint Maritime Information Center (UKMTO)",
-      "date": "2026-12-06",
+      "date": "2026-12-10",
       "coverages": [
         "political_risk"
       ],
       "hotspot_ids": [
-        "gulf-of-oman",
         "strait-of-hormuz",
+        "gulf-of-oman",
         "yem",
         "irn"
       ],
       "tags": [
-        "gulf of oman",
         "strait of hormuz",
+        "gulf of oman",
         "yemen",
         "shipping",
         "political violence"
       ]
     },
     {
-      "id": "cbr-cross-border-transfer-limits-2026-12-07",
-      "title": "Bank of Russia extends limits on cross-border transfers by non-residents from listed countries",
-      "summary": "The Bank of Russia said on 7 December 2026 that, from 8 December 2026 through 7 June 2027, existing restrictions remain in force. Non-resident individuals from countries it describes as unfriendly who work in Russia may make cross-border transfers only up to the amount of their wages. The ban on cross-border transfers continues for other non-resident individuals from those countries and for legal entities from those countries. The bank said the ban does not apply to foreign companies controlled by Russian legal entities or individuals, or to transfers from In-type accounts by foreign investors in the Russian financial market.",
-      "url": "https://www.cbr.ru/eng/press/event/?id=33056",
-      "source": "Bank of Russia",
-      "date": "2026-12-07",
+      "id": "mofed-ethiopia-china-debt-waiver-2026-12-11",
+      "title": "Ethiopia and China sign a waiver of four interest-free loans worth about USD 39 million",
+      "summary": "Ethiopia's Ministry of Finance said that on 11 December 2026 Minister Fitsum Assefa and Chinese Ambassador Chen Hai signed an agreement waiving four interest-free Chinese government loans totalling RMB 262 million, about USD 39 million. The loans were extended under bilateral economic and technical cooperation agreements signed between 2011 and 2013. The ministry said the waiver follows China's commitments at the Forum on China-Africa Cooperation Beijing Summit and will ease pressure on public finances. A second agreement provides Chinese in-kind support for Ethiopia's preparations to host COP32 in 2027. For creditors and exporters with Ethiopian public-sector exposure, the announcement is a limited bilateral waiver of those four loans, not a statement of the result of the separate eurobond exchange.",
+      "url": "https://www.mofed.gov.et/blog/ethiopia-and-china-sign-usd-39-million-debt-waiver-and-cop32-support-agreements/",
+      "source": "Ethiopia Ministry of Finance",
+      "date": "2026-12-11",
       "coverages": [
         "political_risk",
         "trade_credit"
       ],
       "hotspot_ids": [
-        "rus"
+        "eth"
       ],
       "tags": [
-        "russia",
-        "transfer risk",
-        "foreign exchange",
-        "capital controls"
+        "ethiopia",
+        "china",
+        "sovereign debt",
+        "bilateral loans"
       ]
     }
   ]
