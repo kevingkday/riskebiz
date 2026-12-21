@@ -25,6 +25,7 @@
     const state = {
         hotspots: [],
         articles: [],
+        countryPages: {},
         filtered: [],
         filter: "all",
         query: "",
@@ -175,15 +176,27 @@
     async function loadData() {
         const list = document.getElementById("market-list");
         try {
-            const [hotspotRes, newsRes] = await Promise.all([
+            const [hotspotRes, newsRes, pagesRes] = await Promise.all([
                 fetch("hotspots.json"),
-                fetch("news.json")
+                fetch("news.json"),
+                fetch("country-pages.json").catch(() => null)
             ]);
             if (!hotspotRes.ok || !newsRes.ok) throw new Error("fetch failed");
             const hotspotData = await hotspotRes.json();
             const newsData = await newsRes.json();
             state.hotspots = Array.isArray(hotspotData.hotspots) ? hotspotData.hotspots : [];
             state.articles = Array.isArray(newsData.articles) ? newsData.articles : [];
+            state.countryPages = {};
+            if (pagesRes && pagesRes.ok) {
+                try {
+                    const pageData = await pagesRes.json();
+                    (pageData.pages || []).forEach((page) => {
+                        if (page && page.hotspotId && page.slug) state.countryPages[page.hotspotId] = page.slug;
+                    });
+                } catch (pageError) {
+                    state.countryPages = {};
+                }
+            }
             const updated = document.getElementById("data-updated");
             if (updated && hotspotData.lastUpdated) {
                 updated.textContent = "Data checked " + formatDate(hotspotData.lastUpdated) + ".";
@@ -378,6 +391,9 @@
             '<div class="detail-section"><h3>Notes</h3><p>' + escapeHtml(hotspot.notes) + "</p></div>" +
             '<div class="detail-section"><h3>Related market notes</h3>' + relatedHtml + "</div>" +
             '<div class="detail-actions">' +
+            (state.countryPages[hotspot.id]
+                ? '<a class="btn btn-secondary" href="/countries/' + encodeURIComponent(state.countryPages[hotspot.id]) + '">Country page</a>'
+                : "") +
             '<a class="btn btn-secondary" href="' + escapeHtml(hotspot.source_url) + '" target="_blank" rel="noopener noreferrer">Primary source</a>' +
             '<a class="btn btn-primary" href="contact.html?market=' + encodeURIComponent(hotspot.name) + '">Ask about cover in ' + escapeHtml(hotspot.name) + "</a>" +
             "</div>";
