@@ -1,0 +1,139 @@
+/*
+ * Country and region pages generated from hotspots.json and country-pages.json.
+ * Uses the same tokens as styles.css.
+ */
+
+.country-page {
+    padding-top: 48px;
+    padding-bottom: var(--spacing-section-gap);
+}
+
+.country-wrap {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.country-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.country-kicker {
+    font-family: var(--font-label);
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-on-surface-variant);
+}
+
+.country-page h1 {
+    font-size: 38px;
+    line-height: 1.15;
+    margin: 8px 0 12px;
+}
+
+.country-lead {
+    color: var(--color-on-surface-variant);
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.country-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 0 24px;
+}
+
+.country-panel {
+    background: var(--color-surface-lowest);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    margin-bottom: 20px;
+}
+
+.country-panel h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.country-panel p,
+.country-panel li {
+    line-height: 1.65;
+    color: var(--color-on-background);
+}
+
+.country-panel p + p {
+    margin-top: 12px;
+}
+
+.country-meta {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.country-meta th,
+.country-meta td {
+    text-align: left;
+    vertical-align: top;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.country-meta th {
+    width: 38%;
+    padding-right: 12px;
+    color: var(--color-on-surface-variant);
+    font-weight: 600;
+}
+
+.country-note {
+    font-size: 14px;
+    color: var(--color-on-surface-variant);
+    margin-top: 12px;
+}
+
+.country-sources {
+    margin: 8px 0 0 1.1rem;
+}
+
+.country-sources li + li {
+    margin-top: 8px;
+}
+
+.country-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.country-disclaimer {
+    font-size: 14px;
+    color: var(--color-on-surface-variant);
+    margin-top: 20px;
+}
+
+@media (max-width: 640px) {
+    .country-page h1 {
+        font-size: 30px;
+    }
+
+    .country-meta th,
+    .country-meta td {
+        display: block;
+        width: 100%;
+        padding: 6px 0;
+    }
+
+    .country-meta th {
+        border-bottom: 0;
+        padding-bottom: 0;
+    }
+}

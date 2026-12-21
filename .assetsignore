@@ -6,3 +6,5 @@ package-lock.json
 worker
 worker/*
 wrangler.jsonc
+scripts
+scripts/*
