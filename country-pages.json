@@ -1,5 +1,5 @@
 {
-  "_comment": "Published country and region pages. The generator scripts/generate-country-pages.mjs reads this file and hotspots.json. Add a later batch by appending a page object whose hotspotId already exists in hotspots.json, then rerun the generator. Do not add keys to hotspots.json for this. Summary paragraphs must cite source ids listed on the same page. OECD category, coverages, exposures, and last_verified still come from hotspots.json.",
+  "_comment": "Published country and region pages. The generator scripts/generate-country-pages.mjs reads this file and, for pages with hotspotId, hotspots.json. A page may omit hotspotId when the country is not a map pin. Those pages carry their own name and OECD fields, copied from the official list, and are not added to hotspots.json. Summary paragraphs must cite source ids listed on the same page. Do not invent an OECD category. If the official list leaves the category blank, set oecd.category to null and oecd.unclassifiedLabel to the list's own wording.",
   "schemaVersion": 1,
   "lastUpdated": "2026-12-21",
   "pages": [
@@ -261,6 +261,321 @@
           "id": "semafor-cod-decree",
           "name": "Semafor on DR Congo's local mine-ownership decree deadline, 24 November 2026",
           "url": "https://www.semafor.com/article/11/24/2026/dr-congo-sets-deadline-for-local-mine-ownership-decree"
+        }
+      ]
+    },
+    {
+      "slug": "chile",
+      "name": "Chile",
+      "kind": "country",
+      "summaryVerified": "2026-12-21",
+      "oecd": {
+        "category": null,
+        "previous": null,
+        "validAsOf": "2026-10-16",
+        "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
+        "notes": [
+          "6"
+        ],
+        "unclassifiedLabel": "High Income OECD Country not reviewed or classified."
+      },
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "exposures": [],
+      "paragraphs": [
+        {
+          "text": "On 6 July 2026 the IMF Executive Board concluded the 2026 Article IV consultation with Chile. The IMF said GDP grew 2.5 percent in 2025, driven by strong non-mining domestic demand, and that growth was expected to soften to 1.8 percent in 2026 before rising to 2.6 percent in 2027, supported by higher copper prices. It said fiscal deficits had persisted because of revenue underperformance, while public debt remained moderate, and that the external position was expected to remain broadly in line with medium-term fundamentals. Directors welcomed the central bank's international reserve accumulation program.",
+          "cites": [
+            "imf-chl-2026"
+          ]
+        },
+        {
+          "text": "The U.S. Department of State's 2026 Investment Climate Statement says Chile accepted the obligations of IMF Article VIII and maintains a free-floating exchange rate, free of restrictions on payments and transfers for current international transactions. It says foreign investors are not restricted from converting, transferring, or repatriating funds associated with an investment, and that Law No. 20,848 guarantees access to the formal foreign exchange market and the free remittance of capital and profits. The same statement says expropriation is allowed only for a public or national interest, on a non-discriminatory basis, with immediate compensation at fair market value, and that the government has not nationalized a private firm since 1973. It also says mineral, hydrocarbon, and fossil fuel deposits are restricted from foreign ownership and are developed under contracts with the government, and that a law passed in July 2025 will streamline sectoral permits for investment projects.",
+          "cites": [
+            "state-chl-ics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "imf-chl-2026",
+          "name": "IMF Executive Board concludes the 2026 Article IV consultation with Chile, 6 July 2026",
+          "url": "https://www.imf.org/en/news/articles/2026/07/06/pr26238-chile-imf-executive-board-concludes-2026-article-iv-consultation"
+        },
+        {
+          "id": "state-chl-ics",
+          "name": "U.S. Department of State 2026 Investment Climate Statement for Chile",
+          "url": "https://www.state.gov/reports/2026-investment-climate-statements/chile"
+        }
+      ]
+    },
+    {
+      "slug": "mexico",
+      "name": "Mexico",
+      "kind": "country",
+      "summaryVerified": "2026-12-21",
+      "oecd": {
+        "category": 3,
+        "previous": 3,
+        "validAsOf": "2026-10-16",
+        "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
+        "notes": []
+      },
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "exposures": [
+        "buyer_default"
+      ],
+      "paragraphs": [
+        {
+          "text": "IMF Country Report No. 26/272 says the Executive Board, on 11 November 2026, concluded the 2026 Article IV consultation with Mexico and approved a reduction in access under the Flexible Credit Line from 200 to 150 percent of quota, about US$18 billion. The authorities intend to keep treating the arrangement as precautionary. The press release dated 12 November 2026 says real GDP growth is projected to accelerate from 0.5 percent in 2025 to 1.5 percent in 2026, that the current account deficit is expected to narrow to near balance in 2026, and that Mexico maintains a flexible exchange rate regime with adequate external buffers. The chair's statement says a faster pace of fiscal consolidation could be considered to put public debt on a downward path.",
+          "cites": [
+            "imf-mex-2026"
+          ]
+        },
+        {
+          "text": "The U.S. Department of State's 2026 Investment Climate Statement says Mexico has maintained a free-floating exchange rate since 1994 and open conversion and transfer policies, including for capital and investment transactions and the remittance of profits. It says the United States-Mexico-Canada Agreement entered into force in July 2020, but Mexico has not issued implementing regulations in several areas, which complicates the operating environment for telecommunications, financial services, and energy. It says the 2024 constitutional energy reform and later legislation give Pemex a right of first refusal on new oil and gas blocks, require Pemex to keep at least 40 percent ownership where it partners with private firms on new developments, and require at least 54 percent of the electricity dispatched to the grid over a year to come from state-owned CFE assets. The statement says Pemex's financial debt was approximately $79 billion at the end of the first quarter of 2026, in addition to approximately $20.8 billion owed to suppliers. It also says that on 20 February 2025 the U.S. government designated six Mexican cartels as foreign terrorist organizations. That designation applies to those organizations and raises compliance duties for companies dealing with listed parties. It is not a country sanctions program on Mexico.",
+          "cites": [
+            "state-mex-ics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "imf-mex-2026",
+          "name": "IMF Country Report No. 26/272, Mexico 2026 Article IV consultation and Flexible Credit Line review, press release 12 November 2026",
+          "url": "https://www.banxico.org.mx/publications-and-press/imf-article-iv-consultation-for-mexico/%7BDFD880EC-881C-F6E4-4FF5-5A65E6524669%7D.pdf"
+        },
+        {
+          "id": "state-mex-ics",
+          "name": "U.S. Department of State 2026 Investment Climate Statement for Mexico",
+          "url": "https://www.state.gov/reports/2026-investment-climate-statements/mexico"
+        }
+      ]
+    },
+    {
+      "slug": "peru",
+      "name": "Peru",
+      "kind": "country",
+      "summaryVerified": "2026-12-21",
+      "oecd": {
+        "category": 3,
+        "previous": 3,
+        "validAsOf": "2026-10-16",
+        "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
+        "notes": []
+      },
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "exposures": [],
+      "paragraphs": [
+        {
+          "text": "On 15 May 2026 the IMF Executive Board concluded the 2026 Article IV consultation with Peru. The IMF's 18 May 2026 press release says growth is projected at 2.8 percent in 2026, that the current account surplus grew to 3.1 percent of GDP in 2025, and that public debt would stabilize around 32 percent of GDP. It lists political uncertainty, social unrest, and ongoing insecurity and illegal mining among domestic risks that may hinder medium-term growth, and low public debt and abundant international reserves among the buffers. It says the flexible exchange rate should continue to act as a shock absorber.",
+          "cites": [
+            "imf-per-2026"
+          ]
+        },
+        {
+          "text": "The U.S. Department of State's 2026 Investment Climate Statement says Peru has cycled through eight presidents in 10 years, and that Keiko Fujimori took office on 28 July 2026 after the 7 June 2026 election. It says the constitution guarantees free convertibility of currency and that there have been no reported difficulties in obtaining foreign exchange. It says the government has not moved forward with any direct expropriation of sectors or businesses. It says the Ombudsman's Office reported 161 active and 32 latent social conflicts as of March 2026, that political violence against investors is rare, and that protests are common around mining and agriculture. It also says a deregulatory program introduced a deemed-approval system for certain environmental permits, and that only about half of the announced measures were in effect when the statement was prepared.",
+          "cites": [
+            "state-per-ics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "imf-per-2026",
+          "name": "IMF Executive Board concludes the 2026 Article IV consultation with Peru, 18 May 2026",
+          "url": "https://www.imf.org/en/news/articles/2026/05/18/pr26157-peru-imf-executive-board-concludes-2026-article-iv-consultation"
+        },
+        {
+          "id": "state-per-ics",
+          "name": "U.S. Department of State 2026 Investment Climate Statement for Peru",
+          "url": "https://www.state.gov/reports/2026-investment-climate-statements/peru"
+        }
+      ]
+    },
+    {
+      "slug": "brazil",
+      "name": "Brazil",
+      "kind": "country",
+      "summaryVerified": "2026-12-21",
+      "oecd": {
+        "category": 4,
+        "previous": 4,
+        "validAsOf": "2026-10-16",
+        "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
+        "notes": []
+      },
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "exposures": [],
+      "paragraphs": [
+        {
+          "text": "On 23 July 2026 the IMF Executive Board concluded the 2026 Article IV consultation with Brazil. The IMF said growth is projected to rise to 2.4 percent in 2026, that the flexible exchange rate and adequate international reserves remain important shock absorbers, and that Directors supported continued implementation of the 2023 value-added tax reform. It recommended phasing out a multiple currency practice and an exchange restriction arising from the financial transaction tax. It said putting public debt on a firmly downward path would mean saving oil-related revenue windfalls and a more ambitious fiscal effort, while protecting targeted social spending.",
+          "cites": [
+            "imf-bra-2026"
+          ]
+        },
+        {
+          "text": "The U.S. Department of State's 2026 Investment Climate Statement says there are few restrictions on converting or transferring funds associated with foreign investment, that foreign investors may freely convert Brazilian currency in the unified foreign exchange market, and that foreign exchange transactions on the current account are fully liberalized. It says the nominal budget deficit stood at 8.34 percent of GDP in 2025, that the debt-to-GDP ratio increased to 78.7 percent, and that the currency appreciated by more than 11 percent in 2025. It says the 2023 tax reform replaces a patchwork of federal, state, and municipal taxes with a dual value-added tax, implemented gradually from 2026 through 2033. It says Decree-Law 3365 allows eminent domain for purposes that include national security and public works, with compensation at fair market value, and that the constitution assures property rights but does not address nationalization.",
+          "cites": [
+            "state-bra-ics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "imf-bra-2026",
+          "name": "IMF Executive Board concludes the 2026 Article IV consultation with Brazil, 23 July 2026",
+          "url": "https://www.imf.org/en/news/articles/2026/07/23/pr26257-brazil-imf-executive-board-concludes-2026-article-iv-consultation"
+        },
+        {
+          "id": "state-bra-ics",
+          "name": "U.S. Department of State 2026 Investment Climate Statement for Brazil",
+          "url": "https://www.state.gov/reports/2026-investment-climate-statements/brazil"
+        }
+      ]
+    },
+    {
+      "slug": "colombia",
+      "name": "Colombia",
+      "kind": "country",
+      "summaryVerified": "2026-12-21",
+      "oecd": {
+        "category": 4,
+        "previous": 4,
+        "validAsOf": "2026-10-16",
+        "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
+        "notes": []
+      },
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "exposures": [],
+      "paragraphs": [
+        {
+          "text": "On 28 September 2026 IMF Deputy Managing Director Nigel Clarke said, at the end of a visit to Colombia, that the authorities had committed to restoring fiscal discipline and transparency and to rebuilding investor confidence. The statement says President Abelardo de la Espriella requested deeper engagement with the IMF, and that timely and credible action to reduce fiscal imbalances can strengthen confidence and lower borrowing costs. It also points to reducing barriers to investment, improving security, and strengthening regulatory predictability.",
+          "cites": [
+            "imf-col-2026"
+          ]
+        },
+        {
+          "text": "The U.S. Department of State's 2026 Investment Climate Statement says foreign direct investment declined 16 percent in 2025, with mining the largest contraction, and that dollar-denominated exports stagnated in 2024 because of lower hydrocarbon sales from declining production and suspended exploration contracts. It says that in March 2026 then-President Petro announced an intention for Colombia to begin withdrawing from the International Centre for Settlement of Investment Disputes, and that the Petro administration, which the statement dates from August 2022 to August 2026, said the government faced potential liabilities exceeding $14 billion in investor-state cases. The same statement says Colombia has remained a party to that convention. It says the central bank respects IMF Article VIII and does not restrict payments and transfers for current international transactions, that foreign investment must be registered with the central bank to secure the right to repatriate capital and profits, and that Colombian law authorizes restrictions on remittances if international reserves fall below three months of imports, a threshold the statement says reserves have stayed above for decades. It says investors in energy and mining frequently allege that delays or inaction on environmental permits jeopardize investments.",
+          "cites": [
+            "state-col-ics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "imf-col-2026",
+          "name": "Statement by IMF Deputy Managing Director Nigel Clarke at the conclusion of his visit to Colombia, 28 September 2026",
+          "url": "https://www.imf.org/en/news/articles/2026/09/28/pr26308-statement-by-imf-dmd-nigel-clarke-at-the-conclusion-of-his-visit-to-colombia"
+        },
+        {
+          "id": "state-col-ics",
+          "name": "U.S. Department of State 2026 Investment Climate Statement for Colombia",
+          "url": "https://www.state.gov/reports/2026-investment-climate-statements/colombia"
+        }
+      ]
+    },
+    {
+      "slug": "guyana",
+      "name": "Guyana",
+      "kind": "country",
+      "summaryVerified": "2026-12-21",
+      "oecd": {
+        "category": 4,
+        "previous": 5,
+        "validAsOf": "2026-10-16",
+        "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
+        "notes": []
+      },
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "exposures": [
+        "currency_inconvertibility"
+      ],
+      "paragraphs": [
+        {
+          "text": "On 8 October 2026 the IMF Executive Board concluded the 2026 Article IV consultation with Guyana. The IMF said real GDP grew by over 19 percent in 2025, oil production exceeded 900,000 barrels per day, gross international reserves reached about US$1.4 billion, and the Natural Resource Fund accumulated about US$3.3 billion by the end of 2025. It said the current exchange rate regime remains appropriate, while monetary operations had helped contain exchange-rate pressures. Priorities listed by staff include resolving outstanding cost-oil audits and consistent compliance with the procurement framework.",
+          "cites": [
+            "imf-guy-2026"
+          ]
+        },
+        {
+          "text": "The U.S. Department of State's 2026 Investment Climate Statement says the Local Content Act 2021 sets quotas for 40 business services and material inputs in the oil and gas sector. For companies on that schedule, Guyanese nationals must control at least 51 percent of voting rights, and the statement says that since March 2024 those ownership limits apply to that initial schedule. It says the Bank of Guyana transaction rate was 208.50 Guyanese dollars per U.S. dollar as of mid-2026. It says that in September 2025 the government announced a nine-point foreign exchange plan requiring banks to obtain Ministry of Finance and central bank verification of commercial invoices and bills of lading before foreign currency can be approved for imported goods, and that many U.S. companies report delays accessing U.S. dollars and converting Guyanese dollars. It also says the Investment Act 2004 does not restrict repatriation of profits once an exchange is approved, and that the central bank respects IMF Article VIII. Expropriation is possible in the public interest under the Acquisition of Land for Public Purposes Act 2001, and the statement says there have been only a few cases.",
+          "cites": [
+            "state-guy-ics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "imf-guy-2026",
+          "name": "IMF Executive Board concludes the 2026 Article IV consultation with Guyana, 8 October 2026",
+          "url": "https://www.imf.org/en/news/articles/2026/10/08/pr26330-guyana-article-iv"
+        },
+        {
+          "id": "state-guy-ics",
+          "name": "U.S. Department of State 2026 Investment Climate Statement for Guyana",
+          "url": "https://www.state.gov/reports/2026-investment-climate-statements/guyana"
+        }
+      ]
+    },
+    {
+      "slug": "botswana",
+      "name": "Botswana",
+      "kind": "country",
+      "summaryVerified": "2026-12-21",
+      "oecd": {
+        "category": 3,
+        "previous": 3,
+        "validAsOf": "2026-10-16",
+        "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
+        "notes": []
+      },
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "exposures": [],
+      "paragraphs": [
+        {
+          "text": "IMF staff, in an end-of-mission statement published on 26 September 2025, said economic activity in Botswana contracted by 3 percent in 2024, mining output declined by 24 percent, and activity was expected to contract by about 1 percent in 2025, owing primarily to a further decline in diamond production. Staff said the current account moved from a surplus of 1.5 percent of GDP in 2023 to a deficit of 4.2 percent of GDP in 2024, and that international reserves had declined to about five months of import cover. The statement presents preliminary staff findings, not an Executive Board decision.",
+          "cites": [
+            "imf-bwa-2025"
+          ]
+        },
+        {
+          "text": "The U.S. Department of State's 2026 Investment Climate Statement says Botswana maintains an open capital account with no foreign exchange controls, free repatriation of profits and capital, and no history of expropriation. It says the pula uses a crawling peg to a basket of the South African rand and IMF special drawing rights, weighted equally since January 2025, and that the annual rate of depreciation was raised from 1.51 percent to 2.76 percent in July 2025 and left at that rate in reviews in January and August 2026. It says the merchandise trade deficit reached 15.32 billion pula, about $1.1 billion, between January and November 2025, with weaker export earnings and subdued diamond receipts among the causes. Official reserves moved from $3.94 billion in November 2024 to $3.8 billion in November 2025 and to $4.16 billion by June 2026. The statement says some sectors and public contracts are reserved or preferred for citizen-owned firms.",
+          "cites": [
+            "state-bwa-ics"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "imf-bwa-2025",
+          "name": "IMF staff completes the 2025 Article IV mission to Botswana, 26 September 2025",
+          "url": "https://www.imf.org/en/news/articles/2025/09/26/pr-25317-botswana-imf-staff-completes-2025-article-iv-mission-to-botswana"
+        },
+        {
+          "id": "state-bwa-ics",
+          "name": "U.S. Department of State 2026 Investment Climate Statement for Botswana",
+          "url": "https://www.state.gov/reports/2026-investment-climate-statements/botswana"
         }
       ]
     }

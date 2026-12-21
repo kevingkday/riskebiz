@@ -5,12 +5,19 @@
  * Usage:
  *   node scripts/generate-country-pages.mjs
  *
- * To add a later batch:
+ * To add a page for a market that is already in hotspots.json:
  *   1. Confirm the hotspot id exists in hotspots.json.
  *   2. Append a page object to country-pages.json with hotspotId, optional slug,
  *      sourced summary paragraphs, and sources.
  *   3. Run this script.
  *   4. Commit the updated JSON, generated HTML under countries/, and sitemap.xml.
+ *
+ * A page may also omit hotspotId. That path is for a country that is not a map
+ * pin. Put name, kind, oecd, coverages, and exposures on the page object.
+ * Do not add that country to hotspots.json or to the map. OECD fields must be
+ * copied from the current official list. Use a numbered category only when the
+ * list prints one. If the list leaves the category blank, set category to null
+ * and unclassifiedLabel to the list's own note, such as note (6).
  *
  * Cloudflare Workers static assets serve countries/<slug>.html at /countries/<slug>.
  * The Worker itself does not need a route for these pages.
@@ -88,7 +95,33 @@ function inquireHref(hotspot) {
     return "/inquire.html?coverage=" + values.join(",");
 }
 
+function oecdLinks(source) {
+    return (
+        '<p class="country-note"><a href="' + escapeHtml(source) + '" target="_blank" rel="noopener noreferrer">OECD classification list</a>' +
+        ' · <a href="' + escapeHtml(OECD_PAGE) + '" target="_blank" rel="noopener noreferrer">OECD classification page</a></p>'
+    );
+}
+
 function oecdBlock(hotspot) {
+    if (hotspot.oecd_category == null && hotspot.oecd_unclassified_label) {
+        const valid = hotspot.oecd_valid_as_of
+            ? " On the list valid as of " + formatDate(hotspot.oecd_valid_as_of) + ","
+            : " On the current OECD list,";
+        const noteNumbers = Array.isArray(hotspot.oecd_notes) && hotspot.oecd_notes.length
+            ? " note" + (hotspot.oecd_notes.length > 1 ? "s (" : " (") + hotspot.oecd_notes.join("), (") + ") " +
+                (hotspot.oecd_notes.length > 1 ? "apply" : "applies") + ":"
+            : "";
+        const source = hotspot.oecd_source_url || OECD_PAGE;
+        return (
+            "<p>The official OECD Country Risk Classification does not assign <strong>" + escapeHtml(hotspot.name) +
+            "</strong> a numbered category." + escapeHtml(valid) + " the previous and current columns are both unmarked," +
+            (noteNumbers ? " and" + escapeHtml(noteNumbers) : " and the list states:") +
+            " " + escapeHtml(hotspot.oecd_unclassified_label) +
+            " The OECD publishes this classification for official export-credit premium rates. " +
+            "It is the OECD's classification, not a Riskebiz score.</p>" +
+            oecdLinks(source)
+        );
+    }
     if (hotspot.oecd_category == null) {
         return (
             "<p>This place is not given an OECD Country Risk Classification category on this site. " +
@@ -114,8 +147,7 @@ function oecdBlock(hotspot) {
         "It is meant to reflect the risk that a country will not be able to repay its external debt, " +
         "including transfer and convertibility risk and force-majeure events. " +
         "It is the OECD's classification, not a Riskebiz score.</p>" +
-        '<p class="country-note"><a href="' + escapeHtml(source) + '" target="_blank" rel="noopener noreferrer">OECD classification list</a>' +
-        ' · <a href="' + escapeHtml(OECD_PAGE) + '" target="_blank" rel="noopener noreferrer">OECD classification page</a></p>'
+        oecdLinks(source)
     );
 }
 
@@ -128,6 +160,9 @@ function coverageList(hotspot) {
 function exposureList(hotspot) {
     const items = hotspot.exposures || [];
     if (!items.length) {
+        if (hotspot.oecd_category == null) {
+            return "<p>No specific exposure is recorded on this page. The summary below states the transfer, contract, and permitting points that a cited source supports.</p>";
+        }
         return "<p>No additional exposures are recorded beyond the OECD category itself.</p>";
     }
     return "<ul>" + items.map((key) => "<li>" + escapeHtml(EXPOSURE_LABELS[key] || key) + "</li>").join("") + "</ul>";
@@ -137,7 +172,7 @@ function summaryHtml(page, sourceById) {
     return (page.paragraphs || []).map((paragraph) => {
         const cites = (paragraph.cites || []).map((id) => {
             const source = sourceById.get(id);
-            if (!source) throw new Error(page.hotspotId + " cites unknown source " + id);
+            if (!source) throw new Error((page.slug || page.hotspotId || page.name) + " cites unknown source " + id);
             return '<a href="' + escapeHtml(source.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(source.name) + "</a>";
         });
         const citeHtml = cites.length ? ' <span class="country-note">Sources: ' + cites.join("; ") + ".</span>" : "";
@@ -165,14 +200,29 @@ function renderPage(hotspot, page) {
     const canonical = SITE + "/countries/" + slug;
     const kind = hotspot.kind === "region" ? "Region" : "Country";
     const title = "Political risk and trade credit insurance: " + hotspot.name + " | Riskebiz";
-    const description = hotspot.oecd_category == null
+    const description = hotspot.oecd_unclassified_label
+        ? hotspot.name + " is not assigned a numbered OECD Country Risk Classification. The official list marks it as not reviewed or classified. This page uses sourced public information and is not a Riskebiz score."
+        : hotspot.oecd_category == null
         ? hotspot.name + " as a market where political risk or trade credit cover may be relevant. This page uses sourced public information and is not a Riskebiz score."
         : hotspot.name + ": OECD Country Risk Classification category " + hotspot.oecd_category +
             ", recorded coverages, and sourced notes relevant to political risk and trade credit insurance.";
     const sourceById = new Map((page.sources || []).map((source) => [source.id, source]));
     const sources = collectSources(hotspot, page);
     const verified = page.summaryVerified || hotspot.last_verified;
-    const mapHref = "/map.html?id=" + encodeURIComponent(hotspot.id);
+    const onMap = Boolean(hotspot.id);
+    const mapHref = onMap ? "/map.html?id=" + encodeURIComponent(hotspot.id) : "/map.html";
+    const lead = onMap
+        ? "A trade resource on where political risk and trade credit cover are useful. Figures below are taken from the site's market file or from the cited public sources. They are not a Riskebiz score, and they are not a recommendation that cover is available."
+        : "A trade resource on where political risk and trade credit cover are useful. Figures below are taken from the cited public sources. They are not a Riskebiz score, and they are not a recommendation that cover is available.";
+    const mapNote = onMap
+        ? "\n"
+        : "\n                <p class=\"country-note\">This country is not pinned on the trade risk map. The map shows markets in OECD categories 5 to 7.</p>\n\n";
+    const marketRow = onMap
+        ? "\n                            <tr><th scope=\"row\">Market file last verified</th><td>" + escapeHtml(formatDate(hotspot.last_verified)) + "</td></tr>"
+        : "";
+    const mapButton = onMap
+        ? "\n                        <a class=\"btn btn-secondary\" href=\"" + escapeHtml(mapHref) + "\">View on the map</a>"
+        : "";
 
     return `<!DOCTYPE html>
 <html lang="en">
@@ -238,10 +288,9 @@ function renderPage(hotspot, page) {
                 </a>
                 <p class="country-kicker">${escapeHtml(kind)}</p>
                 <h1>${escapeHtml(hotspot.name)}</h1>
-                <p class="country-lead">A trade resource on where political risk and trade credit cover are useful. Figures below are taken from the site's market file or from the cited public sources. They are not a Riskebiz score, and they are not a recommendation that cover is available.</p>
+                <p class="country-lead">${lead}</p>
                 <div class="country-chips">${(hotspot.coverages || []).map((key) => '<span class="chip">' + escapeHtml(COVERAGE_LABELS[key] || key) + "</span>").join("")}</div>
-
-                <section class="country-panel" aria-labelledby="oecd-title">
+${mapNote}                <section class="country-panel" aria-labelledby="oecd-title">
                     <h2 id="oecd-title">OECD Country Risk Classification</h2>
                     ${oecdBlock(hotspot)}
                 </section>
@@ -251,8 +300,7 @@ function renderPage(hotspot, page) {
                     <table class="country-meta">
                         <tbody>
                             <tr><th scope="row">Coverages</th><td>${coverageList(hotspot)}</td></tr>
-                            <tr><th scope="row">Exposures</th><td>${exposureList(hotspot)}</td></tr>
-                            <tr><th scope="row">Market file last verified</th><td>${escapeHtml(formatDate(hotspot.last_verified))}</td></tr>
+                            <tr><th scope="row">Exposures</th><td>${exposureList(hotspot)}</td></tr>${marketRow}
                             <tr><th scope="row">Page summary checked</th><td>${escapeHtml(formatDate(verified))}</td></tr>
                         </tbody>
                     </table>
@@ -275,8 +323,7 @@ function renderPage(hotspot, page) {
                     <h2 id="inquire-title">Inquire about coverage</h2>
                     <p>Quotes and placement are handled by Ocean Falls Insurance Services Limited, the licensed insurance agency in British Columbia.</p>
                     <div class="country-actions">
-                        <a class="btn btn-primary" href="${escapeHtml(inquireHref(hotspot))}">Inquire about coverage</a>
-                        <a class="btn btn-secondary" href="${escapeHtml(mapHref)}">View on the map</a>
+                        <a class="btn btn-primary" href="${escapeHtml(inquireHref(hotspot))}">Inquire about coverage</a>${mapButton}
                     </div>
                 </section>
 
@@ -356,6 +403,43 @@ function updateSitemap(pages) {
     fs.writeFileSync(sitemapPath, xml);
 }
 
+function marketFromPage(page) {
+    if (!page.slug) throw new Error("a page without hotspotId needs a slug");
+    if (!page.name) throw new Error(page.slug + " needs a name");
+    const oecd = page.oecd;
+    if (!oecd || !oecd.validAsOf) throw new Error(page.slug + " needs oecd.validAsOf copied from the official list");
+    if (!Object.prototype.hasOwnProperty.call(oecd, "category")) throw new Error(page.slug + " needs oecd.category");
+    if (oecd.category == null && !oecd.unclassifiedLabel) {
+        throw new Error(page.slug + " has no numbered OECD category and no unclassifiedLabel");
+    }
+    if (oecd.category != null && !Number.isInteger(oecd.category)) {
+        throw new Error(page.slug + " oecd.category must be an integer or null");
+    }
+    const coverages = page.coverages || [];
+    const exposures = page.exposures || [];
+    for (const key of coverages) {
+        if (!COVERAGE_LABELS[key]) throw new Error(page.slug + " has unknown coverage " + key);
+    }
+    for (const key of exposures) {
+        if (!EXPOSURE_LABELS[key]) throw new Error(page.slug + " has unknown exposure " + key);
+    }
+    return {
+        id: null,
+        name: page.name,
+        kind: page.kind || "country",
+        oecd_category: oecd.category,
+        oecd_previous: oecd.previous == null ? null : oecd.previous,
+        oecd_valid_as_of: oecd.validAsOf,
+        oecd_source_url: oecd.sourceUrl || "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/country-risk-classification/cre-crc-current-english.pdf",
+        oecd_notes: Array.isArray(oecd.notes) ? oecd.notes : [],
+        oecd_unclassified_label: oecd.unclassifiedLabel || null,
+        coverages,
+        exposures,
+        last_verified: page.summaryVerified || null,
+        source_url: null
+    };
+}
+
 function main() {
     const hotspotData = readJson("hotspots.json");
     const pageData = readJson("country-pages.json");
@@ -370,8 +454,8 @@ function main() {
     const written = [];
     const slugs = new Set();
     for (const page of pages) {
-        const hotspot = byId.get(page.hotspotId);
-        if (!hotspot) throw new Error("hotspotId not found in hotspots.json: " + page.hotspotId);
+        const hotspot = page.hotspotId ? byId.get(page.hotspotId) : marketFromPage(page);
+        if (page.hotspotId && !hotspot) throw new Error("hotspotId not found in hotspots.json: " + page.hotspotId);
         const slug = page.slug || slugify(hotspot.name);
         if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error("invalid slug: " + slug);
         if (slugs.has(slug)) throw new Error("duplicate slug: " + slug);
