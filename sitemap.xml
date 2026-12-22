@@ -133,5 +133,47 @@
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
+    <url>
+        <loc>https://riskebiz.com/countries/chile</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/mexico</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/peru</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/brazil</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/colombia</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/guyana</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/botswana</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
     <!-- country-pages:end -->
 </urlset>
