@@ -1,106 +1,124 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-28",
   "articles": [
     {
-      "id": "2026-12-17-eu-22nd-sanctions-package-russia",
-      "title": "EU adopts 22nd sanctions package against Russia, extending economic sanctions to end-2029",
-      "summary": "On 17 December 2026 the EU adopted its 22nd sanctions package against Russia and extended the validity of its economic sanctions from six months to three years, until the end of December 2029. The package adds asset freezes on six more Russian banks and transaction bans on 64 Russian and third-country financial institutions, including in Kyrgyzstan, Serbia and Vietnam. It also lists 74 more shadow-fleet vessels, freezes assets of 12 shadow-fleet enablers including two insurers, and bans services to oil and LNG tankers insured in Russia. It further aligns measures on Belarus with those on Russia.",
-      "url": "https://www.eeas.europa.eu/eeas/eu-targets-russias-alternative-starlink-and-tightens-pressure-its-crypto-and-energy-sectors_en",
-      "source": "European External Action Service (EEAS)",
-      "date": "2026-12-17",
-      "coverages": [
-        "political_risk"
-      ],
-      "hotspot_ids": [
-        "rus",
-        "blr",
-        "kgz"
-      ],
-      "tags": [
-        "sanctions",
-        "russia",
-        "shadow fleet",
-        "banks",
-        "belarus"
-      ]
-    },
-    {
-      "id": "2026-12-18-ofac-cuba-iran-designations",
-      "title": "OFAC adds Cuba and Iran-related designations, including Havin Bank affiliates, and issues Iran and Russia general licenses",
-      "summary": "On 18 December 2026 OFAC updated its SDN List with Cuba-related designations under E.O. 14404, including individuals linked to UK-based Havin Bank Limited, whose existing entry was amended to add the CUBA-EO14404 tag. The same action added Iran-related designations under E.O. 13846, including U M Khona and Co, and the LPG tanker GAS CONCEPT. OFAC also issued Iran-related General License II, authorizing the wind-down of transactions involving U M Khona and Co, and amended Russia-related General License 131M on contingent contracts for the sale of Lukoil International GmbH.",
-      "url": "https://ofac.treasury.gov/recent-actions/20261218/",
-      "source": "U.S. Treasury, Office of Foreign Assets Control (OFAC)",
-      "date": "2026-12-18",
-      "coverages": [
-        "political_risk"
-      ],
-      "hotspot_ids": [
-        "cub",
-        "irn",
-        "rus"
-      ],
-      "tags": [
-        "sanctions",
-        "ofac",
-        "cuba",
-        "iran",
-        "havin bank"
-      ]
-    },
-    {
-      "id": "2026-12-18-gulf-shipping-attacks-wartime-high",
-      "title": "Gulf shipping attacks reach wartime high as 14 ships are struck over four days",
-      "summary": "Citing Orbital Risk Intelligence, gCaptain reported on 18 December 2026 that attacks on merchant shipping in the Gulf reached their highest intensity since the war began, with 14 ships struck over four days and seven hit on 16 December alone. The attacks spanned Fujairah anchorage, the Strait of Hormuz, waters off Ras al Khafji and the Basra loading area. UKMTO's weekly overview said Hormuz traffic remained about 80% below pre-conflict levels, with 174 corroborated transits in the seven days to 16 December.",
-      "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+      "id": "2026-12-27-christmas-attacks-gulf-shipping-251-incidents",
+      "title": "Deadly Christmas attacks on shipping push Gulf maritime crisis past 250 incidents",
+      "summary": "On 27 December 2026 gCaptain reported that attacks on commercial shipping continued over the Christmas holiday. The Joint Maritime Information Center confirmed six additional attacks in its Sunday advisory, bringing confirmed vessel-related maritime security incidents since 1 March to 251. The International Maritime Organization confirmed that two seafarers were killed and three injured aboard the Nicaragua-flagged tanker Al Tarf after it was struck in the Gulf of Oman on Christmas Eve. A tug assisting an anchored tanker off Oman was struck and the cargo ship Fei Jing experienced an explosion while transiting the Strait of Hormuz on Christmas Eve, with no crew injuries reported in either case. Two tankers were struck on Christmas Day in the Persian Gulf and the Strait of Hormuz, and another tanker was hit off Saudi Arabia on 26 December, sparking a fire; all crew aboard those three tankers were reported safe. JMIC recorded 105 U.S.-facilitated transits of the strait between 24 and 26 December and said about 149 commercial vessels were stationary at major anchorages east of the Strait of Hormuz on Sunday.",
+      "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
       "source": "gCaptain",
-      "date": "2026-12-18",
+      "date": "2026-12-27",
       "coverages": [
         "political_risk"
       ],
       "hotspot_ids": [
         "strait-of-hormuz",
-        "gulf-of-oman",
-        "irn",
-        "irq"
+        "gulf-of-oman"
       ],
       "tags": [
         "maritime security",
         "strait of hormuz",
+        "gulf of oman",
         "war risk",
         "shipping",
-        "gulf"
+        "political violence"
       ]
     },
     {
-      "id": "2026-12-16-tanker-attack-off-djibouti-bab-el-mandeb",
-      "title": "Tanker struck by projectile off Djibouti near Bab al-Mandeb; four crew missing",
-      "summary": "UKMTO reported that a tanker was struck by an unknown projectile on 16 December 2026, 33 nautical miles northeast of Djibouti in the Gulf of Aden near the Bab al-Mandeb Strait. Analysts identified the vessel as the Dominica-flagged tanker Lilac, linked to Saudi interests. Vanguard said 19 of 23 crew were rescued and four were missing, and no group claimed responsibility. UKMTO also reported a second tanker attack the same day near Basra.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
-      "source": "Al Jazeera (AFP and Reuters)",
-      "date": "2026-12-16",
+      "id": "2026-12-23-tanker-attacks-off-iraq-lng-carriers",
+      "title": "Tanker attacks mount off Iraq as Gulf shipping faces sustained onslaught",
+      "summary": "On 23 December 2026 gCaptain reported that UK Maritime Trade Operations issued three new attack warnings covering incidents on 22 and 23 December, including two involving tankers near Iraq's southern oil export terminals and another involving an LNG carrier in the Persian Gulf. Iraqi authorities confirmed that the tankers Flora and Wildebeest were targeted by drones in Iraqi territorial waters south of Basra, with no casualties reported, following incidents involving the tankers Ophelia I and Trident 9. Nakilat confirmed that the Al Shamal, a Q-Flex LNG carrier jointly owned with Seapeak, was struck by an unidentified object in the Persian Gulf, with no crew injuries. The article said this was the second reported attack on an LNG carrier that Tuesday, following a strike on the GasLog Greece off the United Arab Emirates that sparked a fire later extinguished by the crew.",
+      "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+      "source": "gCaptain",
+      "date": "2026-12-23",
       "coverages": [
         "political_risk"
       ],
       "hotspot_ids": [
-        "bab-el-mandeb",
-        "dji",
-        "yem"
+        "irq"
       ],
       "tags": [
         "maritime security",
-        "bab el-mandeb",
-        "red sea",
-        "houthis",
-        "shipping"
+        "iraq",
+        "lng",
+        "tankers",
+        "persian gulf",
+        "political violence"
       ]
     },
     {
-      "id": "2026-12-18-ethiopia-fitch-upgrade-eurobond-exchange",
-      "title": "Fitch upgrades Ethiopia to 'CCC+' from 'RD' as Eurobond exchange proceeds",
-      "summary": "On 18 December 2026 Fitch upgraded Ethiopia's Long-Term Foreign-Currency IDR to 'CCC+' from 'RD', saying Ethiopia had normalized relations with its external commercial creditors. Ethiopia's Ministry of Finance had announced on 14 December that holders of 98.46% of its defaulted US$1 billion Eurobond took part in the exchange, with settlement expected on 18 December. Fitch balanced low government debt and strong growth against low international liquidity and domestic conflict that resumed in September 2026.",
-      "url": "https://www.fitchratings.com/research/sovereigns/fitch-upgrades-ethiopia-to-ccc-18-12-2026",
-      "source": "Fitch Ratings",
-      "date": "2026-12-18",
+      "id": "2026-12-23-senegal-imf-2bn-debt-relief",
+      "title": "IMF approves $2bn loan for Senegal as debt relief needs are put at $6.55bn",
+      "summary": "On 23 December 2026 Al Jazeera reported that the International Monetary Fund approved a $2bn loan for Senegal and released $365.6m in initial financing the same day, according to IMF resident representative Majdi Debbich. The IMF had frozen lending after President Bassirou Diomaye Faye's government uncovered previously unreported borrowing in 2024. The IMF and World Bank estimate that Senegal needs $6.55bn in debt relief between 2026 and 2029. The article said that on 18 December, 20 countries led by China and France announced their commitment to renegotiate Senegal's loan repayment terms under the G20 Common Framework.",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay",
+      "source": "Al Jazeera",
+      "date": "2026-12-23",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "sen"
+      ],
+      "tags": [
+        "sovereign debt",
+        "debt restructuring",
+        "imf",
+        "senegal",
+        "common framework"
+      ]
+    },
+    {
+      "id": "2026-12-26-bangladesh-benapole-trade-suspension",
+      "title": "Benapole land port suspends Bangladesh-India trade for two days amid political tension",
+      "summary": "On 26 December 2026 United News of Bangladesh reported that import-export trade between Bangladesh and India through the Benapole land port would remain suspended for two days from Sunday, amid the situation around efforts by members of the deposed Awami League, including Sheikh Hasina, to return to Bangladesh. The Benapole C&F Agents Association announced the suspension for 27 and 28 December in a notice issued on 26 December. Its vice-president said all import-export activities and related operations at the country's largest land port would remain suspended, and that trade was expected to resume on 29 December if the situation returned to normal. The acting director of Benapole land port confirmed that the authorities were aware of the decision.",
+      "url": "https://www.unb.com.bd/category/Bangladesh/benapole-port-suspends-cross-border-trade-amid-prevailing-situation/203652",
+      "source": "United News of Bangladesh (UNB)",
+      "date": "2026-12-26",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "bgd"
+      ],
+      "tags": [
+        "bangladesh",
+        "benapole",
+        "trade disruption",
+        "political unrest",
+        "india"
+      ]
+    },
+    {
+      "id": "2026-12-22-bis-entity-list-47-additions",
+      "title": "US adds 47 entities to the Entity List, including entities in Indonesia and Pakistan",
+      "summary": "On 22 December 2026 the Federal Register published a final rule by the Bureau of Industry and Security amending the Export Administration Regulations to add 47 entities to the Entity List, under the destinations of Brazil, China, France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand and the United Arab Emirates. BIS said the entities had been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests of the United States. The rule also modifies three existing entries, two under Malaysia and one under Singapore, and is effective 18 December 2026. The Entity List imposes additional licence requirements, and limits the availability of most licence exceptions, for exports, reexports and transfers (in-country) when a listed entity is a party to the transaction.",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+      "source": "U.S. Federal Register, Bureau of Industry and Security",
+      "date": "2026-12-22",
+      "coverages": [
+        "political_risk",
+        "trade_credit"
+      ],
+      "hotspot_ids": [
+        "idn",
+        "pak"
+      ],
+      "tags": [
+        "export controls",
+        "entity list",
+        "sanctions",
+        "bis"
+      ]
+    },
+    {
+      "id": "2026-12-22-ethiopia-eurobond-exchange-settled",
+      "title": "Ethiopia announces successful completion of its Eurobond exchange offer",
+      "summary": "On 22 December 2026 Ethiopia's Ministry of Finance announced the successful completion of the exchange offer and consent solicitation for its U.S.$1,000,000,000 6.625 per cent. Notes due 2024. It said all settlement conditions were satisfied on 18 December 2026: the cash consideration and consent fee were paid to participating eligible holders, committee fees were paid, the written resolution was implemented and the mandatory exchange became effective, and new 6.150 per cent. amortising notes due 2029 were issued in an aggregate principal amount of U.S.$897,540,292, together with new money warrants.",
+      "url": "https://www.mofed.gov.et/blog/ethiopia-announces-successful-completion-of-eurobond-exchange-offer-and-consent-solicitation/",
+      "source": "Ministry of Finance of Ethiopia",
+      "date": "2026-12-22",
       "coverages": [
         "political_risk",
         "trade_credit"
@@ -109,73 +127,31 @@
         "eth"
       ],
       "tags": [
-        "sovereign default",
-        "debt restructuring",
-        "ethiopia",
+        "sovereign debt",
         "eurobond",
-        "common framework"
+        "restructuring",
+        "ethiopia"
       ]
     },
     {
-      "id": "2026-12-15-chad-savannah-icc-nationalization-awards",
-      "title": "ICC tribunal awards Savannah Energy compensation in Chad Doba nationalization dispute",
-      "summary": "A Paris-based ICC arbitral tribunal issued awards in Savannah Energy's dispute with Chad over the 2023 nationalization of the Doba oil assets and Savannah's stakes in the Chad-Cameroon pipeline companies COTCO and TOTCO. Savannah put the net combined award at about US$187.3 million after about US$50.5 million in counterclaims, and said it was assessing its options. Chad said the tribunal found the nationalization justified because the ExxonMobil-Savannah deal was completed despite the government's opposition.",
-      "url": "https://worldoil.com/news/2026/12/15/icc-awards-savannah-compensation-in-chad-doba-nationalization-dispute/",
-      "source": "World Oil",
-      "date": "2026-12-15",
+      "id": "2026-12-24-indonesia-court-land-acquisition-state-companies",
+      "title": "Indonesia court rules only state-owned companies may acquire land for national strategic projects",
+      "summary": "On 24 December 2026 The Manila Times published a Reuters report that Indonesia's Constitutional Court ruled that only state-owned companies, not private firms, were permitted to acquire land for the government's priority projects. The court said private companies may only be involved at the development stage of projects serving the public interest, not during the land acquisition stage. The report said the decision may affect private companies' future acquisition of land for national strategic projects, a designation covering developments such as nickel-processing hubs on Sulawesi and a food estate project in Papua, and that it was not immediately clear how the ruling would affect existing projects. A spokesperson for the coordinating ministry for economic affairs said the government respects the ruling and will follow up on it across ministries and agencies, and uphold legal certainty.",
+      "url": "https://www.manilatimes.net/2026/12/24/business/foreign-business/indonesia-court-bars-private-firms-from-acquiring-land/2497114",
+      "source": "The Manila Times (Reuters)",
+      "date": "2026-12-24",
       "coverages": [
         "political_risk"
       ],
       "hotspot_ids": [
-        "tcd",
-        "cmr"
+        "idn"
       ],
       "tags": [
-        "expropriation",
-        "nationalization",
-        "arbitration",
-        "chad",
-        "oil and gas"
-      ]
-    },
-    {
-      "id": "2026-12-21-congo-kropz-hinda-licence-condition",
-      "title": "Kropz says Hinda phosphate licence in Republic of Congo still held, but deal depends on licence confirmation",
-      "summary": "In a 21 December 2026 announcement, Kropz said completion of its conditional sale of 50.1% of Cominco, holder of the Hinda phosphate mining permit, depends on written confirmation that the licence is in good standing. It referred to the Council of Ministers' 9 December approval of a draft decree to withdraw the permit. Kropz said no withdrawal decree had been notified or published and that Cominco S.A. continues to hold the licence.",
-      "url": "https://www.investegate.co.uk/announcement/rns/kropz--krpz/strategic-partnership-valvorion-thei-industries-/9935131",
-      "source": "Kropz plc regulatory announcement via Investegate (RNS)",
-      "date": "2026-12-21",
-      "coverages": [
-        "political_risk"
-      ],
-      "hotspot_ids": [
-        "cog"
-      ],
-      "tags": [
-        "mining licence",
-        "licence withdrawal",
-        "congo",
-        "phosphate",
-        "expropriation risk"
-      ]
-    },
-    {
-      "id": "2026-12-17-uk-poundland-administration-supplier-debt",
-      "title": "Poundland rescue agreed as £65m supplier debt remains unresolved",
-      "summary": "BCR Publishing reported on 17 December 2026 that Poundland's administrators had agreed a rescue deal covering the retailer's entire store network. Uncertainty remains over how much suppliers will recover from the approximately £65m they were owed when the business entered administration on 25 November. No estimated recovery rate for unsecured trade creditors has been announced.",
-      "url": "https://bcrpub.com/news/poundland-rescue-agreed-as-65m-supplier-debt-remains-unresolved/",
-      "source": "BCR Publishing",
-      "date": "2026-12-17",
-      "coverages": [
-        "trade_credit"
-      ],
-      "hotspot_ids": [],
-      "tags": [
-        "buyer insolvency",
-        "administration",
-        "supplier debt",
-        "trade credit",
-        "uk retail"
+        "indonesia",
+        "land acquisition",
+        "foreign investment",
+        "nickel",
+        "constitutional court"
       ]
     }
   ]
