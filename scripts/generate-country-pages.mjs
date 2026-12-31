@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * Generate static country and region pages from hotspots.json and country-pages.json.
+ * Generate static country and region pages from hotspots.json, country-pages.json,
+ * and country-directory.json.
  *
  * Usage:
  *   node scripts/generate-country-pages.mjs
@@ -37,6 +38,18 @@ const COVERAGE_LABELS = {
     political_risk: "Political risk",
     trade_credit: "Trade credit",
     kidnap_ransom: "Kidnap and ransom"
+};
+const PROVIDER_TYPE_LABELS = {
+    ECA: "Export credit agency",
+    DFI: "Development finance institution",
+    multilateral: "Multilateral",
+    insurer: "Insurer",
+    MGA: "MGA",
+    "Lloyd's market": "Lloyd's market"
+};
+const LINE_LABELS = {
+    political_risk: "Political risk",
+    trade_credit: "Trade credit"
 };
 const COVERAGE_QUERY = {
     political_risk: "political-risk",
@@ -180,6 +193,66 @@ function summaryHtml(page, sourceById) {
     }).join("\n                ");
 }
 
+function correctionNote(href) {
+    return (
+        '<p class="country-note">Listed here? <a href="' + escapeHtml(href) +
+        '">Request a correction or removal</a>.</p>'
+    );
+}
+
+function marketsHtml(countryName, directory, correctionHref) {
+    const entries = directory && Array.isArray(directory.markets) ? directory.markets : [];
+    const intro =
+        "<p>This list is informational. It is not an endorsement, and it does not confirm that cover is available. " +
+        "Placement is handled by Ocean Falls Insurance Services Limited.</p>";
+    if (!entries.length) {
+        return intro + "<p>No sourced market entries are recorded for this country.</p>" + correctionNote(correctionHref);
+    }
+    const items = entries.map((entry) => {
+        const typeLabel = PROVIDER_TYPE_LABELS[entry.type] || entry.type;
+        const lines = (entry.lines || []).map((key) => LINE_LABELS[key] || key).join(", ");
+        return (
+            '<li class="country-entry">' +
+            '<p class="country-entry-title"><a href="' + escapeHtml(entry.source_url) +
+            '" target="_blank" rel="noopener noreferrer">' + escapeHtml(entry.name) + "</a></p>" +
+            '<p class="country-entry-meta">' + escapeHtml(typeLabel) +
+            (lines ? " · " + escapeHtml(lines) : "") + "</p>" +
+            "<p>" + escapeHtml(entry.description) + "</p>" +
+            '<p class="country-note">Last verified ' + escapeHtml(formatDate(entry.last_verified)) + ".</p>" +
+            "</li>"
+        );
+    }).join("\n                        ");
+    return (
+        intro +
+        '<ul class="country-directory">\n                        ' + items + "\n                    </ul>" +
+        correctionNote(correctionHref)
+    );
+}
+
+function companiesHtml(directory, correctionHref) {
+    const entries = directory && Array.isArray(directory.canadianCompanies) ? directory.canadianCompanies : [];
+    const intro =
+        "<p>Canadian-headquartered or Canadian-listed companies with published operations, projects, offices, or exports in this country. " +
+        "Each note is taken from the company's own website, a filing, or an official government source.</p>";
+    if (!entries.length) {
+        return intro + "<p>No sourced Canadian-company entries are recorded for this country.</p>" + correctionNote(correctionHref);
+    }
+    const items = entries.map((entry) => (
+        '<li class="country-entry">' +
+        '<p class="country-entry-title"><a href="' + escapeHtml(entry.source_url) +
+        '" target="_blank" rel="noopener noreferrer">' + escapeHtml(entry.name) + "</a></p>" +
+        '<p class="country-entry-meta">' + escapeHtml(entry.hq) + "</p>" +
+        "<p>" + escapeHtml(entry.description) + "</p>" +
+        '<p class="country-note">Last verified ' + escapeHtml(formatDate(entry.last_verified)) + ".</p>" +
+        "</li>"
+    )).join("\n                        ");
+    return (
+        intro +
+        '<ul class="country-directory">\n                        ' + items + "\n                    </ul>" +
+        correctionNote(correctionHref)
+    );
+}
+
 function collectSources(hotspot, page) {
     const sources = [];
     const seen = new Set();
@@ -195,7 +268,7 @@ function collectSources(hotspot, page) {
     return sources;
 }
 
-function renderPage(hotspot, page) {
+function renderPage(hotspot, page, directory, correctionHref) {
     const slug = page.slug || slugify(hotspot.name);
     const canonical = SITE + "/countries/" + slug;
     const kind = hotspot.kind === "region" ? "Region" : "Country";
@@ -309,6 +382,16 @@ ${mapNote}                <section class="country-panel" aria-labelledby="oecd-t
                 <section class="country-panel" aria-labelledby="developments-title">
                     <h2 id="developments-title">Recent developments</h2>
                 ${summaryHtml(page, sourceById)}
+                </section>
+
+                <section class="country-panel" aria-labelledby="markets-title">
+                    <h2 id="markets-title">Political risk and trade credit markets for ${escapeHtml(hotspot.name)}</h2>
+                    ${marketsHtml(hotspot.name, directory, correctionHref)}
+                </section>
+
+                <section class="country-panel" aria-labelledby="canadian-title">
+                    <h2 id="canadian-title">Canadian companies active in ${escapeHtml(hotspot.name)}</h2>
+                    ${companiesHtml(directory, correctionHref)}
                 </section>
 
                 <section class="country-panel" aria-labelledby="sources-title">
@@ -443,6 +526,9 @@ function marketFromPage(page) {
 function main() {
     const hotspotData = readJson("hotspots.json");
     const pageData = readJson("country-pages.json");
+    const directoryData = readJson("country-directory.json");
+    const directoryBySlug = directoryData.countries || {};
+    const correctionHref = directoryData.correctionHref || "/contact.html";
     const hotspots = Array.isArray(hotspotData.hotspots) ? hotspotData.hotspots : [];
     const byId = new Map(hotspots.map((hotspot) => [hotspot.id, hotspot]));
     const pages = Array.isArray(pageData.pages) ? pageData.pages : [];
@@ -460,7 +546,22 @@ function main() {
         if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error("invalid slug: " + slug);
         if (slugs.has(slug)) throw new Error("duplicate slug: " + slug);
         slugs.add(slug);
-        const html = renderPage(hotspot, { ...page, slug });
+        const directory = directoryBySlug[slug];
+        if (!directory) throw new Error("country-directory.json has no entry for " + slug);
+        for (const entry of directory.markets || []) {
+            if (!entry.name || !PROVIDER_TYPE_LABELS[entry.type] || !entry.description || !entry.source_url || !entry.last_verified) {
+                throw new Error(slug + " has an incomplete market entry");
+            }
+            for (const line of entry.lines || []) {
+                if (!LINE_LABELS[line]) throw new Error(slug + " market " + entry.name + " has unknown line " + line);
+            }
+        }
+        for (const entry of directory.canadianCompanies || []) {
+            if (!entry.name || !entry.hq || !entry.description || !entry.source_url || !entry.last_verified) {
+                throw new Error(slug + " has an incomplete Canadian-company entry");
+            }
+        }
+        const html = renderPage(hotspot, { ...page, slug }, directory, correctionHref);
         fs.writeFileSync(path.join(outDir, slug + ".html"), html);
         written.push({ slug, name: hotspot.name, id: hotspot.id });
     }

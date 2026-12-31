@@ -1,5 +1,6 @@
 /*
- * Country and region pages generated from hotspots.json and country-pages.json.
+ * Country and region pages generated from hotspots.json, country-pages.json,
+ * and country-directory.json.
  * Uses the same tokens as styles.css.
  */
 
@@ -105,6 +106,32 @@
 
 .country-sources li + li {
     margin-top: 8px;
+}
+
+.country-directory {
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 0;
+}
+
+.country-entry {
+    padding: 14px 0;
+    border-top: 1px solid var(--color-border-subtle);
+}
+
+.country-entry-title {
+    font-weight: 600;
+    margin: 0;
+}
+
+.country-entry-meta {
+    font-size: 14px;
+    color: var(--color-on-surface-variant);
+    margin: 4px 0 8px;
+}
+
+.country-entry p + p {
+    margin-top: 6px;
 }
 
 .country-actions {

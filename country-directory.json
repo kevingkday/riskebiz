@@ -1,0 +1,1884 @@
+{
+  "_comment": "Sourced directory for published country pages. The generator scripts/generate-country-pages.mjs reads this file. Each market entry needs name, type, lines, description, source_url, and last_verified. Each Canadian-company entry needs name, hq, description, source_url, and last_verified. Do not add risk labels or exposure tags. Do not copy proprietary scores or ratings.",
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-31",
+  "correctionHref": "/contact.html",
+  "countries": {
+    "argentina": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA lists an active guarantee issued in March 2025 covering expropriation of mandatory reserves held by BBVA Argentina at the Central Bank of Argentina.",
+          "source_url": "https://www.miga.org/project/bbva-argentina-capital-optimization-0",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "IDB Invest",
+          "type": "multilateral",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Private-sector arm of the Inter-American Development Bank Group. Under its Trade Finance Facilitation Program, IDB Invest provides credit guarantees to global banks on trade instruments issued by banks in Latin America and the Caribbean.",
+          "source_url": "https://idbinvest.org/en/solutions/trade-and-supply-chain-finance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Lundin Mining",
+          "hq": "Vancouver, British Columbia",
+          "description": "Lundin Mining holds a 50 percent interest in the Vicuña Project, which includes the Josemaria copper-gold deposit in San Juan Province, Argentina, and the Filo del Sol deposit on the Argentina-Chile border.",
+          "source_url": "https://www.lundinmining.com/our-portfolio/projects/vicuna-project/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Pan American Silver",
+          "hq": "Vancouver, British Columbia",
+          "description": "Pan American Silver operates the Cerro Moro gold and silver mine in Santa Cruz Province, Argentina.",
+          "source_url": "https://panamericansilver.com/operations/silver-segment/cerro-moro/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Barrick Mining",
+          "hq": "Toronto, Ontario",
+          "description": "Barrick Mining operates the Veladero gold and silver mine in San Juan Province, Argentina, as a 50/50 joint venture with Shandong Gold.",
+          "source_url": "https://www.barrick.com/English/operations/veladero/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "bolivia": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "IDB Invest",
+          "type": "multilateral",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Private-sector arm of the Inter-American Development Bank Group. Under its Trade Finance Facilitation Program, IDB Invest provides credit guarantees to global banks on trade instruments issued by banks in Latin America and the Caribbean.",
+          "source_url": "https://idbinvest.org/en/solutions/trade-and-supply-chain-finance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Pan American Silver",
+          "hq": "Vancouver, British Columbia",
+          "description": "Pan American Silver operates the San Vicente underground silver-zinc-lead mine in Potosí, Bolivia, and reports 95 percent ownership of the operating company.",
+          "source_url": "https://panamericansilver.com/operations/silver-segment/san-vicente/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "New Pacific Metals",
+          "hq": "Vancouver, British Columbia",
+          "description": "New Pacific Metals is advancing the 100 percent owned Silver Sand silver project in Potosí Department, Bolivia.",
+          "source_url": "https://www.newpacificmetals.com/projects/silver-sand-project/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Andean Precious Metals",
+          "hq": "Toronto, Ontario",
+          "description": "Andean Precious Metals produces silver at the San Bartolomé processing plant in Potosí Department, Bolivia, through its wholly owned subsidiary Empresa Minera Manquiri S.A.",
+          "source_url": "https://andeanpm.com/san-bartolome/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "burkina-faso": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA lists an active guarantee issued in June 2022 covering equity and quasi-equity investments in the Zano solar plant in Burkina Faso against transfer restriction, breach of contract, and war and civil disturbance.",
+          "source_url": "https://www.miga.org/project/quadran-burkina-faso-sa-zano-0",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "African Trade & Investment Development Insurance (ATIDI)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Burkina Faso is an ATIDI member state. ATIDI provides political risk and investment insurance, and credit risk insurance, for transactions involving its African member countries.",
+          "source_url": "https://www.atidi.africa/investor-relations/member-states/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Orezone Gold",
+          "hq": "Vancouver, British Columbia",
+          "description": "Orezone Gold operates the Bomboré gold mine in Burkina Faso and holds an 85 percent interest, with the government of Burkina Faso retaining a 15 percent free carried interest.",
+          "source_url": "https://orezone.com/operations-overview/bombore/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "IAMGOLD",
+          "hq": "Toronto, Ontario",
+          "description": "IAMGOLD operates the Essakane gold mine in northeastern Burkina Faso and reports 85 percent ownership, with the remaining 15 percent held by the Government of Burkina Faso.",
+          "source_url": "https://www.iamgold.com/operations/essakane-gold-mine-burkina-faso/default.aspx",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "nicaragua": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "IDB Invest",
+          "type": "multilateral",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Private-sector arm of the Inter-American Development Bank Group. Under its Trade Finance Facilitation Program, IDB Invest provides credit guarantees to global banks on trade instruments issued by banks in Latin America and the Caribbean.",
+          "source_url": "https://idbinvest.org/en/solutions/trade-and-supply-chain-finance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Equinox Gold",
+          "hq": "Vancouver, British Columbia",
+          "description": "Equinox Gold operates the El Limón and La Libertad gold mines in Nicaragua, acquired with the Calibre transaction completed on 17 June 2025.",
+          "source_url": "https://www.equinoxgold.com/our-mines/libertad-gold-mine/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Mako Mining",
+          "hq": "Vancouver, British Columbia",
+          "description": "Mako Mining operates the San Albino gold mine in Nueva Segovia, Nicaragua.",
+          "source_url": "https://www.makominingcorp.com/projects/operations/san-albino-mine/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "papua-new-guinea": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Chubb",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global insurer. Chubb's political risk and credit pages describe cover for expropriation, political violence, currency transfer restrictions, and trade credit non-payment.",
+          "source_url": "https://www.chubb.com/uk-en/chubb-global-markets/our-products/political-risk-trade-credit.html",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "K92 Mining",
+          "hq": "Vancouver, British Columbia",
+          "description": "K92 Mining owns and operates the Kainantu gold-copper mine in Eastern Highlands Province, Papua New Guinea.",
+          "source_url": "https://www.k92mining.com/kainantu-mine/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Barrick Mining",
+          "hq": "Toronto, Ontario",
+          "description": "Barrick Mining holds a 24.5 percent interest in the Porgera gold mine in Enga Province, Papua New Guinea.",
+          "source_url": "https://www.barrick.com/English/operations/porgera/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "ethiopia": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA lists an active US$1 billion guarantee issued in March 2023 covering equity investment in Safaricom Telecommunications Ethiopia.",
+          "source_url": "https://www.miga.org/project/safaricom-telecommunications-ethiopia-1",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "African Trade & Investment Development Insurance (ATIDI)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Ethiopia is an ATIDI member state. ATIDI provides political risk and investment insurance, and credit risk insurance, for transactions involving its African member countries.",
+          "source_url": "https://www.atidi.africa/investor-relations/member-states/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Allied Gold",
+          "hq": "Toronto, Ontario",
+          "description": "Allied Gold operates the Kurmuk gold mine in western Ethiopia. Allied Gold reported the first gold pour at Kurmuk on 9 November 2026.",
+          "source_url": "https://www.alliedgold.com/news-releases/news-release-details/allied-gold-announces-first-gold-kurmuk-mine",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "East Africa Metals",
+          "hq": "Vancouver, British Columbia",
+          "description": "East Africa Metals holds interests in the Harvest and Adyabo gold projects in Ethiopia's Tigray region, including mining licences covering Terakimti, Mato Bula and Da Tambuk.",
+          "source_url": "https://eastafricametals.com/ethiopian-projects/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "mali": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA lists an active CrossBoundary Energy portfolio framework covering renewable-energy investments in 20 African countries, including Mali, against transfer restriction and currency inconvertibility.",
+          "source_url": "https://www.miga.org/project/crossboundary-energy-ci-africa-portfolio-1",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "African Trade & Investment Development Insurance (ATIDI)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Mali is an ATIDI member state. ATIDI provides political risk and investment insurance, and credit risk insurance, for transactions involving its African member countries.",
+          "source_url": "https://www.atidi.africa/investor-relations/member-states/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "B2Gold",
+          "hq": "Vancouver, British Columbia",
+          "description": "B2Gold operates the Fekola gold mine in southwest Mali and reports an 80 percent interest in the Fekola Mine, with the remaining 20 percent held by the State of Mali.",
+          "source_url": "https://www.b2gold.com/operations-projects/producing/fekola-mine-mali/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allied Gold",
+          "hq": "Toronto, Ontario",
+          "description": "Allied Gold operates the Sadiola gold mine in the Kayes region of western Mali. Allied Gold reports that Sadiola is owned 80 percent by Allied and 20 percent by the Government of Mali.",
+          "source_url": "https://www.alliedgold.com/news-releases/news-release-details/allied-gold-reports-q3-2026-results-begins-production-kurmuk",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Barrick Mining",
+          "hq": "Toronto, Ontario",
+          "description": "Barrick Mining holds an 80 percent interest in the Loulo and Gounkoto gold mines in western Mali, with the State of Mali holding the remaining 20 percent.",
+          "source_url": "https://www.barrick.com/English/operations/loulo-gounkoto/default.aspx",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "zambia": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA lists an active guarantee covering Tata Power's equity investment in the Itezhi Tezhi hydropower station in Zambia.",
+          "source_url": "https://www.miga.org/project/itezhi-tezhi-power-company-0",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "African Trade & Investment Development Insurance (ATIDI)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Zambia is an ATIDI member state. ATIDI provides political risk and investment insurance, and credit risk insurance, for transactions involving its African member countries.",
+          "source_url": "https://www.atidi.africa/investor-relations/member-states/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "First Quantum Minerals",
+          "hq": "Toronto, Ontario",
+          "description": "First Quantum Minerals operates the Kansanshi copper-gold mine near Solwezi, Zambia, and reports 80 percent ownership of Kansanshi Mining PLC.",
+          "source_url": "https://www.first-quantum.com/operations/kansanshi/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Barrick Mining",
+          "hq": "Toronto, Ontario",
+          "description": "Barrick Mining operates the Lumwana copper mine west of Solwezi in Zambia's Copperbelt.",
+          "source_url": "https://www.barrick.com/English/operations/lumwana/default.aspx",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "democratic-republic-of-the-congo": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA lists an active guarantee issued in November 2023 covering investment in Nuru solar-hybrid metro-grid sites in the Democratic Republic of Congo.",
+          "source_url": "https://www.miga.org/project/nuru-solar-hybrid-mini-grids-1",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "African Trade & Investment Development Insurance (ATIDI)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "The Democratic Republic of the Congo is an ATIDI member state. ATIDI provides political risk and investment insurance, and credit risk insurance, for transactions involving its African member countries.",
+          "source_url": "https://www.atidi.africa/investor-relations/member-states/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Ivanhoe Mines",
+          "hq": "North Vancouver, British Columbia",
+          "description": "Ivanhoe Mines holds a 39.6 percent interest in the Kamoa-Kakula copper complex in the Democratic Republic of the Congo.",
+          "source_url": "https://www.ivanhoemines.com/operations/kamoa-kakula-mining-complex/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Barrick Mining",
+          "hq": "Toronto, Ontario",
+          "description": "Barrick Mining operates the Kibali gold mine in northeastern Democratic Republic of the Congo and holds a 45 percent interest in Kibali Goldmines SA.",
+          "source_url": "https://www.barrick.com/English/operations/kibali/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "chile": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA lists an active guarantee, effective 30 December 2025, covering a loan to CODELCO in Chile related to renewable-energy power purchase agreements.",
+          "source_url": "https://www.miga.org/project/codelco-renewable-energy-ppas-project-second-loan",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "IDB Invest",
+          "type": "multilateral",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Private-sector arm of the Inter-American Development Bank Group. Under its Trade Finance Facilitation Program, IDB Invest provides credit guarantees to global banks on trade instruments issued by banks in Latin America and the Caribbean.",
+          "source_url": "https://idbinvest.org/en/solutions/trade-and-supply-chain-finance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Teck Resources",
+          "hq": "Vancouver, British Columbia",
+          "description": "Teck Resources holds an indirect 60 percent interest in the Quebrada Blanca copper mine in Chile's Tarapacá Region.",
+          "source_url": "https://www.teck.com/operations/chile/operations/quebrada-blanca",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lundin Mining",
+          "hq": "Vancouver, British Columbia",
+          "description": "Lundin Mining operates the Candelaria copper mining complex in Chile's Atacama Region and holds an 80 percent interest.",
+          "source_url": "https://www.lundinmining.com/our-portfolio/operations/candelaria/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Capstone Copper",
+          "hq": "Vancouver, British Columbia",
+          "description": "Capstone Copper operates the Mantoverde copper mine in Chile's Atacama Region and holds a 70 percent interest.",
+          "source_url": "https://capstonecopper.com/operations/mantoverde/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Pan American Silver",
+          "hq": "Vancouver, British Columbia",
+          "description": "Pan American Silver operates the El Peñón underground gold and silver mine in Antofagasta, Chile.",
+          "source_url": "https://panamericansilver.com/operations/gold-segment/el-penon/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Kinross Gold",
+          "hq": "Toronto, Ontario",
+          "description": "Kinross Gold operates the La Coipa gold and silver mine in Chile's Atacama Region.",
+          "source_url": "https://www.kinross.com/English/operations/americas/La-Coipa-Chile-/default.aspx",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "mexico": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA lists an active guarantee issued in June 2023 covering a loan supporting rehabilitation of seven CFE hydropower plants in Mexico.",
+          "source_url": "https://www.miga.org/project/cfe-hydropower-rehabilitation-program-1",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "IDB Invest",
+          "type": "multilateral",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Private-sector arm of the Inter-American Development Bank Group. Under its Trade Finance Facilitation Program, IDB Invest provides credit guarantees to global banks on trade instruments issued by banks in Latin America and the Caribbean.",
+          "source_url": "https://idbinvest.org/en/solutions/trade-and-supply-chain-finance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Torex Gold",
+          "hq": "Toronto, Ontario",
+          "description": "Torex Gold operates the Morelos Complex in Guerrero, Mexico, including the Media Luna and ELG underground mines.",
+          "source_url": "https://torex.com/operations-and-growth/morelos/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Pan American Silver",
+          "hq": "Vancouver, British Columbia",
+          "description": "Pan American Silver operates the La Colorada underground silver mine in Zacatecas, Mexico.",
+          "source_url": "https://panamericansilver.com/operations/silver-segment/la-colorada/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Equinox Gold",
+          "hq": "Vancouver, British Columbia",
+          "description": "Equinox Gold operates the Camino Rojo open-pit gold mine in Zacatecas, Mexico.",
+          "source_url": "https://www.equinoxgold.com/our-mines/camino-rojo/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "peru": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA lists an active guarantee issued in March 2025 covering expropriation of mandatory reserves held by BBVA Peru at the Central Bank of Peru.",
+          "source_url": "https://www.miga.org/project/bbva-peru-capital-optimization-0",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "IDB Invest",
+          "type": "multilateral",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Private-sector arm of the Inter-American Development Bank Group. Under its Trade Finance Facilitation Program, IDB Invest provides credit guarantees to global banks on trade instruments issued by banks in Latin America and the Caribbean.",
+          "source_url": "https://idbinvest.org/en/solutions/trade-and-supply-chain-finance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Hudbay Minerals",
+          "hq": "Toronto, Ontario",
+          "description": "Hudbay Minerals operates the Constancia copper mine in Chumbivilcas, Cusco, Peru.",
+          "source_url": "https://www.hudbayminerals.com/peru/default.aspx",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Pan American Silver",
+          "hq": "Vancouver, British Columbia",
+          "description": "Pan American Silver operates the Shahuindo open-pit gold mine in Cajamarca, Peru.",
+          "source_url": "https://panamericansilver.com/operations/gold-segment/shahuindo/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Teck Resources",
+          "hq": "Vancouver, British Columbia",
+          "description": "Teck Resources holds a 22.5 percent interest in the Antamina copper and zinc mine in Peru.",
+          "source_url": "https://www.teck.com/operations/peru/operations/antamina/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "brazil": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA lists an active guarantee signed in December 2025 covering Santander cross-border loans to corporate enterprises in Brazil against transfer restriction and inconvertibility.",
+          "source_url": "https://www.miga.org/project/cross-border-facility-platform-0",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "IDB Invest",
+          "type": "multilateral",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Private-sector arm of the Inter-American Development Bank Group. Under its Trade Finance Facilitation Program, IDB Invest provides credit guarantees to global banks on trade instruments issued by banks in Latin America and the Caribbean.",
+          "source_url": "https://idbinvest.org/en/solutions/trade-and-supply-chain-finance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Ero Copper",
+          "hq": "Vancouver, British Columbia",
+          "description": "Ero Copper operates the Caraíba copper mining complex in Bahia State, Brazil.",
+          "source_url": "https://www.ero.com/what-we-do/caraiba-operations/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Pan American Silver",
+          "hq": "Vancouver, British Columbia",
+          "description": "Pan American Silver operates the Jacobina underground gold mine in Bahia, Brazil.",
+          "source_url": "https://panamericansilver.com/operations/gold-segment/jacobina/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Kinross Gold",
+          "hq": "Toronto, Ontario",
+          "description": "Kinross Gold operates the Paracatu gold mine, also known as Morro do Ouro, in Minas Gerais, Brazil.",
+          "source_url": "https://kinross.com.br/a-kinross/conheca/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lundin Mining",
+          "hq": "Vancouver, British Columbia",
+          "description": "Lundin Mining operates the Chapada copper-gold mine in Goiás, Brazil, through its Brazilian subsidiary.",
+          "source_url": "https://www.lundinmining.com/our-portfolio/operations/chapada/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "colombia": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA lists an active guarantee, effective 16 October 2026, covering a loan to Bogotá for Metro Line 1 against non-honouring of sub-sovereign financial obligations.",
+          "source_url": "https://www.miga.org/project/district-bogota-metro-line-1-1",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "IDB Invest",
+          "type": "multilateral",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Private-sector arm of the Inter-American Development Bank Group. Under its Trade Finance Facilitation Program, IDB Invest provides credit guarantees to global banks on trade instruments issued by banks in Latin America and the Caribbean.",
+          "source_url": "https://idbinvest.org/en/solutions/trade-and-supply-chain-finance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Aris Mining",
+          "hq": "Vancouver, British Columbia",
+          "description": "Aris Mining operates the Segovia underground gold mine in Antioquia, Colombia.",
+          "source_url": "https://www.aris-mining.com/operations-and-projects/segovia",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Parex Resources",
+          "hq": "Calgary, Alberta",
+          "description": "Parex Resources produces oil and gas in Colombia across the Llanos, Magdalena and Putumayo basins.",
+          "source_url": "https://www.parexresources.com/operations/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "guyana": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "IDB Invest",
+          "type": "multilateral",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Private-sector arm of the Inter-American Development Bank Group. Under its Trade Finance Facilitation Program, IDB Invest provides credit guarantees to global banks on trade instruments issued by banks in Latin America and the Caribbean.",
+          "source_url": "https://idbinvest.org/en/solutions/trade-and-supply-chain-finance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "G Mining Ventures",
+          "hq": "Brossard, Quebec",
+          "description": "G Mining Ventures is constructing the Oko gold project in Cuyuni-Mazaruni, Guyana, and received a mining licence for Oko West in December 2025.",
+          "source_url": "https://gmin.gold/assets/oko/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Aris Mining",
+          "hq": "Vancouver, British Columbia",
+          "description": "Aris Mining is advancing the 100 percent owned Toroparu gold project in western Guyana.",
+          "source_url": "https://www.aris-mining.com/operations-and-projects/toroparu",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Omai Gold Mines",
+          "hq": "Toronto, Ontario",
+          "description": "Omai Gold Mines is advancing the 100 percent owned Omai gold project in Guyana, a past-producing mine.",
+          "source_url": "https://omaigoldmines.com/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "botswana": {
+      "markets": [
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "MIGA reported in December 2023 that it had issued a guarantee of up to €57 million to Commerzbank for a loan to Botswana Development Corporation.",
+          "source_url": "https://www.miga.org/press-release/miga-supports-boosting-lending-botswana",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "African Trade & Investment Development Insurance (ATIDI)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Pan-African insurer. ATIDI offers political risk and investment insurance, and credit risk insurance, for business in Africa.",
+          "source_url": "https://www.atidi.africa/our-solutions/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "U.S. International Development Finance Corporation (DFC)",
+          "type": "DFI",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "U.S. development finance institution. DFC offers political risk insurance globally against currency inconvertibility, government interference, and political violence.",
+          "source_url": "https://www.dfc.gov/what-we-offer/our-products/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Lucara Diamond",
+          "hq": "Vancouver, British Columbia",
+          "description": "Lucara Diamond owns 100 percent of Lucara Botswana Proprietary Limited, which operates the Karowe diamond mine.",
+          "source_url": "https://lucaradiamond.com/operations/karowe-mine/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Giyani Metals",
+          "hq": "Oakville, Ontario",
+          "description": "Giyani Metals is developing the 100 percent owned K.Hill battery-grade manganese project near Kanye, Botswana.",
+          "source_url": "https://giyanimetals.com/projects/k-hill-project/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    }
+  }
+}
