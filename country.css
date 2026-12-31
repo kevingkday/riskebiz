@@ -147,6 +147,14 @@
     margin-top: 20px;
 }
 
+.country-directory .country-entry-title a {
+    color: inherit;
+}
+
+.country-directory .country-entry-meta a {
+    color: inherit;
+}
+
 @media (max-width: 640px) {
     .country-page h1 {
         font-size: 30px;
