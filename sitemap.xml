@@ -81,97 +81,145 @@
     <!-- country-pages:start -->
     <url>
         <loc>https://riskebiz.com/countries/argentina</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/bolivia</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/burkina-faso</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/nicaragua</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/papua-new-guinea</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/ethiopia</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/mali</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/zambia</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/democratic-republic-of-the-congo</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/chile</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/mexico</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/peru</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/brazil</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/colombia</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/guyana</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
     <url>
         <loc>https://riskebiz.com/countries/botswana</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/united-states</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/united-kingdom</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/china</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/japan</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/netherlands</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/germany</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/south-korea</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://riskebiz.com/countries/india</loc>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.70</priority>
     </url>
