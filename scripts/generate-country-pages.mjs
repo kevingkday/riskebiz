@@ -51,6 +51,7 @@ const LINE_LABELS = {
     political_risk: "Political risk",
     trade_credit: "Trade credit"
 };
+const RELATIONSHIP_KEYS = new Set(["operations", "exports"]);
 const COVERAGE_QUERY = {
     political_risk: "political-risk",
     trade_credit: "trade-credit"
@@ -229,23 +230,41 @@ function marketsHtml(countryName, directory, correctionHref) {
     );
 }
 
-function companiesHtml(directory, correctionHref) {
+function relationshipList(entry) {
+    const raw = entry.relationship;
+    const values = Array.isArray(raw) ? raw : raw ? [raw] : [];
+    return values.filter((key) => RELATIONSHIP_KEYS.has(key));
+}
+
+function relationshipLabel(entry, countryName) {
+    const keys = relationshipList(entry);
+    const labels = [];
+    if (keys.includes("operations")) labels.push("Operations");
+    if (keys.includes("exports")) labels.push("Exports to " + countryName);
+    return labels.join(" · ");
+}
+
+function companiesHtml(countryName, directory, correctionHref) {
     const entries = directory && Array.isArray(directory.canadianCompanies) ? directory.canadianCompanies : [];
     const intro =
-        "<p>Canadian-headquartered or Canadian-listed companies with published operations, projects, offices, or exports in this country. " +
-        "Each note is taken from the company's own website, a filing, or an official government source.</p>";
+        "<p>Canadian companies with published operations in this country, or with a published record of selling or shipping goods or services to it. " +
+        "Each note is taken from the company's own website, a filing, or an official government source. The label marks operations, exports, or both.</p>";
     if (!entries.length) {
         return intro + "<p>No sourced Canadian-company entries are recorded for this country.</p>" + correctionNote(correctionHref);
     }
-    const items = entries.map((entry) => (
-        '<li class="country-entry">' +
-        '<p class="country-entry-title"><a href="' + escapeHtml(entry.source_url) +
-        '" target="_blank" rel="noopener noreferrer">' + escapeHtml(entry.name) + "</a></p>" +
-        '<p class="country-entry-meta">' + escapeHtml(entry.hq) + "</p>" +
-        "<p>" + escapeHtml(entry.description) + "</p>" +
-        '<p class="country-note">Last verified ' + escapeHtml(formatDate(entry.last_verified)) + ".</p>" +
-        "</li>"
-    )).join("\n                        ");
+    const items = entries.map((entry) => {
+        const relation = relationshipLabel(entry, countryName);
+        return (
+            '<li class="country-entry">' +
+            '<p class="country-entry-title"><a href="' + escapeHtml(entry.source_url) +
+            '" target="_blank" rel="noopener noreferrer">' + escapeHtml(entry.name) + "</a></p>" +
+            '<p class="country-entry-meta">' + escapeHtml(entry.hq) +
+            (relation ? " · " + escapeHtml(relation) : "") + "</p>" +
+            "<p>" + escapeHtml(entry.description) + "</p>" +
+            '<p class="country-note">Last verified ' + escapeHtml(formatDate(entry.last_verified)) + ".</p>" +
+            "</li>"
+        );
+    }).join("\n                        ");
     return (
         intro +
         '<ul class="country-directory">\n                        ' + items + "\n                    </ul>" +
@@ -390,8 +409,8 @@ ${mapNote}                <section class="country-panel" aria-labelledby="oecd-t
                 </section>
 
                 <section class="country-panel" aria-labelledby="canadian-title">
-                    <h2 id="canadian-title">Canadian companies active in ${escapeHtml(hotspot.name)}</h2>
-                    ${companiesHtml(directory, correctionHref)}
+                    <h2 id="canadian-title">Canadian companies operating in or exporting to ${escapeHtml(hotspot.name)}</h2>
+                    ${companiesHtml(hotspot.name, directory, correctionHref)}
                 </section>
 
                 <section class="country-panel" aria-labelledby="sources-title">
@@ -467,7 +486,7 @@ function sitemapEntries(pages) {
     return pages.map((page) => (
         "    <url>\n" +
         "        <loc>" + SITE + "/countries/" + page.slug + "</loc>\n" +
-        "        <lastmod>2026-12-21</lastmod>\n" +
+        "        <lastmod>2026-12-31</lastmod>\n" +
         "        <changefreq>monthly</changefreq>\n" +
         "        <priority>0.70</priority>\n" +
         "    </url>"
@@ -559,6 +578,16 @@ function main() {
         for (const entry of directory.canadianCompanies || []) {
             if (!entry.name || !entry.hq || !entry.description || !entry.source_url || !entry.last_verified) {
                 throw new Error(slug + " has an incomplete Canadian-company entry");
+            }
+            const relationships = relationshipList(entry);
+            if (!relationships.length) {
+                throw new Error(slug + " company " + entry.name + " needs relationship operations, exports, or both");
+            }
+            const raw = Array.isArray(entry.relationship) ? entry.relationship : [entry.relationship];
+            for (const key of raw) {
+                if (!RELATIONSHIP_KEYS.has(key)) {
+                    throw new Error(slug + " company " + entry.name + " has unknown relationship " + key);
+                }
             }
         }
         const html = renderPage(hotspot, { ...page, slug }, directory, correctionHref);

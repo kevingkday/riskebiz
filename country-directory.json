@@ -1,5 +1,5 @@
 {
-  "_comment": "Sourced directory for published country pages. The generator scripts/generate-country-pages.mjs reads this file. Each market entry needs name, type, lines, description, source_url, and last_verified. Each Canadian-company entry needs name, hq, description, source_url, and last_verified. Do not add risk labels or exposure tags. Do not copy proprietary scores or ratings.",
+  "_comment": "Sourced directory for published country pages. The generator scripts/generate-country-pages.mjs reads this file. Each market entry needs name, type, lines, description, source_url, and last_verified. Each Canadian-company entry needs name, hq, relationship, description, source_url, and last_verified. relationship is operations, exports, or both. Do not add risk labels or exposure tags. Do not copy proprietary scores or ratings.",
   "schemaVersion": 1,
   "lastUpdated": "2026-12-31",
   "correctionHref": "/contact.html",
@@ -105,20 +105,59 @@
           "hq": "Vancouver, British Columbia",
           "description": "Lundin Mining holds a 50 percent interest in the Vicuña Project, which includes the Josemaria copper-gold deposit in San Juan Province, Argentina, and the Filo del Sol deposit on the Argentina-Chile border.",
           "source_url": "https://www.lundinmining.com/our-portfolio/projects/vicuna-project/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Pan American Silver",
           "hq": "Vancouver, British Columbia",
           "description": "Pan American Silver operates the Cerro Moro gold and silver mine in Santa Cruz Province, Argentina.",
           "source_url": "https://panamericansilver.com/operations/silver-segment/cerro-moro/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Barrick Mining",
           "hq": "Toronto, Ontario",
           "description": "Barrick Mining operates the Veladero gold and silver mine in San Juan Province, Argentina, as a 50/50 joint venture with Shandong Gold.",
           "source_url": "https://www.barrick.com/English/operations/veladero/",
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
+        },
+        {
+          "name": "Canpotex",
+          "hq": "Saskatoon, Saskatchewan",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Canpotex, the overseas marketing company for Saskatchewan potash producers Nutrien and Mosaic, says it is among Canada's top five exporters to Argentina.",
+          "source_url": "https://www.canpotex.com/what-we-do/we-are-important-canada/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Nutrien",
+          "hq": "Saskatoon, Saskatchewan",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Nutrien's 2025 financial statements record third-party sales of $301 million to customers in Argentina.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1725964/000119312526081326/R38.htm",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "McCain Foods",
+          "hq": "Toronto, Ontario",
+          "relationship": [
+            "operations"
+          ],
+          "description": "McCain Foods lists Argentina among the countries where the company has a presence. Its corporate head office is in Toronto.",
+          "source_url": "https://www.mccain.com/about-us/our-business-brands/",
           "last_verified": "2026-12-31"
         }
       ]
@@ -224,21 +263,30 @@
           "hq": "Vancouver, British Columbia",
           "description": "Pan American Silver operates the San Vicente underground silver-zinc-lead mine in Potosí, Bolivia, and reports 95 percent ownership of the operating company.",
           "source_url": "https://panamericansilver.com/operations/silver-segment/san-vicente/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "New Pacific Metals",
           "hq": "Vancouver, British Columbia",
           "description": "New Pacific Metals is advancing the 100 percent owned Silver Sand silver project in Potosí Department, Bolivia.",
           "source_url": "https://www.newpacificmetals.com/projects/silver-sand-project/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Andean Precious Metals",
           "hq": "Toronto, Ontario",
           "description": "Andean Precious Metals produces silver at the San Bartolomé processing plant in Potosí Department, Bolivia, through its wholly owned subsidiary Empresa Minera Manquiri S.A.",
           "source_url": "https://andeanpm.com/san-bartolome/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         }
       ]
     },
@@ -344,14 +392,20 @@
           "hq": "Vancouver, British Columbia",
           "description": "Orezone Gold operates the Bomboré gold mine in Burkina Faso and holds an 85 percent interest, with the government of Burkina Faso retaining a 15 percent free carried interest.",
           "source_url": "https://orezone.com/operations-overview/bombore/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "IAMGOLD",
           "hq": "Toronto, Ontario",
           "description": "IAMGOLD operates the Essakane gold mine in northeastern Burkina Faso and reports 85 percent ownership, with the remaining 15 percent held by the Government of Burkina Faso.",
           "source_url": "https://www.iamgold.com/operations/essakane-gold-mine-burkina-faso/default.aspx",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         }
       ]
     },
@@ -456,14 +510,20 @@
           "hq": "Vancouver, British Columbia",
           "description": "Equinox Gold operates the El Limón and La Libertad gold mines in Nicaragua, acquired with the Calibre transaction completed on 17 June 2025.",
           "source_url": "https://www.equinoxgold.com/our-mines/libertad-gold-mine/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Mako Mining",
           "hq": "Vancouver, British Columbia",
           "description": "Mako Mining operates the San Albino gold mine in Nueva Segovia, Nicaragua.",
           "source_url": "https://www.makominingcorp.com/projects/operations/san-albino-mine/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         }
       ]
     },
@@ -569,14 +629,20 @@
           "hq": "Vancouver, British Columbia",
           "description": "K92 Mining owns and operates the Kainantu gold-copper mine in Eastern Highlands Province, Papua New Guinea.",
           "source_url": "https://www.k92mining.com/kainantu-mine/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Barrick Mining",
           "hq": "Toronto, Ontario",
           "description": "Barrick Mining holds a 24.5 percent interest in the Porgera gold mine in Enga Province, Papua New Guinea.",
           "source_url": "https://www.barrick.com/English/operations/porgera/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         }
       ]
     },
@@ -682,14 +748,20 @@
           "hq": "Toronto, Ontario",
           "description": "Allied Gold operates the Kurmuk gold mine in western Ethiopia. Allied Gold reported the first gold pour at Kurmuk on 9 November 2026.",
           "source_url": "https://www.alliedgold.com/news-releases/news-release-details/allied-gold-announces-first-gold-kurmuk-mine",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "East Africa Metals",
           "hq": "Vancouver, British Columbia",
           "description": "East Africa Metals holds interests in the Harvest and Adyabo gold projects in Ethiopia's Tigray region, including mining licences covering Terakimti, Mato Bula and Da Tambuk.",
           "source_url": "https://eastafricametals.com/ethiopian-projects/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         }
       ]
     },
@@ -795,21 +867,30 @@
           "hq": "Vancouver, British Columbia",
           "description": "B2Gold operates the Fekola gold mine in southwest Mali and reports an 80 percent interest in the Fekola Mine, with the remaining 20 percent held by the State of Mali.",
           "source_url": "https://www.b2gold.com/operations-projects/producing/fekola-mine-mali/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Allied Gold",
           "hq": "Toronto, Ontario",
           "description": "Allied Gold operates the Sadiola gold mine in the Kayes region of western Mali. Allied Gold reports that Sadiola is owned 80 percent by Allied and 20 percent by the Government of Mali.",
           "source_url": "https://www.alliedgold.com/news-releases/news-release-details/allied-gold-reports-q3-2026-results-begins-production-kurmuk",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Barrick Mining",
           "hq": "Toronto, Ontario",
           "description": "Barrick Mining holds an 80 percent interest in the Loulo and Gounkoto gold mines in western Mali, with the State of Mali holding the remaining 20 percent.",
           "source_url": "https://www.barrick.com/English/operations/loulo-gounkoto/default.aspx",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         }
       ]
     },
@@ -915,14 +996,20 @@
           "hq": "Toronto, Ontario",
           "description": "First Quantum Minerals operates the Kansanshi copper-gold mine near Solwezi, Zambia, and reports 80 percent ownership of Kansanshi Mining PLC.",
           "source_url": "https://www.first-quantum.com/operations/kansanshi/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Barrick Mining",
           "hq": "Toronto, Ontario",
           "description": "Barrick Mining operates the Lumwana copper mine west of Solwezi in Zambia's Copperbelt.",
           "source_url": "https://www.barrick.com/English/operations/lumwana/default.aspx",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         }
       ]
     },
@@ -1028,14 +1115,20 @@
           "hq": "North Vancouver, British Columbia",
           "description": "Ivanhoe Mines holds a 39.6 percent interest in the Kamoa-Kakula copper complex in the Democratic Republic of the Congo.",
           "source_url": "https://www.ivanhoemines.com/operations/kamoa-kakula-mining-complex/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Barrick Mining",
           "hq": "Toronto, Ontario",
           "description": "Barrick Mining operates the Kibali gold mine in northeastern Democratic Republic of the Congo and holds a 45 percent interest in Kibali Goldmines SA.",
           "source_url": "https://www.barrick.com/English/operations/kibali/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         }
       ]
     },
@@ -1138,36 +1231,62 @@
         {
           "name": "Teck Resources",
           "hq": "Vancouver, British Columbia",
-          "description": "Teck Resources holds an indirect 60 percent interest in the Quebrada Blanca copper mine in Chile's Tarapacá Region.",
-          "source_url": "https://www.teck.com/operations/chile/operations/quebrada-blanca",
-          "last_verified": "2026-12-31"
+          "description": "Teck Resources holds an indirect 60 percent interest in the Quebrada Blanca copper mine in Chile's Tarapacá Region. Teck's 2025 annual report records revenue of $689 million attributed to Chile, based on the destination port or delivery location designated by the customer.",
+          "source_url": "https://www.teck.com/media/2025-Annual-Report.pdf",
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations",
+            "exports"
+          ]
         },
         {
           "name": "Lundin Mining",
           "hq": "Vancouver, British Columbia",
           "description": "Lundin Mining operates the Candelaria copper mining complex in Chile's Atacama Region and holds an 80 percent interest.",
           "source_url": "https://www.lundinmining.com/our-portfolio/operations/candelaria/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Capstone Copper",
           "hq": "Vancouver, British Columbia",
           "description": "Capstone Copper operates the Mantoverde copper mine in Chile's Atacama Region and holds a 70 percent interest.",
           "source_url": "https://capstonecopper.com/operations/mantoverde/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Pan American Silver",
           "hq": "Vancouver, British Columbia",
           "description": "Pan American Silver operates the El Peñón underground gold and silver mine in Antofagasta, Chile.",
           "source_url": "https://panamericansilver.com/operations/gold-segment/el-penon/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Kinross Gold",
           "hq": "Toronto, Ontario",
           "description": "Kinross Gold operates the La Coipa gold and silver mine in Chile's Atacama Region.",
           "source_url": "https://www.kinross.com/English/operations/americas/La-Coipa-Chile-/default.aspx",
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
+        },
+        {
+          "name": "Cypher Environmental",
+          "hq": "Winnipeg, Manitoba",
+          "relationship": [
+            "exports"
+          ],
+          "description": "The Trade Commissioner Service reports that Winnipeg-based Cypher Environmental finalized a distribution agreement with BAILAC to represent its dust-control and soil-stabilization products in Chile's mining sector, and landed a pilot project with Anglo American.",
+          "source_url": "https://www.tradecommissioner.gc.ca/en/about-us/success-stories/canadian-cleantech-company-leads-example-sustainability.html",
           "last_verified": "2026-12-31"
         }
       ]
@@ -1273,20 +1392,49 @@
           "hq": "Toronto, Ontario",
           "description": "Torex Gold operates the Morelos Complex in Guerrero, Mexico, including the Media Luna and ELG underground mines.",
           "source_url": "https://torex.com/operations-and-growth/morelos/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Pan American Silver",
           "hq": "Vancouver, British Columbia",
           "description": "Pan American Silver operates the La Colorada underground silver mine in Zacatecas, Mexico.",
           "source_url": "https://panamericansilver.com/operations/silver-segment/la-colorada/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Equinox Gold",
           "hq": "Vancouver, British Columbia",
           "description": "Equinox Gold operates the Camino Rojo open-pit gold mine in Zacatecas, Mexico.",
           "source_url": "https://www.equinoxgold.com/our-mines/camino-rojo/",
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
+        },
+        {
+          "name": "Bombardier",
+          "hq": "Dorval, Quebec",
+          "relationship": [
+            "operations"
+          ],
+          "description": "Bombardier's 2025 annual information form says the company has production and engineering sites in Mexico, including Querétaro.",
+          "source_url": "https://bombardier.com/en/media/2010406/download?attachment=",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Olymel",
+          "hq": "Boucherville, Quebec",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Groupe Export agroalimentaire lists Mexico among Olymel's current export markets for pork, chicken, and turkey.",
+          "source_url": "https://groupexport.ca/en/members-directory/olymel-s-e-c-l-p/",
           "last_verified": "2026-12-31"
         }
       ]
@@ -1392,20 +1540,39 @@
           "hq": "Toronto, Ontario",
           "description": "Hudbay Minerals operates the Constancia copper mine in Chumbivilcas, Cusco, Peru.",
           "source_url": "https://www.hudbayminerals.com/peru/default.aspx",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Pan American Silver",
           "hq": "Vancouver, British Columbia",
           "description": "Pan American Silver operates the Shahuindo open-pit gold mine in Cajamarca, Peru.",
           "source_url": "https://panamericansilver.com/operations/gold-segment/shahuindo/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Teck Resources",
           "hq": "Vancouver, British Columbia",
           "description": "Teck Resources holds a 22.5 percent interest in the Antamina copper and zinc mine in Peru.",
           "source_url": "https://www.teck.com/operations/peru/operations/antamina/",
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
+        },
+        {
+          "name": "Cypher Environmental",
+          "hq": "Winnipeg, Manitoba",
+          "relationship": [
+            "exports"
+          ],
+          "description": "The Trade Commissioner Service reports that Winnipeg-based Cypher Environmental finalized an agreement with Ingeniería del Sur as its distributor in Peru.",
+          "source_url": "https://www.tradecommissioner.gc.ca/en/about-us/success-stories/canadian-cleantech-company-leads-example-sustainability.html",
           "last_verified": "2026-12-31"
         }
       ]
@@ -1511,27 +1678,80 @@
           "hq": "Vancouver, British Columbia",
           "description": "Ero Copper operates the Caraíba copper mining complex in Bahia State, Brazil.",
           "source_url": "https://www.ero.com/what-we-do/caraiba-operations/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Pan American Silver",
           "hq": "Vancouver, British Columbia",
           "description": "Pan American Silver operates the Jacobina underground gold mine in Bahia, Brazil.",
           "source_url": "https://panamericansilver.com/operations/gold-segment/jacobina/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Kinross Gold",
           "hq": "Toronto, Ontario",
           "description": "Kinross Gold operates the Paracatu gold mine, also known as Morro do Ouro, in Minas Gerais, Brazil.",
           "source_url": "https://kinross.com.br/a-kinross/conheca/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Lundin Mining",
           "hq": "Vancouver, British Columbia",
           "description": "Lundin Mining operates the Chapada copper-gold mine in Goiás, Brazil, through its Brazilian subsidiary.",
           "source_url": "https://www.lundinmining.com/our-portfolio/operations/chapada/",
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
+        },
+        {
+          "name": "Canpotex",
+          "hq": "Saskatoon, Saskatchewan",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Canpotex says Brazil is its largest market and that potash is Canada's largest export to Brazil. It also says it is Canada's largest exporter to Brazil.",
+          "source_url": "https://www.canpotex.com/what-we-do/our-markets/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Nutrien",
+          "hq": "Saskatoon, Saskatchewan",
+          "relationship": [
+            "operations",
+            "exports"
+          ],
+          "description": "Nutrien's 2025 financial statements record third-party sales of $696 million to customers in Brazil. Nutrien also describes a retail business that distributes crop inputs in Brazil.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1725964/000119312526081326/R38.htm",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "E M Fluids",
+          "hq": "Ottawa, Ontario",
+          "relationship": [
+            "exports"
+          ],
+          "description": "The Trade Commissioner Service reports that Ottawa-based E M Fluids signed its first commercial agreements in Brazil in 2026 with state-owned and private water utilities.",
+          "source_url": "https://www.tradecommissioner.gc.ca/en/about-us/success-stories/em-fluids-cleans-water.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "McCain Foods",
+          "hq": "Toronto, Ontario",
+          "relationship": [
+            "operations"
+          ],
+          "description": "McCain Foods lists Brazil among the countries where the company has a presence.",
+          "source_url": "https://www.mccain.com/about-us/our-business-brands/",
           "last_verified": "2026-12-31"
         }
       ]
@@ -1637,13 +1857,39 @@
           "hq": "Vancouver, British Columbia",
           "description": "Aris Mining operates the Segovia underground gold mine in Antioquia, Colombia.",
           "source_url": "https://www.aris-mining.com/operations-and-projects/segovia",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Parex Resources",
           "hq": "Calgary, Alberta",
           "description": "Parex Resources produces oil and gas in Colombia across the Llanos, Magdalena and Putumayo basins.",
           "source_url": "https://www.parexresources.com/operations/",
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
+        },
+        {
+          "name": "Canpotex",
+          "hq": "Saskatoon, Saskatchewan",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Canpotex says it is among Canada's top five exporters to Colombia.",
+          "source_url": "https://www.canpotex.com/what-we-do/we-are-important-canada/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "McCain Foods",
+          "hq": "Toronto, Ontario",
+          "relationship": [
+            "operations"
+          ],
+          "description": "McCain Foods lists Colombia among the countries where the company has a presence.",
+          "source_url": "https://www.mccain.com/about-us/our-business-brands/",
           "last_verified": "2026-12-31"
         }
       ]
@@ -1749,21 +1995,30 @@
           "hq": "Brossard, Quebec",
           "description": "G Mining Ventures is constructing the Oko gold project in Cuyuni-Mazaruni, Guyana, and received a mining licence for Oko West in December 2025.",
           "source_url": "https://gmin.gold/assets/oko/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Aris Mining",
           "hq": "Vancouver, British Columbia",
           "description": "Aris Mining is advancing the 100 percent owned Toroparu gold project in western Guyana.",
           "source_url": "https://www.aris-mining.com/operations-and-projects/toroparu",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Omai Gold Mines",
           "hq": "Toronto, Ontario",
           "description": "Omai Gold Mines is advancing the 100 percent owned Omai gold project in Guyana, a past-producing mine.",
           "source_url": "https://omaigoldmines.com/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         }
       ]
     },
@@ -1869,13 +2124,957 @@
           "hq": "Vancouver, British Columbia",
           "description": "Lucara Diamond owns 100 percent of Lucara Botswana Proprietary Limited, which operates the Karowe diamond mine.",
           "source_url": "https://lucaradiamond.com/operations/karowe-mine/",
-          "last_verified": "2026-12-31"
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
         },
         {
           "name": "Giyani Metals",
           "hq": "Oakville, Ontario",
           "description": "Giyani Metals is developing the 100 percent owned K.Hill battery-grade manganese project near Kanye, Botswana.",
           "source_url": "https://giyanimetals.com/projects/k-hill-project/",
+          "last_verified": "2026-12-31",
+          "relationship": [
+            "operations"
+          ]
+        }
+      ]
+    },
+    "united-states": {
+      "markets": [
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Bombardier",
+          "hq": "Dorval, Quebec",
+          "relationship": [
+            "operations"
+          ],
+          "description": "Bombardier's 2025 annual information form says the company has production and engineering sites in the United States, including Wichita, Kansas, and Red Oak, Texas.",
+          "source_url": "https://bombardier.com/en/media/2010406/download?attachment=",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Nutrien",
+          "hq": "Saskatoon, Saskatchewan",
+          "relationship": [
+            "operations",
+            "exports"
+          ],
+          "description": "Nutrien's 2025 financial statements record third-party sales of $16,326 million to customers in the United States. Nutrien also lists a corporate office in Deerfield, Illinois.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1725964/000119312526081326/R38.htm",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "CAE",
+          "hq": "Montreal, Quebec",
+          "relationship": [
+            "operations",
+            "exports"
+          ],
+          "description": "CAE's fiscal 2025 financial report records external revenue of $2,241.8 million from customers in the United States. CAE also reports subsidiaries in the United States.",
+          "source_url": "https://www.cae.com/content/docs/corporate/CAE-FY25-FinancialReport_EN.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "High Liner Foods",
+          "hq": "Lunenburg, Nova Scotia",
+          "relationship": [
+            "operations",
+            "exports"
+          ],
+          "description": "High Liner Foods' 2025 annual information form says retail branded products are sold throughout the United States and Canada, and that the company operates food-processing facilities in Portsmouth, New Hampshire, and Newport News, Virginia.",
+          "source_url": "https://www.highlinerfoods.com/sites/default/files/2026-02/2025_Annual_Information_Form.pdf",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "united-kingdom": {
+      "markets": [
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "McCain Foods",
+          "hq": "Toronto, Ontario",
+          "relationship": [
+            "operations"
+          ],
+          "description": "McCain Foods lists a United Kingdom foodservice site among its local McCain brand sites.",
+          "source_url": "https://www.mccain.com/information-centre/mccain-foods-worldwide/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "CAE",
+          "hq": "Montreal, Quebec",
+          "relationship": [
+            "exports"
+          ],
+          "description": "CAE's fiscal 2025 financial report records external revenue of $281.6 million from customers in the United Kingdom.",
+          "source_url": "https://www.cae.com/content/docs/corporate/CAE-FY25-FinancialReport_EN.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "West Fraser",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "operations",
+            "exports"
+          ],
+          "description": "West Fraser's 2025 annual report lists the United Kingdom among the international markets served from its Canadian mills, and says the company operates facilities in the United Kingdom.",
+          "source_url": "https://www.westfraser.com/sites/default/files/2026-03/West%20Fraser%20Annual%20Report%202025.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Canfor",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Canfor's 2025 management discussion and analysis says it markets lumber through a sales office in the United Kingdom.",
+          "source_url": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260306/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2337705.pdf",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "china": {
+      "markets": [
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Teck Resources",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Teck's 2025 annual report records revenue of $2,560 million attributed to China, based on the destination port or delivery location designated by the customer.",
+          "source_url": "https://www.teck.com/media/2025-Annual-Report.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Canpotex",
+          "hq": "Saskatoon, Saskatchewan",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Canpotex says China is one of its five largest markets and that it is among Canada's top five exporters to China. Nutrien's 2025 filing says China accounted for 11 percent of Canpotex sales volumes.",
+          "source_url": "https://www.canpotex.com/what-we-do/our-markets/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Canfor",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Canfor's 2025 management discussion and analysis discusses lumber demand and pricing in China and says Northern Bleached Softwood Kraft pulp list prices to China averaged US$722 per tonne in 2025.",
+          "source_url": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260306/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2337705.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Clearwater Seafoods",
+          "hq": "Nova Scotia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "The Government of Nova Scotia reported on 12 November 2025 that Clearwater Seafoods announced a strategic branding agreement with JD.com focused on bringing Canadian seafood, including clams, to consumers in China.",
+          "source_url": "https://news.novascotia.ca/en/2025/11/12/seafood-trade-mission-builds-stronger-market-connections-china",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "japan": {
+      "markets": [
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Teck Resources",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Teck's 2025 annual report records revenue of $1,283 million attributed to Japan, based on the destination port or delivery location designated by the customer.",
+          "source_url": "https://www.teck.com/media/2025-Annual-Report.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "West Fraser",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "West Fraser's 2025 annual report lists Japan among the international markets served from its Canadian mills.",
+          "source_url": "https://www.westfraser.com/sites/default/files/2026-03/West%20Fraser%20Annual%20Report%202025.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Canfor",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Canfor's 2025 management discussion and analysis says it markets lumber through a sales office in Japan and discusses Japanese lumber demand and pricing.",
+          "source_url": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260306/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2337705.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Olymel",
+          "hq": "Boucherville, Quebec",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Groupe Export agroalimentaire lists Japan among Olymel's current export markets for pork, chicken, and turkey.",
+          "source_url": "https://groupexport.ca/en/members-directory/olymel-s-e-c-l-p/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "netherlands": {
+      "markets": [
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Teck Resources",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Teck's 2025 annual report records revenue of $112 million attributed to the Netherlands, based on the destination port or delivery location designated by the customer.",
+          "source_url": "https://www.teck.com/media/2025-Annual-Report.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Canfor",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Canfor's 2025 management discussion and analysis says it markets lumber through a sales office in the Netherlands.",
+          "source_url": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260306/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2337705.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "McCain Foods",
+          "hq": "Toronto, Ontario",
+          "relationship": [
+            "operations"
+          ],
+          "description": "McCain Foods lists the Netherlands among the countries where the company has a presence.",
+          "source_url": "https://www.mccain.com/about-us/our-business-brands/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "E M Fluids",
+          "hq": "Ottawa, Ontario",
+          "relationship": [
+            "exports"
+          ],
+          "description": "The Trade Commissioner Service reports that Ottawa-based E M Fluids has advanced projects in the Netherlands with support from Canadian trade commissioners in Europe.",
+          "source_url": "https://www.tradecommissioner.gc.ca/en/about-us/success-stories/em-fluids-cleans-water.html",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "germany": {
+      "markets": [
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Teck Resources",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Teck's 2025 annual report records revenue of $922 million attributed to Germany, based on the destination port or delivery location designated by the customer.",
+          "source_url": "https://www.teck.com/media/2025-Annual-Report.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "West Fraser",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "West Fraser's 2025 annual report lists Germany among the international markets served from its Canadian mills.",
+          "source_url": "https://www.westfraser.com/sites/default/files/2026-03/West%20Fraser%20Annual%20Report%202025.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "McCain Foods",
+          "hq": "Toronto, Ontario",
+          "relationship": [
+            "operations"
+          ],
+          "description": "McCain Foods' German site says McCain Deutschland sells frozen potato products in retail and supplies foodservice and quick-service restaurants in Germany.",
+          "source_url": "https://www.mccain.de/ueber-uns/",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "south-korea": {
+      "markets": [
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Teck Resources",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Teck's 2025 annual report records revenue of $1,089 million attributed to South Korea, based on the destination port or delivery location designated by the customer.",
+          "source_url": "https://www.teck.com/media/2025-Annual-Report.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Canpotex",
+          "hq": "Saskatoon, Saskatchewan",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Canpotex says it is among Canada's top five exporters to South Korea.",
+          "source_url": "https://www.canpotex.com/what-we-do/we-are-important-canada/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Olymel",
+          "hq": "Boucherville, Quebec",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Groupe Export agroalimentaire lists South Korea among Olymel's current export markets for pork, chicken, and turkey.",
+          "source_url": "https://groupexport.ca/en/members-directory/olymel-s-e-c-l-p/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "West Fraser",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "West Fraser's 2025 annual report lists South Korea among the international markets served from its Canadian mills.",
+          "source_url": "https://www.westfraser.com/sites/default/files/2026-03/West%20Fraser%20Annual%20Report%202025.pdf",
+          "last_verified": "2026-12-31"
+        }
+      ]
+    },
+    "india": {
+      "markets": [
+        {
+          "name": "Export Development Canada (EDC)",
+          "type": "ECA",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Canada's export credit agency. Its trade credit insurance is designed for Canadian companies selling to international buyers and, depending on the policy, can include certain political risks that prevent payment, such as government actions or restrictions in a buyer's country.",
+          "source_url": "https://www.edc.ca/en/solutions/insurance/credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Allianz Trade",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for trade receivables against insolvency, protracted default, and, where applicable, certain political events.",
+          "source_url": "https://www.allianz-trade.com/en_global/our-solutions/trade-credit-insurance.html",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Atradius",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for unpaid invoices caused by customer bankruptcy, political risks, or other agreed reasons, including cross-border transactions.",
+          "source_url": "https://group.atradius.com/our-solutions/credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Coface",
+          "type": "insurer",
+          "lines": [
+            "trade_credit"
+          ],
+          "description": "Global trade credit insurer. Its product page describes cover for commercial customer non-payment due to insolvency, protracted default, and, depending on the policy, certain political disruptions.",
+          "source_url": "https://www.coface.us/trade-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "AXA XL",
+          "type": "insurer",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Global political risk and credit insurer. Its product page describes political risk investment cover, contract frustration cover, and credit insurance, issued from offices including Lloyd's Syndicate 2003.",
+          "source_url": "https://axaxl.com/insurance/products/political-risk-and-credit-insurance",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Lloyd's",
+          "type": "Lloyd's market",
+          "lines": [
+            "political_risk",
+            "trade_credit"
+          ],
+          "description": "Lloyd's lists political risks, credit and financial guarantee among the lines written in its market, which insures in more than 200 countries and territories.",
+          "source_url": "https://www.lloyds.com/about-lloyds/our-market/what-we-insure",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Multilateral Investment Guarantee Agency (MIGA)",
+          "type": "multilateral",
+          "lines": [
+            "political_risk"
+          ],
+          "description": "World Bank Group agency that provides political risk insurance globally, including cover against adverse government actions and against war, civil strife, and terrorism.",
+          "source_url": "https://www.miga.org/political-risk-insurance",
+          "last_verified": "2026-12-31"
+        }
+      ],
+      "canadianCompanies": [
+        {
+          "name": "Canpotex",
+          "hq": "Saskatoon, Saskatchewan",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Canpotex says India is the third-largest international potash market, that it delivers Canadian potash to India, and that it is among Canada's top five exporters to India. Nutrien's 2025 filing says India accounted for 6 percent of Canpotex sales volumes.",
+          "source_url": "https://www.canpotex.com/what-we-do/our-markets/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "Teck Resources",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "Teck's 2025 annual report records revenue of $420 million attributed to India, based on the destination port or delivery location designated by the customer.",
+          "source_url": "https://www.teck.com/media/2025-Annual-Report.pdf",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "McCain Foods",
+          "hq": "Toronto, Ontario",
+          "relationship": [
+            "operations"
+          ],
+          "description": "McCain Foods lists India among the countries where the company has a presence.",
+          "source_url": "https://www.mccain.com/about-us/our-business-brands/",
+          "last_verified": "2026-12-31"
+        },
+        {
+          "name": "West Fraser",
+          "hq": "Vancouver, British Columbia",
+          "relationship": [
+            "exports"
+          ],
+          "description": "West Fraser's 2025 annual report lists India among the international markets served from its Canadian mills.",
+          "source_url": "https://www.westfraser.com/sites/default/files/2026-03/West%20Fraser%20Annual%20Report%202025.pdf",
           "last_verified": "2026-12-31"
         }
       ]
