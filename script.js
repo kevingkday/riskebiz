@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initScrollReveal();
     initMarketNotes();
     initCoverageInquiryForm();
+    initGeneralContactForm();
 });
 
 /**
@@ -268,6 +269,93 @@ function initCoverageInquiryForm() {
             showStatus(
                 'error',
                 'A network error occurred while sending your inquiry. Please try again shortly.'
+            );
+        } finally {
+            if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalBtnText;
+            }
+        }
+    });
+}
+
+/**
+ * General Contact / Ask a Question Form (contact.html and index.html#contact)
+ * Submits via POST /api/contact to Cloudflare Email Service.
+ */
+function initGeneralContactForm() {
+    const form = document.getElementById('general-contact-form');
+    if (!form) return;
+
+    const statusBox = document.getElementById('contact-status');
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const params = new URLSearchParams(window.location.search);
+    const topic = params.get('risk') || '';
+
+    function showStatus(type, text) {
+        if (!statusBox) return;
+        statusBox.hidden = false;
+        statusBox.className = 'form-status ' + (type === 'success' ? 'form-status-success' : 'form-status-error');
+        statusBox.textContent = text;
+        statusBox.focus();
+    }
+
+    form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+
+        if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+        }
+
+        const originalBtnText = submitBtn ? submitBtn.textContent : '';
+        if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+        }
+        if (statusBox) {
+            statusBox.hidden = true;
+        }
+
+        const payload = {
+            name: form.elements.name.value.trim(),
+            company: form.elements.company.value.trim(),
+            email: form.elements.email.value.trim(),
+            message: form.elements.message.value.trim(),
+            topic,
+            pageUrl: window.location.href,
+            website: form.elements.website ? form.elements.website.value : '',
+        };
+
+        try {
+            const response = await fetch('/api/contact', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    Accept: 'application/json',
+                },
+                body: JSON.stringify(payload),
+            });
+
+            const data = await response.json().catch(() => ({}));
+
+            if (!response.ok || !data.ok) {
+                showStatus(
+                    'error',
+                    data.error || 'We could not send your message right now. Please try again shortly.'
+                );
+                return;
+            }
+
+            form.reset();
+            showStatus(
+                'success',
+                'Thank you. Your message has been sent to Kevin Day at Ocean Falls Insurance Services Limited.'
+            );
+        } catch {
+            showStatus(
+                'error',
+                'A network error occurred while sending your message. Please try again shortly.'
             );
         } finally {
             if (submitBtn) {
